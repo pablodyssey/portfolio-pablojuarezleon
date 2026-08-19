@@ -1,0 +1,451 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* GENERAL */
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25px;
+    z-index: 9999;
+}
+
+/* LOGO */
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #8B0000;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+/* MENÚ NORMAL */
+.menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+    /* Separadores | */
+    .menu li {
+        position: relative;
+        padding: 0 10px;
+    }
+
+        .menu li:not(:last-child)::after {
+            content: "|";
+            position: absolute;
+            right: -10px;
+            color: #888;
+            font-weight: 300;
+        }
+
+    /* Links */
+    .menu a {
+        text-decoration: none;
+        color: #222;
+        font-size: 16px;
+        font-weight: 500;
+        transition: 0.2s ease;
+        padding: 5px 8px;
+        border-radius: 4px;
+    }
+
+        /* Hover */
+        .menu a:hover {
+            color: #8B0000;
+            background: rgba(0,0,0,0.05);
+        }
+
+        /* Activo */
+        .menu a.active {
+            color: #8B0000;
+            font-weight: 600;
+            background: rgba(0,0,0,0.08);
+        }
+
+/* ============================
+   NAVBAR RESPONSIVE REAL
+   ============================ */
+
+/* Botón hamburguesa */
+.hamburger {
+    display: none;
+    font-size: 28px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 10001;
+}
+
+/* Menú lateral */
+.side-menu {
+    position: fixed;
+    top: 0;
+    right: -260px;
+    width: 260px;
+    height: 100vh;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(8px);
+    box-shadow: -4px 0 12px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    padding: 80px 20px;
+    gap: 0;
+    transition: right 0.3s ease;
+    z-index: 10000;
+}
+
+    /* Links menú lateral */
+    .side-menu a {
+        font-size: 18px;
+        color: #222;
+        text-decoration: none;
+        padding: 15px 0;
+        border-bottom: 1px solid rgba(0,0,0,0.15);
+        transition: 0.2s ease;
+    }
+
+        /* Último sin borde */
+        .side-menu a:last-child {
+            border-bottom: none;
+        }
+
+        /* Hover menú lateral */
+        .side-menu a:hover {
+            color: #8B0000;
+            background: rgba(0,0,0,0.05);
+        }
+
+        /* Activo menú lateral */
+        .side-menu a.active {
+            color: #8B0000;
+            font-weight: 600;
+            background: rgba(0,0,0,0.08);
+        }
+
+    /* Abrir menú lateral */
+    .side-menu.open {
+        right: 0;
+    }
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+    nav {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .navbar {
+        width: 100%;
+        left: 0;
+        transform: none;
+        padding: 0 20px;
+        justify-content: space-between;
+    }
+}
+
+/* SECTIONS */
+.section {
+    padding: 120px 20px 60px 20px;
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+/* PROJECT CARDS */
+.project-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+    border: 1px solid #ddd;
+    text-align: left;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    /* EFECTO HOVER SUAVE */
+    .project-card:hover {
+        transform: scale(1.01);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    }
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+    .project-header:hover {
+        background: #f0f0f0;
+    }
+
+.arrow {
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+.project-card.open .arrow {
+    transform: rotate(180deg);
+}
+
+.project-content {
+    display: none;
+    margin-top: 15px;
+}
+
+.project-card.open .project-content {
+    display: block;
+}
+
+/* BOTONES ROJOS RESTAURADOS */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #8B0000;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 10px;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+    .btn:hover {
+        background: #700000;
+    }
+/* SEPARACIÓN Y ESTILO DEL CONTENIDO DEL DESPLEGABLE */
+.project-content {
+    display: none;
+    margin-top: 15px;
+    padding: 20px; /* 🔥 más espacio interno */
+    border-top: 1px solid #ddd; /* 🔥 línea separadora */
+    background: #fafafa; /* 🔥 fondo suave para diferenciar */
+    border-radius: 0 0 8px 8px; /* 🔥 esquinas inferiores redondeadas */
+}
+.project-card.open .project-content {
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+}
+.subtitulo-home {
+    font-size: 20px;
+    font-weight: 400; /* sin negrita */
+}
+/* --- TÍTULO DE PROYECTOS --- */
+.projects-title {
+    font-size: 32px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* --- GRID DE TARJETAS (3 POR FILA) --- */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+/* --- TARJETAS EN MODO CUADRADO --- */
+.grid-card {
+    height: 180px;
+    padding: 0;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+    /* --- EFECTO AZUL + ZOOM --- */
+    .grid-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 80, 255, 0);
+        transition: background 0.3s ease;
+    }
+
+    .grid-card:hover {
+        transform: scale(1.03);
+    }
+
+        .grid-card:hover::before {
+            background: rgba(0, 80, 255, 0.25);
+        }
+
+    /* --- HEADER SOBRE LA IMAGEN --- */
+    .grid-card .project-header {
+        background: rgba(0,0,0,0.55);
+        color: white;
+        padding: 12px;
+        border-radius: 0;
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        z-index: 2;
+    }
+
+/* --- TARJETA ABIERTA: OCUPA TODO EL ANCHO Y SIN IMAGEN --- */
+.project-card.open {
+    grid-column: 1 / -1; /* 🔥 ocupa toda la fila */
+    height: auto;
+    background-image: none !important; /* 🔥 quita la imagen */
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+    .project-card.open::before {
+        display: none; /* 🔥 quita overlay azul */
+    }
+
+    .project-card.open .project-header {
+        position: relative;
+        background: rgba(255,255,255,0.9);
+        color: black;
+        padding: 15px;
+    }
+
+    .project-card.open .project-content {
+        display: block;
+        background: rgba(255,255,255,0.95);
+        padding: 20px;
+        border-radius: 0 0 12px 12px;
+    }
+
+/* --- SECCIÓN MÁS ANCHA --- */
+.section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 120px 40px 60px 40px;
+}
+
+        }
+
+    /* --- HEADER SOBRE LA IMAGEN --- */
+    .grid-card .project-header {
+        background: rgba(0,0,0,0.55);
+        color: white;
+        padding: 12px;
+        border-radius: 0;
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        z-index: 2;
+    }
+
+/* --- CUANDO SE ABRE, SE VUELVE NORMAL --- */
+.project-card.open {
+    height: auto;
+    transform: none;
+}
+
+    .project-card.open .project-header {
+        position: relative;
+        background: rgba(255,255,255,0.85);
+        color: black;
+    }
+
+    .project-card.open .project-content {
+        display: block;
+        background: rgba(255,255,255,0.85);
+        padding: 20px;
+        border-radius: 0 0 12px 12px;
+    }
+
+/* --- SECCIÓN MÁS ANCHA (menos margen) --- */
+.section {
+    max-width: 1200px; /* 🔥 más ancho */
+    margin: 0 auto;
+    padding: 120px 40px 60px 40px;
+}
+- */
+.grid-card .project-header {
+    background: rgba(0,0,0,0.55);
+    color: white;
+    padding: 15px;
+    border-radius: 0;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    z-index: 2;
+}
+
+/* --- CUANDO SE ABRE, SE VUELVE NORMAL --- */
+.project-card.open {
+    height: auto; /* 🔥 se expande */
+    transform: none;
+}
+
+.project-card.open .project-header {
+    position: relative;
+    background: rgba(255,255,255,0.85);
+    color: black;
+}
+
+.project-card.open .project-content {
+    display: block;
+    background: rgba(255,255,255,0.85);
+    padding: 20px;
+    border-radius: 0 0 12px 12px;
+}
+/* ============================
+   BOTONES DE FILTRO (PROYECTOS)
+   ============================ */
+
+.project-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 11px;
+    justify-content: center;
+    margin-bottom: 27.5px;
+}
+
+.filter-btn {
+    padding: 7px 16px;
+    border: 2px solid #0055DA;
+    background: white;
+    color: #0055DA;
+    border-radius: 22.5px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.25s ease;
+    font-weight: 600;
+}
+
+    /* Hover */
+    .filter-btn:hover {
+        background: #0055DA;
+        color: white;
+    }
+
+    /* Activo */
+    .filter-btn.active {
+        background: #0055DA;
+        color: white;
+    }

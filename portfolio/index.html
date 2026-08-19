@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pablo Juárez León – Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">Pablo Juárez León</div>
+
+        <nav>
+            <ul class="menu">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#projects">Proyectos</a></li>
+                <li><a href="#about">Sobre mí</a></li>
+                <li><a href="#contact">Contacto</a></li>
+                <li><a href="#cv">CV</a></li>
+            </ul>
+        </nav>
+
+        <button class="hamburger" onclick="toggleMenu()">☰</button>
+
+        <div class="side-menu" id="sideMenu">
+            <a href="#home" onclick="toggleMenu()">Inicio</a>
+            <a href="#projects" onclick="toggleMenu()">Proyectos</a>
+            <a href="#about" onclick="toggleMenu()">Sobre mí</a>
+            <a href="#contact" onclick="toggleMenu()">Contacto</a>
+            <a href="#cv" onclick="toggleMenu()">CV</a>
+        </div>
+    </header>
+
+    <!-- HOME -->
+    <section id="home" class="section">
+        <h1>Game Design & Digital Animation Student</h1>
+        <br>
+        <h3 class="subtitulo-home">
+            Game Design & Digital Animation student focused on creating clear, functional and engaging gameplay experiences through prototyping, UX/UI, 3D art and interactive design.
+        </h3>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section">
+            <h2 class="projects-title">Proyectos</h2>
+
+            <!-- 🔵 BOTONES DE CATEGORÍAS (AÑADIDO SIN CAMBIAR NADA MÁS) -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">Todo</button>
+                <button class="filter-btn" data-filter="modelado">Modelado 3D</button>
+                <button class="filter-btn" data-filter="uxui">UX / UI</button>
+                <button class="filter-btn" data-filter="programacion">Programación</button>
+                <button class="filter-btn" data-filter="sonido">Sonido</button>
+                <button class="filter-btn" data-filter="animacion">Animación 3D</button>
+                <button class="filter-btn" data-filter="gamedesign">Game Design</button>
+                <button class="filter-btn" data-filter="leveldesign">Level Design</button>
+                <button class="filter-btn" data-filter="prototipado">Prototipado</button>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- PROYECTO 1 -->
+                <div class="project-card grid-card modelado" style="background-image: url('img/proyecto1.jpeg');">
+                    <div class="project-header" onclick="toggleProject(this)">
+                        <h3>First-Person Movement Prototype</h3>
+                        <span class="arrow">▼</span>
+                    </div>
+
+                    <div class="project-content">
+                        <p><strong>Descripción:</strong> Prototipo en Unity centrado en movimiento, físicas y control del jugador.</p>
+                        <ul>
+                            <li>Movimiento suave</li>
+                            <li>Sistema de físicas</li>
+                            <li>Control responsivo</li>
+                        </ul>
+                        <a href="#" class="btn">Descargar build</a>
+                    </div>
+                </div>
+
+                <!-- PROYECTO 2 -->
+                <div class="project-card grid-card uxui" style="background-image: url('img/proyecto2.jpg');">
+                    <div class="project-header" onclick="toggleProject(this)">
+                        <h3>Puzzle Room Prototype</h3>
+                        <span class="arrow">▼</span>
+                    </div>
+
+                    <div class="project-content">
+                        <p><strong>Descripción:</strong> Prototipo de puzles con triggers, lógica básica y diseño de flujo.</p>
+                        <ul>
+                            <li>Interacción con objetos</li>
+                            <li>Secuencias lógicas</li>
+                            <li>Diseño de ritmo y claridad</li>
+                        </ul>
+                        <a href="#" class="btn">Descargar build</a>
+                    </div>
+                </div>
+
+                <!-- PROYECTO 3 -->
+                <div class="project-card grid-card prototipado" style="background-image: url('img/proyecto3.jpg');">
+                    <div class="project-header" onclick="toggleProject(this)">
+                        <h3>Sci‑Fi Crate (Low Poly)</h3>
+                        <span class="arrow">▼</span>
+                    </div>
+
+                    <div class="project-content">
+                        <p><strong>Descripción:</strong> Modelo 3D low poly con texturas simples y enfoque modular.</p>
+                        <ul>
+                            <li>Modelado limpio</li>
+                            <li>UVs optimizadas</li>
+                            <li>Texturas estilizadas</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- PROYECTO 4 -->
+                <div class="project-card grid-card gamedesign" style="background-image: url('img/proyecto4.jpg');">
+                    <div class="project-header" onclick="toggleProject(this)">
+                        <h3>Sci‑Fi Crate (Low Poly)</h3>
+                        <span class="arrow">▼</span>
+                    </div>
+
+                    <div class="project-content">
+                        <p><strong>Descripción:</strong> Modelo 3D low poly con texturas simples y enfoque modular.</p>
+                        <ul>
+                            <li>Modelado limpio</li>
+                            <li>UVs optimizadas</li>
+                            <li>Texturas estilizadas</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ABOUT -->
+        <section id="about" class="section">
+            <h2>Sobre mí</h2>
+            <p>
+                Estudiante de Game Design y Digital Animation con experiencia en diseño de niveles, mecánicas, prototipos jugables, modelado y animación 3D, iluminación, físicas, narrativa interactiva y UX/UI.
+            </p>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="section">
+            <h2>Contacto</h2>
+            <p>Email: <strong>pjuarezleon@gmail.com</strong></p>
+        </section>
+
+        <!-- CV -->
+        <section id="cv" class="section">
+            <h2>CV</h2>
+            <a href="#" class="btn">Descargar CV</a>
+        </section>
+
+        <script src="script.js"></script>
+</body>
+</html>
