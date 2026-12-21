@@ -1,77 +1,140 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pablo Juárez León - Portfolio</title>
+    <title>Pablo Juárez León | Game Design Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- NAVBAR -->
+    <!-- NAVEGACIÓN -->
     <header class="navbar">
 
         <div class="logo">Pablo Juárez León</div>
 
         <nav>
             <ul class="menu">
-                <li><a href="#home">Inicio</a></li>
-                <li><a href="#projects">Proyectos</a></li>
-                <li><a href="#about">Sobre mí</a></li>
-                <li><a href="#contact">Contacto</a></li>
-                <li><a href="#cv">CV</a></li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
 
-        <button class="hamburger" type="button"
+        <button class="hamburger"
+                type="button"
                 onclick="toggleMenu()"
-                aria-label="Abrir menú"
+                aria-label="Open menu"
                 aria-controls="sideMenu"
                 aria-expanded="false">
             ☰
         </button>
 
         <div class="side-menu" id="sideMenu">
-            <a href="#home">Inicio</a>
-            <a href="#projects">Proyectos</a>
-            <a href="#about">Sobre mí</a>
-            <a href="#contact">Contacto</a>
-            <a href="#cv">CV</a>
+            <a href="#home">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#about">About Me</a>
+            <a href="#contact">Contact</a>
         </div>
 
     </header>
 
-    <!-- HOME -->
+
+    <!-- INICIO: PRESENTACIÓN PROFESIONAL -->
     <section id="home" class="section">
 
-        <h1>Game Design & Digital Animation Student</h1>
+        <div class="profile-card">
 
-        <h3 class="subtitulo-home">
-            Game Design & Digital Animation student focused on creating
-            clear, functional and engaging gameplay experiences through
-            prototyping, UX/UI, 3D art and interactive design.
-        </h3>
+            <div class="profile-top">
+
+                <span class="profile-label">
+                    GAME DEVELOPMENT PORTFOLIO
+                </span>
+
+                <h1>Pablo Juárez León</h1>
+
+                <p class="profile-subtitle">
+                    Game Design & Digital Animation Student
+                </p>
+
+                <p class="profile-description">
+                    Passionate about creating engaging gameplay experiences
+                    through game design, gameplay programming, level design
+                    and 3D art. I enjoy combining creativity and technical
+                    problem-solving to bring interactive ideas to life.
+                </p>
+
+            </div>
+
+            <!-- ESPECIALIDADES -->
+            <div class="profile-specialties">
+
+                <span>Game Design</span>
+                <span>Gameplay Programming</span>
+                <span>Level Design</span>
+                <span>3D Modeling</span>
+                <span>UX/UI Design</span>
+
+            </div>
+
+            <!-- REDES SOCIALES Y CV -->
+            <div class="profile-bottom">
+
+                <div class="profile-socials">
+
+                    <a href="https://www.linkedin.com/in/pablo-ju%C3%A1rez-le%C3%B3n-8456653ba/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        LinkedIn ↗
+                    </a>
+
+                    <a href="https://github.com/pablodyssey"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+
+                    <a href="https://pablodyssey.itch.io"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Itch.io ↗
+                    </a>
+
+                </div>
+
+                <a href="CV/PabloJuarezLeonCV.pdf"
+                   download
+                   class="profile-cv">
+                    ↓ Download CV
+                </a>
+
+            </div>
+
+        </div>
 
     </section>
 
-    <!-- PROJECTS -->
+
+    <!-- PROYECTOS -->
     <section id="projects" class="section">
 
-        <h2 class="projects-title">Proyectos</h2>
+        <h2 class="projects-title">Projects</h2>
 
+        <!-- FILTROS -->
         <div class="project-filters">
 
-            <button class="filter-btn active" data-filter="all">Todo</button>
-            <button class="filter-btn" data-filter="modelado">Modelado 3D</button>
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="modelado">3D Modeling</button>
             <button class="filter-btn" data-filter="uxui">UX / UI</button>
-            <button class="filter-btn" data-filter="programacion">Programación</button>
-            <button class="filter-btn" data-filter="sonido">Sonido</button>
-            <button class="filter-btn" data-filter="animacion">Animación 3D</button>
+            <button class="filter-btn" data-filter="programacion">Programming</button>
+            <button class="filter-btn" data-filter="sonido">Sound</button>
+            <button class="filter-btn" data-filter="animacion">3D Animation</button>
             <button class="filter-btn" data-filter="gamedesign">Game Design</button>
             <button class="filter-btn" data-filter="leveldesign">Level Design</button>
-            <button class="filter-btn" data-filter="prototipado">Prototipado</button>
+            <button class="filter-btn" data-filter="prototipado">Prototyping</button>
 
         </div>
 
@@ -98,11 +161,13 @@
                         is the primary gameplay pillar.
                     </p>
 
-                    <h2>My Role</h2>
+                    <h2>My Contribution</h2>
 
                     <p>
-                        Solo Developer responsible for the design, development
-                        and implementation of the project's core systems.
+                        As the solo developer, I was responsible for designing,
+                        programming and integrating the project's core gameplay
+                        systems, level design, puzzle mechanics, user interface
+                        and progression features.
                     </p>
 
                     <p>
@@ -114,14 +179,14 @@
                     <h2>Movement Systems</h2>
 
                     <p>
-                        The project focuses on building a fast and fluid movement
-                        sandbox where players can chain abilities together to
-                        maintain momentum and discover alternative routes through
-                        each challenge.
+                        The project focuses on creating a fast and fluid movement
+                        experience where players can chain different abilities
+                        together to maintain momentum and discover alternative
+                        routes through each challenge.
                     </p>
 
                     <p>
-                        <strong>Included mechanics:</strong>
+                        <strong>Implemented mechanics:</strong>
                         Sprint • Crouch • Roll • Slide • Dash • Wall Run •
                         Wall Jump • Charged Jump • Climb • Kong Vault • Ledge Grab
                     </p>
@@ -129,85 +194,108 @@
                     <h2>Gameplay Tools</h2>
 
                     <p>
-                        Players unlock new traversal possibilities and alternative
-                        puzzle solutions through a set of specialised tools
-                        distributed throughout the level.
+                        Players gradually unlock equipment that expands their
+                        traversal possibilities and introduces alternative ways
+                        to overcome environmental challenges.
                     </p>
 
                     <div class="tool-card">
                         <strong>Grappling Hook</strong>
                         <p>
-                            Allows the player to quickly reach distant platforms
-                            and maintain momentum.
+                            Pulls the player towards compatible surfaces,
+                            allowing them to reach distant platforms and
+                            connect movement sequences.
                         </p>
                     </div>
 
                     <div class="tool-card">
                         <strong>Block Gun</strong>
                         <p>
-                            Creates blocks that can be used to access new routes
-                            and solve traversal challenges.
+                            Creates blocks that can be used as platforms
+                            to reach elevated areas and solve traversal puzzles.
+                            The weapon features limited ammunition and reloading.
                         </p>
                     </div>
 
                     <div class="tool-card">
                         <strong>Handgun</strong>
                         <p>
-                            Used to eliminate enemies and activate targets
-                            that unlock doors and pathways.
+                            Used to eliminate enemies and activate interactive
+                            targets that unlock doors, pathways and environmental
+                            mechanisms.
                         </p>
                     </div>
 
                     <h2>Puzzle & Combat Systems</h2>
 
                     <p>
-                        Players combine movement abilities with puzzle-solving
-                        and light combat encounters. Timed targets, environmental
-                        interactions and route unlocking mechanics encourage
-                        quick thinking and experimentation.
+                        Combat and puzzles complement the parkour experience
+                        without replacing movement as the main gameplay focus.
+                        Players must react to enemies, activate targets and
+                        combine their equipment with traversal abilities.
+                    </p>
+
+                    <p>
+                        Some puzzles require players to hit multiple targets
+                        within a limited time. Failing to complete the sequence
+                        resets the target progression, encouraging precision,
+                        quick reactions and efficient movement.
                     </p>
 
                     <h2>Technical Challenges</h2>
 
                     <p>
-                        One of the main challenges was making every movement
-                        mechanic work together while preserving momentum and
-                        responsiveness. The wall-running system was iterated
-                        multiple times to avoid unwanted forces and maintain
-                        smooth player control. The original ledge-grab solution
-                        was redesigned into a more stable climbing transition
-                        system.
+                        One of the biggest challenges was ensuring that different
+                        movement mechanics worked together without interrupting
+                        gameplay flow.
+                    </p>
+
+                    <p>
+                        The wall-running system initially applied unwanted
+                        directional forces, sometimes accelerating the player
+                        incorrectly. I refined the force calculations to
+                        improve directional control and preserve movement
+                        consistency.
+                    </p>
+
+                    <p>
+                        The original ledge-grab system also produced incorrect
+                        positioning in certain situations. I replaced it with
+                        a more reliable climbing transition.
                     </p>
 
                     <h2>Additional Systems</h2>
 
                     <ul>
                         <li>Save & Continue System</li>
-                        <li>Player Statistics Tracking</li>
-                        <li>Best Time Records</li>
-                        <li>Average Completion Time Analytics</li>
+                        <li>Level Statistics Tracking</li>
+                        <li>Best Completion Time Records</li>
+                        <li>Average Completion Time Tracking</li>
                         <li>Persistent Progression</li>
+                        <li>Pause-Aware Gameplay Timer</li>
                     </ul>
 
-                    <h2>What I Learned</h2>
+                    <h2>Key Learnings</h2>
 
-                    <ul>
-                        <li>Advanced Character Controller Design</li>
-                        <li>Movement Programming</li>
-                        <li>Game Feel Iteration</li>
-                        <li>Animation Integration</li>
-                        <li>Puzzle Design</li>
-                        <li>Save System Development</li>
-                        <li>Debugging and Problem Solving</li>
-                    </ul>
+                    <p>
+                        Developing this project helped me improve my understanding
+                        of character controllers, movement programming, animation
+                        integration and gameplay system architecture.
+                    </p>
+
+                    <p>
+                        It also strengthened my debugging and problem-solving
+                        skills, particularly when identifying conflicts between
+                        movement mechanics and refining gameplay responsiveness.
+                    </p>
 
                     <h2>Gallery</h2>
 
                     <div class="project-gallery">
-                        <img src="img/parkour1.png" alt="Parkour Game screenshot 1" loading="lazy">
-                        <img src="img/parkour2.png" alt="Parkour Game screenshot 2" loading="lazy">
-                        <img src="img/parkour3.png" alt="Parkour Game screenshot 3" loading="lazy">
-                        <img src="img/parkour4.png" alt="Parkour Game screenshot 4" loading="lazy">
+                        <img src="img/parkour1.png" alt="Parkour Game gameplay screenshot 1" loading="lazy">
+                        <img src="img/parkour2.png" alt="Parkour Game gameplay screenshot 2" loading="lazy">
+                        <img src="img/parkour3.png" alt="Parkour Game gameplay screenshot 3" loading="lazy">
+                        <img src="img/parkour4.png" alt="Parkour Game gameplay screenshot 4" loading="lazy">
                     </div>
 
                     <div class="project-links">
@@ -229,56 +317,54 @@
                            target="_blank"
                            rel="noopener noreferrer"
                            class="btn">
-                            🌐 Play on Web Itch.io
+                            🌐 Play in Browser
                         </a>
 
                     </div>
 
                 </div>
-
             </div>
 
-            <!-- PROYECTO 2: CHESS -->
+
+            <!-- PROYECTO 2: AJEDREZ -->
             <div class="project-card grid-card modelado"
                  style="background-image: url('img/ajedrez.png');">
 
                 <div class="project-header" onclick="toggleProject(this)">
-                    <h3>3D Model of a Chess</h3>
+                    <h3>3D Chess Set</h3>
                     <span class="arrow">▼</span>
                 </div>
 
                 <div class="project-content">
 
-                    <h2>Chess</h2>
+                    <h2>Chess Set Modeling Study</h2>
 
                     <p>
-                        <strong>Description:</strong>
-                        Hard-surface modelling exercise focused on clean geometry,
-                        symmetry workflows and efficient asset production.
+                        A hard-surface modeling exercise created in Blender,
+                        focused on clean geometry, symmetry workflows and
+                        efficient 3D asset production.
                     </p>
 
-                    <p>
-                        <strong>Software:</strong> Blender
-                    </p>
+                    <p><strong>Software:</strong> Blender</p>
 
                     <p>
                         <strong>Focus:</strong>
-                        Hard Surface Modelling • Topology • Asset Creation •
+                        Hard-Surface Modeling • Topology • Asset Creation •
                         Texturing • UV Mapping
                     </p>
 
                     <h2>Gallery</h2>
 
                     <div class="project-gallery">
-                        <img src="img/ajedrez1.png" alt="Chess render 1" loading="lazy">
-                        <img src="img/ajedrez2.png" alt="Chess render 2" loading="lazy">
-                        <img src="img/ajedrez3.png" alt="Chess render 3" loading="lazy">
-                        <img src="img/ajedrez4.png" alt="Chess render 4" loading="lazy">
+                        <img src="img/ajedrez1.png" alt="Chess set render 1" loading="lazy">
+                        <img src="img/ajedrez2.png" alt="Chess set render 2" loading="lazy">
+                        <img src="img/ajedrez3.png" alt="Chess set render 3" loading="lazy">
+                        <img src="img/ajedrez4.png" alt="Chess set render 4" loading="lazy">
                     </div>
 
                 </div>
-
             </div>
+
 
             <!-- PROYECTO 3: MICKEY -->
             <div class="project-card grid-card modelado animacion"
@@ -291,35 +377,34 @@
 
                 <div class="project-content">
 
-                    <h2>Mickey Character Recreation</h2>
+                    <h2>Mickey Mouse Character Recreation</h2>
 
                     <p>
-                        <strong>Description:</strong>
-                        Low poly 3D character recreation created in Blender
-                        with a focus on topology, proportions and stylized
-                        modelling workflows.
+                        A low-poly 3D character recreation created in Blender,
+                        focusing on stylized proportions, topology and character
+                        modeling workflows.
                     </p>
 
                     <p><strong>Software:</strong> Blender</p>
 
                     <p>
                         <strong>Focus:</strong>
-                        Character Modelling • Topology • Texturing • Animation •
-                        Weight Paint • UV Mapping
+                        Character Modeling • Topology • Texturing •
+                        Animation • Weight Painting • UV Mapping
                     </p>
 
                     <h2>Gallery</h2>
 
                     <div class="project-gallery">
-                        <img src="img/mickey1.png" alt="Mickey render 1" loading="lazy">
-                        <img src="img/mickey2.png" alt="Mickey render 2" loading="lazy">
-                        <img src="img/mickey3.png" alt="Mickey render 3" loading="lazy">
-                        <img src="img/mickey4.png" alt="Mickey render 4" loading="lazy">
+                        <img src="img/mickey1.png" alt="Mickey Mouse render 1" loading="lazy">
+                        <img src="img/mickey2.png" alt="Mickey Mouse render 2" loading="lazy">
+                        <img src="img/mickey3.png" alt="Mickey Mouse render 3" loading="lazy">
+                        <img src="img/mickey4.png" alt="Mickey Mouse render 4" loading="lazy">
                     </div>
 
                 </div>
-
             </div>
+
 
             <!-- PROYECTO 4: LUIGI -->
             <div class="project-card grid-card modelado animacion"
@@ -335,18 +420,17 @@
                     <h2>Luigi Character Recreation</h2>
 
                     <p>
-                        <strong>Description:</strong>
-                        Low poly 3D character recreation created in Blender
-                        with a focus on topology, proportions and stylized
-                        modelling workflows.
+                        A low-poly 3D character recreation developed in Blender,
+                        focused on character proportions, clean topology and
+                        stylized modeling techniques.
                     </p>
 
                     <p><strong>Software:</strong> Blender</p>
 
                     <p>
                         <strong>Focus:</strong>
-                        Character Modelling • Topology • Texturing • Animation •
-                        Weight Paint • UV Mapping
+                        Character Modeling • Topology • Texturing •
+                        Animation • Weight Painting • UV Mapping
                     </p>
 
                     <h2>Gallery</h2>
@@ -359,8 +443,8 @@
                     </div>
 
                 </div>
-
             </div>
+
 
             <!-- PROYECTO 5: BATMAN -->
             <div class="project-card grid-card modelado animacion"
@@ -376,18 +460,17 @@
                     <h2>Batman Character Recreation</h2>
 
                     <p>
-                        <strong>Description:</strong>
-                        Low poly 3D character recreation created in Blender
-                        with a focus on topology, proportions and stylized
-                        modelling workflows.
+                        A low-poly 3D character recreation created in Blender,
+                        focused on stylized modeling, character proportions
+                        and topology.
                     </p>
 
                     <p><strong>Software:</strong> Blender</p>
 
                     <p>
                         <strong>Focus:</strong>
-                        Character Modelling • Topology • Texturing • Animation •
-                        Weight Paint • UV Mapping
+                        Character Modeling • Topology • Texturing •
+                        Animation • Weight Painting • UV Mapping
                     </p>
 
                     <h2>Gallery</h2>
@@ -400,51 +483,58 @@
                     </div>
 
                 </div>
-
             </div>
 
         </div>
-
     </section>
 
-    <!-- ABOUT -->
+
+    <!-- SOBRE MÍ -->
     <section id="about" class="section reveal">
 
-        <h2>Sobre mí</h2>
+        <h2>About Me</h2>
 
         <p>
-            Soy estudiante de Game Design & Digital Animation con experiencia
-            en diseño de niveles, creación y prototipado de mecánicas,
-            UX/UI, programación en C#, modelado 3D y desarrollo de
-            experiencias interactivas.
+            I am a Game Design and Digital Animation student at
+            Loyola University in Spain, with experience in level design,
+            gameplay prototyping, UX/UI, C# programming, 3D modeling
+            and interactive development.
+        </p>
+
+        <p>
+            I enjoy combining creative design with technical problem-solving
+            to develop engaging gameplay experiences and functional
+            interactive systems.
         </p>
 
     </section>
 
-    <!-- SKILLS -->
+
+    <!-- HABILIDADES -->
     <section id="skills" class="section reveal">
 
-        <h2>Habilidades</h2>
+        <h2>Skills</h2>
 
         <div class="skills-grid">
 
             <div class="skill-card">🎮 Game Design</div>
             <div class="skill-card">🧩 Level Design</div>
             <div class="skill-card">⚙️ Gameplay Programming</div>
-            <div class="skill-card">🎯 Prototipado</div>
+            <div class="skill-card">🎯 Prototyping</div>
             <div class="skill-card">🎨 UX / UI Design</div>
-            <div class="skill-card">📐 Modelado 3D</div>
-            <div class="skill-card">🎬 Animación 3D</div>
+            <div class="skill-card">📐 3D Modeling</div>
+            <div class="skill-card">🎬 3D Animation</div>
             <div class="skill-card">🔊 Audio Integration</div>
 
         </div>
 
     </section>
 
-    <!-- SOFTWARE -->
+
+    <!-- PROGRAMAS -->
     <section id="software" class="section reveal">
 
-        <h2>Programas y Herramientas</h2>
+        <h2>Software & Tools</h2>
 
         <div class="skills-grid">
 
@@ -461,10 +551,11 @@
 
     </section>
 
-    <!-- CONTACT -->
+
+    <!-- CONTACTO -->
     <section id="contact" class="section reveal">
 
-        <h2>Contacto</h2>
+        <h2>Contact</h2>
 
         <div class="contact-box">
 
@@ -488,33 +579,17 @@
             </a>
 
             <div class="contact-item">
-                📍 Huelva, España
+                📍 Huelva, Spain
             </div>
 
         </div>
 
     </section>
 
-    <!-- CV -->
-    <section id="cv" class="section reveal">
 
-        <h2>Curriculum Vitae</h2>
-
-        <p>
-            Puedes descargar una copia actualizada de mi CV.
-        </p>
-
-        <a href="CV/PabloJuarezLeonCV.pdf"
-           download
-           class="btn cv-btn">
-            📄 Descargar CV
-        </a>
-
-    </section>
-
-    <!-- FOOTER -->
+    <!-- PIE DE PÁGINA -->
     <footer class="portfolio-footer">
-        <p>© Pablo Juárez León | Portfolio Profesional</p>
+        <p>© Pablo Juárez León | Professional Portfolio</p>
     </footer>
 
     <script src="script.js"></script>
