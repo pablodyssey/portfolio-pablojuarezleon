@@ -575,3 +575,24 @@ body {
     padding:12px 22px;
     margin-top:20px;
 }
+/* ============================
+   FOOTER
+   ============================ */
+
+.portfolio-footer {
+    width: 100%;
+    padding: 25px 20px;
+    margin-top: 40px;
+
+    background: #eeeeee;
+    border-top: 1px solid #dddddd;
+
+    text-align: center;
+}
+
+.portfolio-footer p {
+    font-size: 13px;
+    font-weight: 400;
+    color: #777777;
+    letter-spacing: 0.3px;
+}

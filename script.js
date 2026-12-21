@@ -1,84 +1,167 @@
+/* ============================
+   MENÚ RESPONSIVE
+   ============================ */
+
 function toggleMenu() {
-    document.querySelector(".menu").classList.toggle("active");
+    const sideMenu = document.getElementById("sideMenu");
+    const hamburger = document.querySelector(".hamburger");
+
+    const isOpen = sideMenu.classList.toggle("open");
+
+    hamburger.setAttribute("aria-expanded", String(isOpen));
 }
 
+
+/* Cerrar menú al seleccionar una sección */
+
+document.querySelectorAll(".side-menu a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        const sideMenu = document.getElementById("sideMenu");
+        const hamburger = document.querySelector(".hamburger");
+
+        sideMenu.classList.remove("open");
+        hamburger.setAttribute("aria-expanded", "false");
+
+    });
+
+});
+
+
+/* ============================
+   PROYECTOS DESPLEGABLES
+   ============================ */
+
 function toggleProject(header) {
-    const card = header.parentElement;
+
+    const card = header.closest(".project-card");
+
     card.classList.toggle("open");
+
 }
-function toggleMenu() {
-    document.getElementById("sideMenu").classList.toggle("open");
-}
+
+
+/* ============================
+   FILTROS DE PROYECTOS
+   ============================ */
+
 const filterButtons = document.querySelectorAll(".filter-btn");
 const projectCards = document.querySelectorAll(".project-card");
 
-filterButtons.forEach(btn => {
-    btn.addEventListener("click", () => {
+filterButtons.forEach(button => {
 
-        // Quitar activo de todos
-        filterButtons.forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
+    button.addEventListener("click", () => {
 
-        const filter = btn.getAttribute("data-filter");
+        filterButtons.forEach(btn => {
+            btn.classList.remove("active");
+        });
+
+        button.classList.add("active");
+
+        const filter = button.dataset.filter;
 
         projectCards.forEach(card => {
-            if (filter === "all") {
-                card.style.display = "block";
-            } else {
-                if (card.classList.contains(filter)) {
-                    card.style.display = "block";
-                } else {
-                    card.style.display = "none";
-                }
-            }
+
+            const visible =
+                filter === "all" ||
+                card.classList.contains(filter);
+
+            card.style.display = visible ? "" : "none";
+
         });
+
     });
+
 });
 
-/* Marcar activo al hacer clic */
-document.querySelectorAll('.menu a, .side-menu a').forEach(link => {
-    link.addEventListener('click', () => {
-        document.querySelectorAll('.menu a, .side-menu a')
-            .forEach(l => l.classList.remove('active'));
-        link.classList.add('active');
-    });
-});
 
-/* Marcar activo según scroll */
-const sections = document.querySelectorAll("section");
-const navLinks = document.querySelectorAll('.menu a, .side-menu a');
+/* ============================
+   NAVEGACIÓN ACTIVA
+   ============================ */
 
-window.addEventListener("scroll", () => {
+const navLinks = document.querySelectorAll(
+    ".menu a, .side-menu a"
+);
+
+const sections = document.querySelectorAll("section[id]");
+
+function updateActiveNavigation() {
+
     let current = "";
 
     sections.forEach(section => {
-        const top = window.scrollY;
-        const offset = section.offsetTop - 150;
-        const height = section.offsetHeight;
 
-        if (top >= offset && top < offset + height) {
-            current = section.getAttribute("id");
+        const offset = section.offsetTop - 150;
+
+        if (window.scrollY >= offset) {
+            current = section.id;
         }
+
     });
 
     navLinks.forEach(link => {
+
         link.classList.remove("active");
+
         if (link.getAttribute("href") === "#" + current) {
             link.classList.add("active");
         }
-    });
-});const reveals = document.querySelectorAll(".reveal");
 
-window.addEventListener("scroll", () => {
+    });
+
+}
+
+window.addEventListener("scroll", updateActiveNavigation, {
+    passive: true
+});
+
+window.addEventListener("load", updateActiveNavigation);
+
+
+/* ============================
+   ANIMACIONES AL HACER SCROLL
+   ============================ */
+
+const reveals = document.querySelectorAll(".reveal");
+
+function revealElements() {
 
     reveals.forEach(element => {
 
         const top = element.getBoundingClientRect().top;
 
-        if(top < window.innerHeight - 100){
+        if (top < window.innerHeight - 100) {
             element.classList.add("active");
         }
 
     });
+
+}
+
+window.addEventListener("scroll", revealElements, {
+    passive: true
+});
+
+window.addEventListener("load", revealElements);
+
+revealElements();
+
+
+/* ============================
+   CERRAR MENÚ CON ESCAPE
+   ============================ */
+
+document.addEventListener("keydown", event => {
+
+    if (event.key === "Escape") {
+
+        const sideMenu = document.getElementById("sideMenu");
+        const hamburger = document.querySelector(".hamburger");
+
+        sideMenu.classList.remove("open");
+        hamburger.setAttribute("aria-expanded", "false");
+
+    }
 
 });
