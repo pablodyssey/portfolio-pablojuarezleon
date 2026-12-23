@@ -1,0 +1,8 @@
+function toggleMenu() {
+    document.querySelector(".menu").classList.toggle("active");
+}
+
+function toggleInfo(button) {
+    const info = button.parentElement.nextElementSibling;
+    info.style.display = info.style.display === "block" ? "none" : "block";
+}
