@@ -1,0 +1,1247 @@
+/* =========================================
+   PARKOUR GAME / CASE STUDY
+   ========================================= */
+
+:root {
+    --accent: #8B0000;
+    --accent-dark: #700000;
+    --ink: #222;
+    --muted: #666;
+    --surface: #fff;
+    --soft: #f5f5f5;
+    --line: #e5e5e5;
+}
+
+/* =========================================
+   GENERAL
+   ========================================= */
+
+.case-study {
+    padding-top: 70px;
+}
+
+.case-container {
+    width: min(1120px, calc(100% - 40px));
+    margin: 0 auto;
+}
+
+.case-section {
+    padding: 52px 0;
+    scroll-margin-top: 82px;
+}
+
+.case-section.tinted {
+    background: #f0f0f0;
+}
+
+.case-eyebrow,
+.section-index {
+    display: block;
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+    margin-bottom: 12px;
+}
+
+/* =========================================
+   NAVIGATION
+   ========================================= */
+
+.project-navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    height: 70px;
+    padding: 0 25px;
+    background: white;
+    border-bottom: 1px solid #e9e9e9;
+}
+
+.project-logo {
+    font-size: 16px;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.project-navbar .project-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    margin-left: auto;
+    padding: 5px;
+    background: #f2f2f2;
+    border: 1px solid #e8e8e8;
+    border-radius: 12px;
+}
+
+.project-nav-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 9px 14px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    background: transparent;
+    color: #454545;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    cursor: pointer;
+    transition:
+        background .2s ease,
+        color .2s ease,
+        box-shadow .2s ease,
+        border-color .2s ease;
+}
+
+.project-nav-link + .project-nav-link::before {
+    content: "";
+    position: absolute;
+    left: -1px;
+    top: 50%;
+    width: 1px;
+    height: 18px;
+    background: #d4d4d4;
+    transform: translateY(-50%);
+}
+
+.project-nav-link:hover::before,
+.project-nav-link.active::before {
+    opacity: 0;
+}
+
+.project-nav-link:hover {
+    background: white;
+    color: var(--accent);
+    border-color: #e5dada;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .05);
+}
+
+.project-nav-link.active {
+    background: white;
+    color: var(--accent);
+    border-color: #e5dada;
+    box-shadow:
+        0 2px 7px rgba(0, 0, 0, .07),
+        inset 0 -3px 0 var(--accent);
+}
+
+/* =========================================
+   PORTFOLIO BUTTON
+   ========================================= */
+
+.project-back-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 44px;
+    padding: 10px 15px;
+    background: #292929;
+    color: white;
+    border: 1px solid #292929;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition:
+        background .2s ease,
+        transform .2s ease,
+        box-shadow .2s ease;
+}
+
+.project-back-btn span:first-child {
+    font-size: 17px;
+    line-height: 1;
+}
+
+.project-back-btn:hover {
+    background: #444;
+    color: white;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .12);
+}
+
+/* =========================================
+   HAMBURGER BUTTON
+   ========================================= */
+
+.project-hamburger {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid #dedede;
+    border-radius: 9px;
+    background: #f5f5f5;
+    color: var(--accent);
+    font-size: 23px;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background .2s ease;
+}
+
+.project-hamburger:hover {
+    background: #f1e5e5;
+}
+
+/* =========================================
+   MOBILE MENU
+   ========================================= */
+
+.project-mobile-menu {
+    position: fixed;
+    top: 70px;
+    right: 0;
+    width: min(320px, 90vw);
+    height: calc(100dvh - 70px);
+    padding: 22px;
+    background: rgba(255, 255, 255, .98);
+    box-shadow: -8px 0 25px rgba(0, 0, 0, .12);
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    transform: translateX(105%);
+    visibility: hidden;
+    transition:
+        transform .3s ease,
+        visibility .3s ease;
+    z-index: 9998;
+}
+
+.project-mobile-menu.open {
+    transform: translateX(0);
+    visibility: visible;
+}
+
+.mobile-menu-heading {
+    color: #888;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.mobile-nav-link {
+    display: flex;
+    align-items: center;
+    min-height: 50px;
+    padding: 13px 15px;
+    border: 1px solid transparent;
+    border-bottom: 1px solid #e9e9e9;
+    color: #333;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    transition:
+        background .2s ease,
+        color .2s ease;
+}
+
+.mobile-nav-link:hover {
+    background: #f7eeee;
+    color: var(--accent);
+}
+
+.mobile-nav-link.active {
+    background: #f1e5e5;
+    color: var(--accent);
+    border-radius: 8px;
+    box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.mobile-portfolio-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    margin-top: 22px;
+    padding: 12px 14px;
+    background: #292929;
+    color: white;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.mobile-portfolio-link:hover {
+    background: #444;
+}
+
+/* =========================================
+   HERO
+   ========================================= */
+
+.case-hero {
+    padding: 35px 0 45px;
+    background: white;
+}
+
+.case-hero h1 {
+    font-size: clamp(36px, 5vw, 60px);
+    letter-spacing: -1.5px;
+    line-height: 1.1;
+    margin-bottom: 16px;
+}
+
+.case-lead {
+    max-width: 760px;
+    font-size: clamp(16px, 1.8vw, 19px);
+    line-height: 1.6;
+    color: #555;
+}
+
+/* =========================================
+   PROJECT META
+   ========================================= */
+
+.case-meta {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    padding: 20px 0;
+    margin: 24px 0 20px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+
+.case-meta > div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.case-meta span {
+    color: #777;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.case-meta strong {
+    font-size: 15px;
+}
+
+.case-meta-value {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+}
+
+.case-tool-icon {
+    display: block;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* =========================================
+   HERO IMAGE
+   ========================================= */
+
+.case-hero-media {
+    position: relative;
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 14px;
+    background: #ddd;
+}
+
+.case-hero-media img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.media-caption {
+    position: absolute;
+    bottom: 14px;
+    left: 15px;
+    padding: 8px 11px;
+    background: rgba(0, 0, 0, .75);
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border-radius: 5px;
+}
+
+/* =========================================
+   BUTTONS
+   ========================================= */
+
+.case-hero-actions,
+.final-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.case-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 44px;
+    padding: 11px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: .2s ease;
+}
+
+.case-btn.primary {
+    background: var(--accent);
+    color: white;
+}
+
+.case-btn.primary:hover {
+    background: var(--accent-dark);
+    transform: translateY(-2px);
+}
+
+.case-btn.secondary {
+    background: white;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+}
+
+.case-btn.secondary:hover {
+    background: #f9eeee;
+}
+
+/* =========================================
+   SECTION HEADINGS
+   ========================================= */
+
+.case-study .section-heading {
+    max-width: 760px;
+    margin: 0 0 24px;
+    text-align: left;
+}
+
+.case-study .section-heading h2,
+.final-section h2 {
+    font-size: clamp(27px, 3vw, 37px);
+    line-height: 1.2;
+    letter-spacing: -.8px;
+    margin-bottom: 12px;
+}
+
+.case-study .section-heading h2 em,
+.final-section h2 em {
+    color: var(--accent);
+    font-style: normal;
+}
+
+.case-study .section-heading p {
+    font-size: 15.5px;
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+/* =========================================
+   OVERVIEW
+   ========================================= */
+
+.overview-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.overview-grid p {
+    color: var(--muted);
+    font-size: 15.5px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.overview-grid .large-copy {
+    font-size: 18px;
+    color: var(--ink);
+    font-weight: 600;
+    line-height: 1.55;
+}
+
+.overview-points {
+    display: grid;
+    gap: 10px;
+}
+
+.overview-points > div {
+    padding: 15px 18px;
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+}
+
+.overview-points span,
+.card-number {
+    display: block;
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 7px;
+}
+
+.overview-points strong {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.overview-points p {
+    margin: 0;
+    font-size: 15px;
+}
+
+/* =========================================
+   GAMEPLAY SHOWCASE
+   ========================================= */
+
+.showcase-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.showcase-card {
+    overflow: hidden;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+
+.showcase-card.wide {
+    grid-column: 1 / -1;
+}
+
+.media-placeholder,
+.level-image-placeholder {
+    min-height: 190px;
+    padding: 22px;
+    background: linear-gradient(135deg, #242424, #4a2222);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 9px;
+}
+
+.showcase-card.wide .media-placeholder {
+    min-height: 270px;
+}
+
+.media-placeholder span,
+.level-image-placeholder span {
+    color: #f1aaaa;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.media-placeholder strong,
+.level-image-placeholder strong {
+    font-size: clamp(19px, 2.3vw, 27px);
+}
+
+.media-placeholder small,
+.level-image-placeholder small {
+    color: #ddd;
+    font-size: 13px;
+}
+
+.showcase-copy {
+    padding: 17px 20px;
+}
+
+.showcase-copy h3 {
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+.showcase-copy p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+/* =========================================
+   UNIFORM CARD HOVER
+   ========================================= */
+
+/*
+   Todas las tarjetas informativas utilizan
+   el mismo efecto visual.
+
+   No se desplazan verticalmente, por lo que
+   su zona de detección permanece estable.
+*/
+
+.movement-card,
+.showcase-card,
+.system-card,
+.technical-grid article,
+.overview-points > div,
+.progression-list > div {
+    transition:
+        box-shadow .2s ease,
+        border-color .2s ease;
+}
+
+.movement-card:hover,
+.showcase-card:hover,
+.system-card:hover,
+.technical-grid article:hover,
+.overview-points > div:hover,
+.progression-list > div:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .08);
+    border-color: #d6baba;
+}
+
+/* =========================================
+   MOVEMENT MECHANICS
+   ========================================= */
+
+.movement-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.movement-card {
+    padding: 20px;
+    background: #f8f8f8;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+
+.movement-card.featured {
+    grid-column: 1 / -1;
+    background: #292929;
+    color: white;
+}
+
+.movement-card h3 {
+    font-size: 18px;
+    margin-bottom: 9px;
+}
+
+.movement-card p {
+    max-width: 680px;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+.movement-card.featured p {
+    color: #ddd;
+}
+
+.mechanic-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 15px;
+}
+
+.mechanic-tags span {
+    padding: 6px 11px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, .1);
+    color: white;
+    font-size: 12px;
+}
+
+/* =========================================
+   DEVELOPMENT FOCUS
+   ========================================= */
+
+.case-callout {
+    margin-top: 16px;
+    padding: 20px;
+    border-left: 4px solid var(--accent);
+    background: #f7f0f0;
+    border-radius: 0 10px 10px 0;
+}
+
+.case-callout span {
+    display: block;
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.case-callout p {
+    max-width: 850px;
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+/* =========================================
+   LEVEL DESIGN
+   ========================================= */
+
+.level-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 22px;
+}
+
+.level-intro h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.level-intro p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.65;
+    margin-bottom: 10px;
+}
+
+.level-image-placeholder {
+    min-height: 210px;
+    border-radius: 12px;
+}
+
+.progression-list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.progression-list > div {
+    padding: 17px;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+}
+
+.progression-list span {
+    display: block;
+    color: var(--accent);
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.progression-list h3 {
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.progression-list p {
+    color: var(--muted);
+    font-size: 14.5px;
+    line-height: 1.65;
+}
+
+/* =========================================
+   WEAPONS & GAME SYSTEMS
+   ========================================= */
+
+.systems-grid,
+.technical-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.system-card,
+.technical-grid article {
+    padding: 20px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: white;
+}
+
+.system-card span,
+.technical-icon {
+    display: block;
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    letter-spacing: .4px;
+}
+
+.system-card h3,
+.technical-grid h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.system-card p,
+.technical-grid p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+/* =========================================
+   DEVELOPMENT CHALLENGES
+   ========================================= */
+
+.challenge-list {
+    display: grid;
+    gap: 10px;
+}
+
+.challenge-item {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.challenge-item[open] {
+    border-color: var(--accent);
+}
+
+.challenge-item summary {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 16px 20px;
+    cursor: pointer;
+    list-style: none;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.challenge-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.challenge-item summary::marker {
+    content: "";
+}
+
+.challenge-item summary:hover {
+    background: #faf5f5;
+}
+
+.challenge-number {
+    color: var(--accent);
+    font-size: 12px;
+}
+
+.challenge-plus {
+    margin-left: auto;
+    color: var(--accent);
+    font-size: 23px;
+    transition: transform .2s ease;
+}
+
+.challenge-item[open] .challenge-plus {
+    transform: rotate(45deg);
+}
+
+.challenge-content {
+    padding: 8px 25px 20px 50px;
+    border-top: 1px solid var(--line);
+}
+
+.challenge-content h3 {
+    margin: 15px 0 6px;
+    color: var(--accent);
+    font-size: 15px;
+}
+
+.challenge-content p {
+    max-width: 800px;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+/* =========================================
+   FINAL SECTION
+   ========================================= */
+
+.final-section {
+    text-align: center;
+    background: #272727;
+    color: white;
+}
+
+.final-section .section-index {
+    color: #f0aaaa;
+}
+
+.final-section p {
+    max-width: 580px;
+    margin: 0 auto;
+    color: #ddd;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.final-actions {
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+
+@media (max-width: 1250px) {
+    .project-navbar {
+        padding: 0 16px;
+        gap: 10px;
+    }
+
+    .project-logo {
+        font-size: 14px;
+    }
+
+    .project-nav-link {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 1100px) {
+    .project-navbar .project-nav {
+        display: none;
+    }
+
+    .project-hamburger {
+        display: inline-flex;
+    }
+
+    .project-back-btn {
+        margin-left: auto;
+    }
+}
+
+@media (min-width: 1101px) {
+    .project-navbar .project-nav {
+        display: flex;
+    }
+
+    .project-mobile-menu {
+        display: none;
+    }
+}
+
+@media (max-width: 950px) {
+    .overview-grid,
+    .level-intro {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .progression-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .case-meta {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .case-container {
+        width: calc(100% - 30px);
+    }
+
+    .case-section {
+        padding: 38px 0;
+    }
+
+    .case-hero {
+        padding: 25px 0 35px;
+    }
+
+    .case-hero h1 {
+        font-size: clamp(34px, 9vw, 46px);
+    }
+
+    .case-lead {
+        font-size: 16px;
+    }
+
+    .case-study .section-heading h2,
+    .final-section h2 {
+        font-size: clamp(26px, 7vw, 33px);
+    }
+
+    .case-study .section-heading {
+        margin-bottom: 18px;
+    }
+
+    .case-study .section-heading p,
+    .overview-grid p,
+    .level-intro p {
+        font-size: 15px;
+    }
+
+    .overview-points p,
+    .showcase-copy p,
+    .movement-card p,
+    .system-card p,
+    .technical-grid p,
+    .challenge-content p {
+        font-size: 14.5px;
+    }
+
+    .showcase-grid,
+    .movement-grid,
+    .systems-grid,
+    .technical-grid,
+    .progression-list {
+        grid-template-columns: 1fr;
+    }
+
+    .showcase-card.wide,
+    .movement-card.featured {
+        grid-column: auto;
+    }
+
+    .showcase-card.wide .media-placeholder {
+        min-height: 220px;
+    }
+
+    .media-placeholder {
+        min-height: 180px;
+    }
+
+    .movement-card,
+    .system-card,
+    .technical-grid article {
+        padding: 17px;
+    }
+
+    .case-hero-actions,
+    .final-actions {
+        flex-direction: column;
+    }
+
+    .case-btn {
+        width: 100%;
+    }
+
+    .case-meta {
+        margin: 20px 0 18px;
+        padding: 16px 0;
+    }
+
+    .case-tool-icon {
+        width: 21px;
+        height: 21px;
+    }
+
+    .project-navbar {
+        padding: 0 12px;
+        gap: 8px;
+    }
+
+    .project-logo {
+        font-size: 13px;
+        max-width: 135px;
+        white-space: normal;
+        line-height: 1.2;
+    }
+
+    .project-back-btn {
+        min-height: 40px;
+        padding: 8px 11px;
+        font-size: 12px;
+    }
+
+    .project-hamburger {
+        width: 42px;
+        height: 42px;
+    }
+
+    .challenge-content {
+        padding: 8px 18px 18px;
+    }
+}
+
+@media (max-width: 360px) {
+    .project-navbar {
+        padding: 0 10px;
+        gap: 6px;
+    }
+
+    .project-logo {
+        font-size: 12px;
+        max-width: 110px;
+    }
+
+    .project-back-btn {
+        padding: 8px;
+        font-size: 11px;
+    }
+
+    .project-hamburger {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* =========================================
+   BACK TO TOP
+   ========================================= */
+
+.back-to-top {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 25px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, .18);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(12px);
+    transition:
+        opacity .25s ease,
+        visibility .25s ease,
+        transform .25s ease,
+        background .25s ease;
+    z-index: 9000;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background: var(--accent-dark);
+    transform: translateY(-3px);
+}
+
+.back-to-top:focus-visible {
+    outline: 3px solid #222;
+    outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+    .back-to-top {
+        width: 44px;
+        height: 44px;
+        bottom: 18px;
+        right: 18px;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+   ========================================= */
+
+.project-nav-link:focus-visible,
+.mobile-nav-link:focus-visible,
+.project-back-btn:focus-visible,
+.project-hamburger:focus-visible,
+.case-btn:focus-visible,
+.challenge-item summary:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .movement-card,
+    .showcase-card,
+    .system-card,
+    .technical-grid article,
+    .overview-points > div,
+    .progression-list > div,
+    .case-btn,
+    .project-nav-link,
+    .mobile-nav-link,
+    .project-mobile-menu,
+    .back-to-top {
+        transition: none;
+    }
+}/* =========================================
+   SHOWCASE VIDEOS
+   ========================================= */
+
+.showcase-media {
+    position: relative;
+    overflow: hidden;
+    background: #111;
+}
+
+.showcase-video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #111;
+}
+
+.showcase-media-label,
+.tutorial-image-label {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 7px 11px;
+    background: rgba(0, 0, 0, .75);
+    color: white;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    pointer-events: none;
+}
+
+/* =========================================
+   TUTORIAL IMAGE
+   ========================================= */
+
+.level-image-placeholder.tutorial-image {
+    position: relative;
+    display: block;
+    min-height: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #ddd;
+}
+
+.tutorial-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}

@@ -1,0 +1,1315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Game development portfolio of Pablo Juárez León. Gameplay programming, game design, level design, 3D modeling and animation.">
+
+    <title>Pablo Juárez León | Game Development Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- SVG ICON LIBRARY -->
+<svg xmlns="http://www.w3.org/2000/svg"
+     class="icon-library"
+     aria-hidden="true">
+
+    <symbol id="icon-arrow-down" viewBox="0 0 24 24">
+        <path d="M12 4v16M5 13l7 7 7-7"/>
+    </symbol>
+
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24">
+        <path d="M12 20V4M5 11l7-7 7 7"/>
+    </symbol>
+
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+        <path d="M4 12h16M13 5l7 7-7 7"/>
+    </symbol>
+
+    <symbol id="icon-external" viewBox="0 0 24 24">
+        <path d="M7 17 17 7M8 7h9v9"/>
+    </symbol>
+
+    <symbol id="icon-file" viewBox="0 0 24 24">
+        <path d="M7 2h7l5 5v15H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"/>
+        <path d="M14 2v6h5M9 13h6M9 17h6"/>
+    </symbol>
+
+</svg>
+
+
+<!-- NAVIGATION -->
+<header class="navbar">
+
+    <a href="#home" class="logo">
+        Pablo Juárez León
+    </a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#software">Tools</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button
+        class="hamburger"
+        id="hamburger"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-controls="sideMenu"
+        aria-expanded="false">
+        ☰
+    </button>
+
+</header>
+
+
+<!-- MOBILE NAVIGATION -->
+<nav class="side-menu"
+     id="sideMenu"
+     aria-label="Mobile navigation"
+     inert>
+
+    <span class="side-menu-label">
+        EXPLORE PORTFOLIO
+    </span>
+
+    <a href="#projects">Projects</a>
+    <a href="#about">About Me</a>
+    <a href="#skills">Skills</a>
+    <a href="#software">Tools</a>
+    <a href="#contact">Contact</a>
+
+</nav>
+
+
+<main>
+
+<!-- HOME -->
+<section id="home" class="section home-section">
+
+    <div class="profile-card">
+
+        <div class="profile-top">
+
+            <span class="profile-label">
+                GAME DEVELOPMENT PORTFOLIO
+            </span>
+
+            <h1>
+                Pablo Juárez León<span class="accent">.</span>
+            </h1>
+
+            <p class="profile-subtitle">
+                Game Design &amp; Digital Animation Student
+            </p>
+
+            <p class="profile-description">
+                Passionate about creating engaging gameplay experiences
+                through game design, gameplay programming, level design
+                and 3D art. I enjoy combining creativity with technical
+                problem-solving to bring interactive ideas to life.
+            </p>
+
+        </div>
+
+        <div class="profile-specialties">
+            <span>Game Design</span>
+            <span>Gameplay Programming</span>
+            <span>Level Design</span>
+            <span>3D Modeling</span>
+            <span>UX/UI Design</span>
+        </div>
+
+        <div class="profile-bottom">
+
+            <div class="profile-socials">
+
+                <a href="https://www.linkedin.com/in/pablo-ju%C3%A1rez-le%C3%B3n-8456653ba/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="img/icons/linkedin.svg"
+                         alt=""
+                         class="social-icon">
+
+                    <span>LinkedIn</span>
+
+                    <svg class="external-icon" aria-hidden="true">
+                        <use href="#icon-external"></use>
+                    </svg>
+                </a>
+
+                <a href="https://github.com/pablodyssey"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="img/icons/github.svg"
+                         alt=""
+                         class="social-icon">
+
+                    <span>GitHub</span>
+
+                    <svg class="external-icon" aria-hidden="true">
+                        <use href="#icon-external"></use>
+                    </svg>
+                </a>
+
+                <a href="https://pablodyssey.itch.io"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="img/icons/itchio.svg"
+                         alt=""
+                         class="social-icon">
+
+                    <span>itch.io</span>
+
+                    <svg class="external-icon" aria-hidden="true">
+                        <use href="#icon-external"></use>
+                    </svg>
+                </a>
+
+            </div>
+
+            <a href="CV/PabloJuarezLeonCV.pdf"
+               download
+               class="profile-cv">
+
+                <svg class="cv-file-icon" aria-hidden="true">
+                    <use href="#icon-file"></use>
+                </svg>
+
+                <span>Download CV</span>
+
+                <svg class="cv-download-icon" aria-hidden="true">
+                    <use href="#icon-arrow-down"></use>
+                </svg>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects" class="section projects-section">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            SELECTED WORK
+        </span>
+
+        <h2>My <em>Projects</em>.</h2>
+
+        <p>
+            A selection of projects exploring gameplay programming,
+            game design, level design and 3D art.
+        </p>
+
+    </div>
+
+
+    <!-- FILTERS -->
+    <div class="project-filters"
+         role="group"
+         aria-label="Filter projects">
+
+        <button type="button"
+                class="filter-btn active"
+                data-filter="all"
+                aria-pressed="true">
+            All
+        </button>
+
+        <button type="button"
+                class="filter-btn"
+                data-filter="modelado"
+                aria-pressed="false">
+            3D Modeling
+        </button>
+
+        <button type="button"
+                class="filter-btn"
+                data-filter="uxui"
+                aria-pressed="false">
+            UX / UI
+        </button>
+
+        <button type="button"
+                class="filter-btn"
+                data-filter="programacion"
+                aria-pressed="false">
+            Programming
+        </button>
+
+        <button type="button"
+                class="filter-btn"
+                data-filter="sonido"
+                aria-pressed="false">
+            Sound
+        </button>
+
+        <button type="button"
+                class="filter-btn"
+                data-filter="animacion"
+                aria-pressed="false">
+            3D Animation
+        </button>
+
+        <button type="button"
+                class="filter-btn"
+                data-filter="gamedesign"
+                aria-pressed="false">
+            Game Design
+        </button>
+
+        <button type="button"
+                class="filter-btn"
+                data-filter="leveldesign"
+                aria-pressed="false">
+            Level Design
+        </button>
+
+        <button type="button"
+                class="filter-btn"
+                data-filter="prototipado"
+                aria-pressed="false">
+            Prototyping
+        </button>
+
+    </div>
+
+    <p id="filterStatus"
+       class="filter-status"
+       aria-live="polite"></p>
+
+
+    <div class="projects-grid">
+
+        <!-- PROJECT 01: PARKOUR GAME -->
+        <article class="project-card grid-card gamedesign leveldesign programacion prototipado"
+                 style="background-image: url('img/parkourgame.jpg');">
+
+            <button class="project-header"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="parkourContent">
+
+                <span class="project-header-info">
+
+                    <span class="project-card-category">
+                        01 / GAME DEVELOPMENT
+                    </span>
+
+                    <span class="project-card-title">
+                        Parkour Game
+                    </span>
+
+                </span>
+
+                <span class="arrow" aria-hidden="true">
+                    <svg class="arrow-icon">
+                        <use href="#icon-arrow-down"></use>
+                    </svg>
+                </span>
+
+            </button>
+
+
+            <div id="parkourContent"
+                 class="project-content project-preview">
+
+                <div class="preview-layout">
+
+                    <div class="preview-intro">
+
+                        <span class="preview-category">
+                            GAMEPLAY PROGRAMMING / GAME DESIGN / LEVEL DESIGN
+                        </span>
+
+                        <h2>Parkour Game</h2>
+
+                        <p class="preview-subtitle">
+                            First-Person Parkour &amp; Gameplay Prototype
+                        </p>
+
+                        <p class="preview-description">
+                            A first-person parkour game developed in Unity,
+                            focused on fluid movement, momentum and player freedom.
+                            Chain advanced parkour mechanics, explore alternative
+                            routes and overcome environmental challenges using
+                            specialized weapons and tools.
+                        </p>
+
+                        <div class="preview-tags">
+
+                            <span>
+                                <img src="img/icons/unity.svg"
+                                     alt=""
+                                     class="tag-icon">
+                                Unity
+                            </span>
+
+                            <span>
+                                <img src="img/icons/csharp.svg"
+                                     alt=""
+                                     class="tag-icon">
+                                C#
+                            </span>
+
+                            <span>Solo Developer</span>
+                            <span>Level Design</span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="preview-image">
+
+                        <img src="img/parkourgame.jpg"
+                             alt="Parkour Game gameplay"
+                             loading="lazy"
+                             decoding="async">
+
+                    </div>
+
+                </div>
+
+
+                <div class="preview-features">
+
+                    <article class="preview-feature">
+
+                        <span class="feature-number">
+                            01 / MOVEMENT
+                        </span>
+
+                        <h3>Movement Mechanics</h3>
+
+                        <p>
+                            Interconnected parkour mechanics designed
+                            to maintain momentum and allow fluid
+                            transitions between abilities.
+                        </p>
+
+                        <span class="feature-detail">
+                            Wall Running · Wall Jumping · Climbing · Kong Vault &amp; More
+                        </span>
+
+                    </article>
+
+                    <article class="preview-feature">
+
+                        <span class="feature-number">
+                            02 / GAMEPLAY
+                        </span>
+
+                        <h3>Weapons &amp; Interactions</h3>
+
+                        <p>
+                            Specialized weapons and interactive environments
+                            introduce traversal puzzles, timed challenges
+                            and combat encounters.
+                        </p>
+
+                        <span class="feature-detail">
+                            Grappling Hook · Block Gun · Timed Puzzles
+                        </span>
+
+                    </article>
+
+                    <article class="preview-feature">
+
+                        <span class="feature-number">
+                            03 / DESIGN
+                        </span>
+
+                        <h3>Level Design &amp; Progression</h3>
+
+                        <p>
+                            A progressively structured tutorial that
+                            introduces mechanics through environmental
+                            challenges and experimentation.
+                        </p>
+
+                        <span class="feature-detail">
+                            Progressive Learning · Alternative Routes · Player Freedom
+                        </span>
+
+                    </article>
+
+                    <article class="preview-feature">
+
+                        <span class="feature-number">
+                            04 / DEVELOPMENT
+                        </span>
+
+                        <h3>Core Game Systems</h3>
+
+                        <p>
+                            Supporting systems for world persistence,
+                            player progression, performance tracking
+                            and game management.
+                        </p>
+
+                        <span class="feature-detail">
+                            Save System · Statistics · Timer · UI
+                        </span>
+
+                    </article>
+
+                </div>
+
+
+                <!-- PARKOUR GALLERY -->
+                <div class="preview-gallery-section">
+
+                    <div class="preview-gallery-heading">
+
+                        <div>
+
+                            <span class="preview-gallery-label">
+                                GAMEPLAY HIGHLIGHTS
+                            </span>
+
+                            <h3>A closer look at the game</h3>
+
+                        </div>
+
+                        <p>
+                            Advanced movement and environmental challenges.
+                        </p>
+
+                    </div>
+
+                    <div class="preview-gallery">
+
+                        <div class="preview-gallery-item">
+
+                            <img src="img/parkour-wallrun.jpg"
+                                 alt="Parkour Game wall running"
+                                 loading="lazy"
+                                 decoding="async">
+
+                            <span>Advanced Movement</span>
+
+                        </div>
+
+                        <div class="preview-gallery-item">
+
+                            <img src="img/parkour-leveldesign.jpg"
+                                 alt="Parkour Game level design"
+                                 loading="lazy"
+                                 decoding="async">
+
+                            <span>
+                                Level Design &amp; Environmental Challenges
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PARKOUR ACTIONS -->
+                <div class="preview-actions">
+
+                    <a href="projects/parkour-game.html"
+                       class="preview-main-btn">
+
+                        <span>Explore Full Project</span>
+
+                        <svg class="action-icon" aria-hidden="true">
+                            <use href="#icon-arrow-right"></use>
+                        </svg>
+
+                    </a>
+
+                    <a href="https://pablodyssey.itch.io/parkour-game-web"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="preview-secondary-btn">
+
+                        <span>Play in Browser</span>
+
+                        <svg class="action-icon" aria-hidden="true">
+                            <use href="#icon-external"></use>
+                        </svg>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 02: CHESS -->
+        <article class="project-card grid-card modelado"
+                 style="background-image: url('img/ajedrez.png');">
+
+            <button class="project-header"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="chessContent">
+
+                <span class="project-header-info">
+
+                    <span class="project-card-category">
+                        02 / 3D MODELING
+                    </span>
+
+                    <span class="project-card-title">
+                        3D Chess Set
+                    </span>
+
+                </span>
+
+                <span class="arrow" aria-hidden="true">
+                    <svg class="arrow-icon">
+                        <use href="#icon-arrow-down"></use>
+                    </svg>
+                </span>
+
+            </button>
+
+            <div id="chessContent" class="project-content">
+
+                <span class="content-category">
+                    3D MODELING / BLENDER
+                </span>
+
+                <h2>Chess Set Modeling Study</h2>
+
+                <p>
+                    A hard-surface modeling exercise created in Blender,
+                    focused on clean geometry, symmetry workflows
+                    and efficient 3D asset production.
+                </p>
+
+                <div class="content-tags">
+
+                    <span>
+                        <img src="img/icons/blender.svg"
+                             alt=""
+                             class="tag-icon">
+                        Blender
+                    </span>
+
+                    <span>Hard-Surface Modeling</span>
+                    <span>Topology</span>
+                    <span>UV Mapping</span>
+                    <span>Texturing</span>
+
+                </div>
+
+                <h3 class="gallery-title">
+                    Project Gallery
+                </h3>
+
+                <div class="project-gallery">
+
+                    <img src="img/ajedrez1.png"
+                         alt="Chess set render 1"
+                         loading="lazy"
+                         decoding="async">
+
+                    <img src="img/ajedrez2.png"
+                         alt="Chess set render 2"
+                         loading="lazy"
+                         decoding="async">
+
+                    <img src="img/ajedrez3.png"
+                         alt="Chess set render 3"
+                         loading="lazy"
+                         decoding="async">
+
+                    <img src="img/ajedrez4.png"
+                         alt="Chess set render 4"
+                         loading="lazy"
+                         decoding="async">
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 03: MICKEY -->
+        <article class="project-card grid-card modelado animacion"
+                 style="background-image: url('img/mickey.png');">
+
+            <button class="project-header"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="mickeyContent">
+
+                <span class="project-header-info">
+
+                    <span class="project-card-category">
+                        03 / CHARACTER ART
+                    </span>
+
+                    <span class="project-card-title">
+                        3D Model of Mickey Mouse
+                    </span>
+
+                </span>
+
+                <span class="arrow" aria-hidden="true">
+                    <svg class="arrow-icon">
+                        <use href="#icon-arrow-down"></use>
+                    </svg>
+                </span>
+
+            </button>
+
+            <div id="mickeyContent" class="project-content">
+
+                <span class="content-category">
+                    CHARACTER MODELING / ANIMATION
+                </span>
+
+                <h2>Mickey Mouse Character Recreation</h2>
+
+                <p>
+                    A low-poly 3D character recreation created in Blender,
+                    focusing on stylized proportions, topology
+                    and character modeling workflows.
+                </p>
+
+                <div class="content-tags">
+
+                    <span>
+                        <img src="img/icons/blender.svg"
+                             alt=""
+                             class="tag-icon">
+                        Blender
+                    </span>
+
+                    <span>Character Modeling</span>
+                    <span>Topology</span>
+                    <span>Texturing</span>
+                    <span>Animation</span>
+                    <span>Weight Painting</span>
+                    <span>UV Mapping</span>
+
+                </div>
+
+                <h3 class="gallery-title">
+                    Project Gallery
+                </h3>
+
+                <div class="project-gallery">
+
+                    <img src="img/mickey1.png"
+                         alt="Mickey render 1"
+                         loading="lazy"
+                         decoding="async">
+
+                    <img src="img/mickey2.png"
+                         alt="Mickey render 2"
+                         loading="lazy"
+                         decoding="async">
+
+                    <img src="img/mickey3.png"
+                         alt="Mickey render 3"
+                         loading="lazy"
+                         decoding="async">
+
+                    <img src="img/mickey4.png"
+                         alt="Mickey render 4"
+                         loading="lazy"
+                         decoding="async">
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 04: LUIGI -->
+        <article class="project-card grid-card modelado animacion"
+                 style="background-image: url('img/luigi.png');">
+
+            <button class="project-header"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="luigiContent">
+
+                <span class="project-header-info">
+
+                    <span class="project-card-category">
+                        04 / CHARACTER ART
+                    </span>
+
+                    <span class="project-card-title">
+                        3D Model of Luigi
+                    </span>
+
+                </span>
+
+                <span class="arrow" aria-hidden="true">
+                    <svg class="arrow-icon">
+                        <use href="#icon-arrow-down"></use>
+                    </svg>
+                </span>
+
+            </button>
+
+            <div id="luigiContent" class="project-content">
+
+                <span class="content-category">
+                    CHARACTER MODELING / ANIMATION
+                </span>
+
+                <h2>Luigi Character Recreation</h2>
+
+                <p>
+                    A low-poly 3D character recreation developed in Blender,
+                    focused on character proportions, clean topology
+                    and stylized modeling techniques.
+                </p>
+
+                <div class="content-tags">
+
+                    <span>
+                        <img src="img/icons/blender.svg"
+                             alt=""
+                             class="tag-icon">
+                        Blender
+                    </span>
+
+                    <span>Character Modeling</span>
+                    <span>Topology</span>
+                    <span>Texturing</span>
+                    <span>Animation</span>
+                    <span>Weight Painting</span>
+                    <span>UV Mapping</span>
+
+                </div>
+
+                <h3 class="gallery-title">
+                    Project Gallery
+                </h3>
+
+                <div class="project-gallery">
+
+                    <img src="img/luigi1.png"
+                         alt="Luigi render 1"
+                         loading="lazy"
+                         decoding="async">
+
+                    <img src="img/luigi2.png"
+                         alt="Luigi render 2"
+                         loading="lazy"
+                         decoding="async">
+
+                    <img src="img/luigi3.png"
+                         alt="Luigi render 3"
+                         loading="lazy"
+                         decoding="async">
+
+                    <img src="img/luigi4.png"
+                         alt="Luigi render 4"
+                         loading="lazy"
+                         decoding="async">
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 05: BATMAN -->
+        <article class="project-card grid-card modelado animacion"
+                 style="background-image: url('img/batman.png');">
+
+            <button class="project-header"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="batmanContent">
+
+                <span class="project-header-info">
+
+                    <span class="project-card-category">
+                        05 / CHARACTER ART
+                    </span>
+
+                    <span class="project-card-title">
+                        3D Model of Batman
+                    </span>
+
+                </span>
+
+                <span class="arrow" aria-hidden="true">
+                    <svg class="arrow-icon">
+                        <use href="#icon-arrow-down"></use>
+                    </svg>
+                </span>
+
+            </button>
+
+            <div id="batmanContent" class="project-content">
+
+                <span class="content-category">
+                    CHARACTER MODELING / ANIMATION
+                </span>
+
+                <h2>Batman Character Recreation</h2>
+
+                <p>
+                    A low-poly 3D character recreation created in Blender,
+                    focused on stylized modeling, character proportions
+                    and topology.
+                </p>
+
+                <div class="content-tags">
+
+                    <span>
+                        <img src="img/icons/blender.svg"
+                             alt=""
+                             class="tag-icon">
+                        Blender
+                    </span>
+
+                    <span>Character Modeling</span>
+                    <span>Topology</span>
+                    <span>Texturing</span>
+                    <span>Animation</span>
+                    <span>Weight Painting</span>
+                    <span>UV Mapping</span>
+
+                </div>
+
+                <h3 class="gallery-title">
+                    Project Gallery
+                </h3>
+
+                <div class="project-gallery">
+
+                    <img src="img/batman1.png"
+                         alt="Batman render 1"
+                         loading="lazy"
+                         decoding="async">
+
+                    <img src="img/batman2.png"
+                         alt="Batman render 2"
+                         loading="lazy"
+                         decoding="async">
+
+                    <img src="img/batman3.png"
+                         alt="Batman render 3"
+                         loading="lazy"
+                         decoding="async">
+
+                    <img src="img/batman4.png"
+                         alt="Batman render 4"
+                         loading="lazy"
+                         decoding="async">
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT ME -->
+<section id="about" class="section reveal">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            THE PERSON BEHIND THE PROJECTS
+        </span>
+
+        <h2>About <em>Me</em>.</h2>
+
+    </div>
+
+    <div class="about-layout">
+
+        <div class="about-main">
+
+            <span class="about-eyebrow">
+                DESIGN + DEVELOPMENT
+            </span>
+
+            <h3>
+                Creativity meets
+                <span>problem-solving.</span>
+            </h3>
+
+            <p class="about-lead">
+                I'm a Game Design and Digital Animation student
+                at Loyola University in Spain.
+            </p>
+
+            <p>
+                My work explores gameplay programming, level design,
+                prototyping, UX/UI and 3D art. I enjoy taking an idea
+                from its initial concept to an interactive experience.
+            </p>
+
+            <p>
+                I'm especially interested in designing mechanics,
+                understanding how different systems interact
+                and solving the challenges that appear during development.
+            </p>
+
+        </div>
+
+        <div class="about-highlights">
+
+            <div class="about-highlight">
+
+                <span>01 / DESIGN</span>
+
+                <h4>Gameplay &amp; Level Design</h4>
+
+                <p>
+                    Mechanics, player progression and interactive challenges.
+                </p>
+
+            </div>
+
+            <div class="about-highlight">
+
+                <span>02 / DEVELOPMENT</span>
+
+                <h4>Gameplay Programming</h4>
+
+                <p>
+                    Prototyping and implementing interconnected game systems.
+                </p>
+
+            </div>
+
+            <div class="about-highlight">
+
+                <span>03 / ART</span>
+
+                <h4>3D Art &amp; Animation</h4>
+
+                <p>
+                    Modeling, texturing and character creation workflows.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills" class="section reveal">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            WHAT I WORK WITH
+        </span>
+
+        <h2>My <em>Skills</em>.</h2>
+
+        <p>
+            A combination of creative and technical disciplines
+            applied throughout my projects.
+        </p>
+
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <span class="skill-number">01 / DESIGN</span>
+            <h3>Game Design</h3>
+            <p>Gameplay concepts, mechanics and player experience.</p>
+        </div>
+
+        <div class="skill-card">
+            <span class="skill-number">02 / LEVELS</span>
+            <h3>Level Design</h3>
+            <p>Player progression, environments and gameplay challenges.</p>
+        </div>
+
+        <div class="skill-card">
+            <span class="skill-number">03 / PROGRAMMING</span>
+            <h3>Gameplay Programming</h3>
+            <p>Implementing mechanics and interactive systems.</p>
+        </div>
+
+        <div class="skill-card">
+            <span class="skill-number">04 / DEVELOPMENT</span>
+            <h3>Prototyping</h3>
+            <p>Testing gameplay ideas through functional prototypes.</p>
+        </div>
+
+        <div class="skill-card">
+            <span class="skill-number">05 / INTERFACE</span>
+            <h3>UX / UI Design</h3>
+            <p>Designing interfaces and improving user interaction.</p>
+        </div>
+
+        <div class="skill-card">
+            <span class="skill-number">06 / 3D ART</span>
+            <h3>3D Modeling</h3>
+            <p>Hard-surface and stylized character modeling.</p>
+        </div>
+
+        <div class="skill-card">
+            <span class="skill-number">07 / ANIMATION</span>
+            <h3>3D Animation</h3>
+            <p>Character animation and related production workflows.</p>
+        </div>
+
+        <div class="skill-card">
+            <span class="skill-number">08 / AUDIO</span>
+            <h3>Audio Integration</h3>
+            <p>Integrating audio into interactive experiences.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SOFTWARE & TOOLS -->
+<section id="software" class="section reveal">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            DEVELOPMENT WORKFLOW
+        </span>
+
+        <h2>Software &amp; <em>Tools</em>.</h2>
+
+    </div>
+
+    <div class="software-grid">
+
+        <div class="software-card">
+            <img src="img/icons/unity.svg" alt="" class="software-icon">
+            <div>
+                <span>GAME ENGINE</span>
+                <strong>Unity</strong>
+            </div>
+        </div>
+
+        <div class="software-card">
+            <img src="img/icons/csharp.svg" alt="" class="software-icon">
+            <div>
+                <span>PROGRAMMING</span>
+                <strong>C#</strong>
+            </div>
+        </div>
+
+        <div class="software-card">
+            <img src="img/icons/blender.svg" alt="" class="software-icon">
+            <div>
+                <span>3D CREATION</span>
+                <strong>Blender</strong>
+            </div>
+        </div>
+
+        <div class="software-card">
+            <img src="img/icons/photoshop.svg" alt="" class="software-icon">
+            <div>
+                <span>IMAGE EDITING</span>
+                <strong>Photoshop</strong>
+            </div>
+        </div>
+
+        <div class="software-card">
+            <img src="img/icons/premiere.svg" alt="" class="software-icon">
+            <div>
+                <span>VIDEO EDITING</span>
+                <strong>Premiere Pro</strong>
+            </div>
+        </div>
+
+        <div class="software-card">
+            <img src="img/icons/visualstudio.svg" alt="" class="software-icon">
+            <div>
+                <span>DEVELOPMENT</span>
+                <strong>Visual Studio</strong>
+            </div>
+        </div>
+
+        <div class="software-card">
+            <img src="img/icons/github.svg" alt="" class="software-icon">
+            <div>
+                <span>VERSION CONTROL</span>
+                <strong>GitHub</strong>
+            </div>
+        </div>
+
+        <div class="software-card">
+            <img src="img/icons/obs.svg" alt="" class="software-icon">
+            <div>
+                <span>RECORDING</span>
+                <strong>OBS</strong>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="section reveal">
+
+    <div class="section-heading">
+
+        <span class="section-label">
+            GET IN TOUCH
+        </span>
+
+        <h2>Let's <em>Connect</em>.</h2>
+
+        <p>
+            Interested in my work or want to get in touch?
+            You can reach me through the following channels.
+        </p>
+
+    </div>
+
+    <div class="contact-box">
+
+        <a href="mailto:pjuarezleon@gmail.com"
+           class="contact-item">
+
+            <span class="contact-icon">
+                <img src="img/icons/email.svg" alt="">
+            </span>
+
+            <span class="contact-info">
+                <small>EMAIL</small>
+                <strong>pjuarezleon@gmail.com</strong>
+            </span>
+
+            <svg class="contact-arrow" aria-hidden="true">
+                <use href="#icon-external"></use>
+            </svg>
+
+        </a>
+
+        <a href="https://www.linkedin.com/in/pablo-ju%C3%A1rez-le%C3%B3n-8456653ba/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="contact-item">
+
+            <span class="contact-icon">
+                <img src="img/icons/linkedin.svg" alt="">
+            </span>
+
+            <span class="contact-info">
+                <small>PROFESSIONAL NETWORK</small>
+                <strong>LinkedIn</strong>
+            </span>
+
+            <svg class="contact-arrow" aria-hidden="true">
+                <use href="#icon-external"></use>
+            </svg>
+
+        </a>
+
+        <a href="https://github.com/pablodyssey"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="contact-item">
+
+            <span class="contact-icon">
+                <img src="img/icons/github.svg" alt="">
+            </span>
+
+            <span class="contact-info">
+                <small>CODE &amp; PROJECTS</small>
+                <strong>GitHub</strong>
+            </span>
+
+            <svg class="contact-arrow" aria-hidden="true">
+                <use href="#icon-external"></use>
+            </svg>
+
+        </a>
+
+        <a href="https://pablodyssey.itch.io"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="contact-item">
+
+            <span class="contact-icon">
+                <img src="img/icons/itchio.svg" alt="">
+            </span>
+
+            <span class="contact-info">
+                <small>PLAY MY GAMES</small>
+                <strong>itch.io</strong>
+            </span>
+
+            <svg class="contact-arrow" aria-hidden="true">
+                <use href="#icon-external"></use>
+            </svg>
+
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="portfolio-footer">
+    <p>© Pablo Juárez León | Game Development Portfolio</p>
+</footer>
+
+
+<!-- BACK TO TOP -->
+<button id="backToTop"
+        class="back-to-top"
+        type="button"
+        aria-label="Back to top"
+        title="Back to top"
+        tabindex="-1">
+
+    <svg aria-hidden="true">
+        <use href="#icon-arrow-up"></use>
+    </svg>
+
+</button>
+
+</body>
+</html>
