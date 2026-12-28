@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="3D Chess Set by Pablo Juárez León. Blender modeling, topology, materials and 3D asset creation.">
+
+    <title>3D Chess Set | Pablo Juárez León</title>
+
+    <link rel="stylesheet" href="./chess-set.css">
+    <script src="./chess-set.js" defer></script>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="navbar project-navbar">
+
+    <a class="logo project-logo" href="../../index.html">
+        Pablo Juárez León
+    </a>
+
+    <nav class="project-nav" aria-label="Project sections">
+        <a href="#overview" class="project-nav-link">Overview</a>
+        <a href="#workflow" class="project-nav-link">Workflow</a>
+        <a href="#knight" class="project-nav-link">Knight Study</a>
+        <a href="#pieces" class="project-nav-link">Chess Pieces</a>
+        <a href="#materials" class="project-nav-link">Materials</a>
+        <a href="#gallery" class="project-nav-link">Gallery</a>
+        <a href="#challenges" class="project-nav-link">Challenges</a>
+    </nav>
+
+    <a class="project-back-btn" href="../../index.html#projects">
+        <span aria-hidden="true">↗</span>
+        <span>Portfolio</span>
+    </a>
+
+    <button
+        class="project-hamburger"
+        id="projectHamburger"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-controls="projectMobileMenu"
+        aria-expanded="false">
+        ☰
+    </button>
+
+</header>
+
+<!-- MOBILE NAVIGATION -->
+<nav
+    class="project-mobile-menu"
+    id="projectMobileMenu"
+    aria-label="Mobile project navigation"
+    inert>
+
+    <span class="mobile-menu-heading">EXPLORE PROJECT</span>
+
+    <a href="#overview" class="mobile-nav-link">Overview</a>
+    <a href="#workflow" class="mobile-nav-link">Workflow</a>
+    <a href="#knight" class="mobile-nav-link">Knight Study</a>
+    <a href="#pieces" class="mobile-nav-link">Chess Pieces</a>
+    <a href="#materials" class="mobile-nav-link">Materials</a>
+    <a href="#gallery" class="mobile-nav-link">Gallery</a>
+    <a href="#challenges" class="mobile-nav-link">Challenges</a>
+
+    <a href="../../index.html#projects" class="mobile-portfolio-link">
+        ↗ Back to Portfolio
+    </a>
+
+</nav>
+
+<main class="case-study">
+
+<!-- HERO -->
+<section class="case-hero" id="top">
+    <div class="case-container">
+
+        <span class="case-eyebrow">
+            3D MODELING / BLENDER / HARD-SURFACE ART
+        </span>
+
+        <h1>3D Chess Set<span class="accent">.</span></h1>
+
+        <p class="case-lead">
+            What began as a classroom assignment to model a single chess
+            knight evolved into a complete chess set. I modeled all six
+            piece types and the chessboard from scratch in Blender,
+            exploring sculpting, modifiers, topology and materials.
+        </p>
+
+        <div class="case-meta">
+
+            <div>
+                <span>SOFTWARE</span>
+                <strong class="case-meta-value">
+                    <img
+                        src="../../img/icons/blender.svg"
+                        alt=""
+                        class="case-tool-icon">
+                    Blender
+                </strong>
+            </div>
+
+            <div>
+                <span>DISCIPLINE</span>
+                <strong>3D Modeling</strong>
+            </div>
+
+            <div>
+                <span>PROJECT TYPE</span>
+                <strong>Academic Project</strong>
+            </div>
+
+            <div>
+                <span>ROLE</span>
+                <strong>Solo Artist</strong>
+            </div>
+
+        </div>
+
+        <div class="case-hero-media">
+            <img
+                src="../../img/ajedrez.png"
+                alt="Complete chess set rendered in Blender"
+                fetchpriority="high">
+
+            <span class="media-caption">
+                3D CHESS SET / BLENDER
+            </span>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECT OVERVIEW -->
+<section id="overview" class="case-section">
+    <div class="case-container">
+
+        <div class="section-heading">
+            <span class="section-index">
+                01 / PROJECT OVERVIEW
+            </span>
+
+            <h2>Beyond the <em>assignment</em>.</h2>
+        </div>
+
+        <div class="overview-grid">
+
+            <div class="overview-description">
+
+                <p class="large-copy">
+                    The original goal was to model a chess knight.
+                    I decided to take the project further.
+                </p>
+
+                <p>
+                    This was one of my first projects while learning
+                    3D modeling in Blender. After completing the knight,
+                    I expanded the assignment by creating the remaining
+                    chess pieces and the board.
+                </p>
+
+                <p>
+                    Working on the complete set gave me the opportunity
+                    to explore different modeling approaches, experiment
+                    with modifiers and better understand how to balance
+                    visual detail with manageable geometry.
+                </p>
+
+            </div>
+
+            <div class="overview-points">
+
+                <div>
+                    <span>01</span>
+                    <strong>Original Objective</strong>
+                    <p>
+                        Model a chess knight for a classroom assignment.
+                    </p>
+                </div>
+
+                <div>
+                    <span>02</span>
+                    <strong>Expanded Scope</strong>
+                    <p>
+                        Create the six unique piece types and the chessboard.
+                    </p>
+                </div>
+
+                <div>
+                    <span>03</span>
+                    <strong>Technical Exploration</strong>
+                    <p>
+                        Explore sculpting, modifiers, topology and materials.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- MODELING WORKFLOW -->
+<section id="workflow" class="case-section tinted">
+    <div class="case-container">
+
+        <div class="section-heading">
+            <span class="section-index">
+                02 / MODELING WORKFLOW
+            </span>
+
+            <h2>From Shapes to <em>Geometry</em>.</h2>
+
+            <p>
+                Each piece presented different modeling challenges,
+                helping me understand how to build and refine 3D geometry.
+            </p>
+        </div>
+
+        <div class="chess-workflow-grid">
+
+            <article class="chess-info-card">
+                <span>01 / BASE MODELING</span>
+                <h3>Building the Pieces</h3>
+
+                <p>
+                    I created each piece from scratch, focusing on
+                    recognizable silhouettes, consistent proportions
+                    and the distinctive details of each design.
+                </p>
+            </article>
+
+            <article class="chess-info-card">
+                <span>02 / MODIFIERS</span>
+                <h3>Shade Smooth &amp; Subdivision Surface</h3>
+
+                <p>
+                    I applied Shade Smooth to soften the appearance
+                    of the surfaces and used the Subdivision Surface
+                    modifier with the subdivision level set to 1.
+                    This helped me achieve smoother shapes while
+                    preserving the recognizable design of each piece.
+                </p>
+            </article>
+
+            <article class="chess-info-card">
+                <span>03 / GEOMETRY</span>
+                <h3>Mesh Optimization</h3>
+
+                <p>
+                    After shaping the models, I simplified unnecessary
+                    geometry where possible, keeping the meshes easier
+                    to manage without losing important visual details.
+                </p>
+            </article>
+
+            <article class="chess-info-card">
+                <span>04 / CHESSBOARD</span>
+                <h3>Board Construction</h3>
+
+                <p>
+                    I built the chessboard from a subdivided surface,
+                    organizing its squares and assigning contrasting
+                    materials to create the checkerboard pattern.
+                </p>
+            </article>
+
+        </div>
+
+        <div class="chess-process-image">
+
+            <img
+                src="../../img/chess-board-topology.png"
+                alt="Chessboard mesh topology in Blender"
+                loading="lazy">
+
+            <div>
+                <span>GEOMETRY STUDY</span>
+                <h3>Understanding the Structure</h3>
+
+                <p>
+                    A closer look at the chessboard's mesh,
+                    showing how its geometry was organized
+                    to define the individual squares.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- KNIGHT STUDY -->
+<section id="knight" class="case-section">
+    <div class="case-container">
+
+        <div class="section-heading">
+            <span class="section-index">
+                03 / CHARACTER MODELING STUDY
+            </span>
+
+            <h2>The Most Complex <em>Piece</em>.</h2>
+
+            <p>
+                The knight was both the original assignment
+                and the most technically demanding piece to model.
+            </p>
+        </div>
+
+        <div class="knight-study-layout">
+
+            <div class="knight-study-image">
+                <img
+                    src="../../img/chess-knight-solid.png"
+                    alt="Chess knight in Blender Solid shading"
+                    loading="lazy">
+            </div>
+
+            <div class="knight-study-copy">
+                <span class="chess-eyebrow">THE KNIGHT</span>
+
+                <h3>Balancing Detail and Simplicity</h3>
+
+                <p>
+                    Unlike the other pieces, the knight required
+                    an organic silhouette, curved surfaces
+                    and several small, intricate details.
+                </p>
+
+                <p>
+                    I explored its shape through sculpting,
+                    which helped me establish the horse's
+                    recognizable features and proportions.
+                </p>
+
+                <p>
+                    Once the overall shape was defined,
+                    I reduced and refined the geometry
+                    to create a simpler, more manageable model
+                    while preserving its essential details.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="knight-topology">
+
+            <div>
+                <span class="chess-eyebrow">MESH ANALYSIS</span>
+                <h3>Working with Topology</h3>
+
+                <p>
+                    The knight taught me the importance of controlling
+                    mesh density when working with complex shapes.
+                </p>
+
+                <p>
+                    I learned to identify where additional geometry
+                    was useful and where vertices could be reduced
+                    without significantly affecting the final silhouette.
+                </p>
+            </div>
+
+            <img
+                src="../../img/chess-knight-wireframe.png"
+                alt="Knight mesh topology in Blender"
+                loading="lazy">
+
+        </div>
+
+    </div>
+</section>
+
+<!-- PIECE COLLECTION -->
+<section id="pieces" class="case-section tinted">
+    <div class="case-container">
+
+        <div class="section-heading chess-collection-heading">
+
+            <span class="section-index">
+                3D MODELING / PIECE COLLECTION
+            </span>
+
+            <h2>
+                Every Piece, <em>Crafted from Scratch</em>.
+            </h2>
+
+            <p>
+                Six distinct chess piece designs, individually modeled
+                in Blender and brought together as a complete collection.
+            </p>
+
+        </div>
+
+        <div class="chess-pieces-grid">
+
+            <article class="chess-piece-card">
+                <div class="chess-piece-image">
+                    <img src="../../img/chess-king.png" alt="King chess piece" loading="lazy">
+                </div>
+                <span>01 / THE KING</span>
+                <h3>King</h3>
+            </article>
+
+            <article class="chess-piece-card">
+                <div class="chess-piece-image">
+                    <img src="../../img/chess-queen.png" alt="Queen chess piece" loading="lazy">
+                </div>
+                <span>02 / THE QUEEN</span>
+                <h3>Queen</h3>
+            </article>
+
+            <article class="chess-piece-card">
+                <div class="chess-piece-image">
+                    <img src="../../img/chess-bishop.png" alt="Bishop chess piece" loading="lazy">
+                </div>
+                <span>03 / THE BISHOP</span>
+                <h3>Bishop</h3>
+            </article>
+
+            <article class="chess-piece-card featured-piece">
+                <div class="chess-piece-image">
+                    <img src="../../img/chess-knight.png" alt="Knight chess piece" loading="lazy">
+                </div>
+                <span>04 / THE KNIGHT</span>
+                <h3>Knight</h3>
+                <small>Original Assignment</small>
+            </article>
+
+            <article class="chess-piece-card">
+                <div class="chess-piece-image">
+                    <img src="../../img/chess-rook.png" alt="Rook chess piece" loading="lazy">
+                </div>
+                <span>05 / THE ROOK</span>
+                <h3>Rook</h3>
+            </article>
+
+            <article class="chess-piece-card">
+                <div class="chess-piece-image">
+                    <img src="../../img/chess-pawn.png" alt="Pawn chess piece" loading="lazy">
+                </div>
+                <span>06 / THE PAWN</span>
+                <h3>Pawn</h3>
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- MATERIALS & PRESENTATION -->
+<section id="materials" class="case-section">
+    <div class="case-container">
+
+        <div class="section-heading">
+            <span class="section-index">
+                05 / MATERIALS &amp; PRESENTATION
+            </span>
+
+            <h2>Bringing the Set to <em>Life</em>.</h2>
+
+            <p>
+                Wood textures and a subtle waxed finish helped give
+                the chess pieces a more realistic appearance,
+                while the final composition brought the complete
+                set together in a scene inspired by a real match.
+            </p>
+        </div>
+
+        <div class="chess-materials-layout">
+
+            <div class="chess-materials-image">
+                <img src="../../img/ajedrez4.png" alt="Chess game scene" loading="lazy">
+            </div>
+
+            <div class="chess-materials-copy">
+                <span class="chess-eyebrow">
+                    MATERIALS / SCENE PRESENTATION
+                </span>
+
+                <h3>From Individual Models to a Chess Match</h3>
+
+                <p>
+                    I applied wood textures obtained from external
+                    resources and configured the materials in Blender
+                    to give the pieces and chessboard a consistent
+                    wooden appearance.
+                </p>
+
+                <p>
+                    I then adjusted the materials to create a subtle
+                    waxed finish, giving the pieces a polished look
+                    similar to real wooden chess sets.
+                </p>
+
+                <p>
+                    For the final presentation, I arranged the pieces
+                    across the board to simulate an ongoing chess match,
+                    rather than displaying them only in their
+                    starting positions.
+                </p>
+
+                <p>
+                    This composition brought the individual models
+                    together into a more dynamic scene while highlighting
+                    their shapes, materials and visual consistency.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- FINAL GALLERY -->
+<section id="gallery" class="case-section tinted">
+    <div class="case-container">
+
+        <div class="section-heading">
+            <span class="section-index">
+                06 / FINAL RENDERS
+            </span>
+
+            <h2>The Complete <em>Collection</em>.</h2>
+
+            <p>
+                Different perspectives of the finished chess set,
+                highlighting the models, their details
+                and the overall composition.
+            </p>
+        </div>
+
+        <div class="chess-gallery">
+
+            <img
+                src="../../img/ajedrez1.png"
+                alt="Chess set render"
+                loading="lazy">
+
+            <img
+                src="../../img/ajedrez2.png"
+                alt="Chess set close-up"
+                loading="lazy">
+
+            <img
+                src="../../img/ajedrez3.png"
+                alt="Chess pieces render"
+                loading="lazy">
+
+        </div>
+
+    </div>
+</section>
+
+<!-- CHALLENGES & LEARNING -->
+<section id="challenges" class="case-section">
+    <div class="case-container">
+
+        <div class="section-heading">
+            <span class="section-index">
+                07 / CHALLENGES &amp; LEARNING
+            </span>
+
+            <h2>Learning Through <em>Modeling</em>.</h2>
+        </div>
+
+        <div class="chess-challenges-grid">
+
+            <article class="chess-info-card">
+                <span>01 / COMPLEX GEOMETRY</span>
+                <h3>Modeling the Knight</h3>
+
+                <p>
+                    The knight's organic shape and detailed features
+                    made it the most challenging piece,
+                    requiring careful control of its geometry.
+                </p>
+            </article>
+
+            <article class="chess-info-card">
+                <span>02 / MESH OPTIMIZATION</span>
+                <h3>Reducing Unnecessary Geometry</h3>
+
+                <p>
+                    I learned how to simplify meshes while preserving
+                    the important shapes and details of each model.
+                </p>
+            </article>
+
+            <article class="chess-info-card">
+                <span>03 / BLENDER WORKFLOW</span>
+                <h3>Understanding Modifiers</h3>
+
+                <p>
+                    Using Shade Smooth and Subdivision Surface helped
+                    me understand how to improve the appearance
+                    of 3D models while controlling their geometry.
+                </p>
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- FINAL SHOWCASE -->
+<section id="showcase-final" class="case-section final-section">
+    <div class="case-container">
+
+        <span class="section-index">
+            FINAL PROJECT SHOWCASE
+        </span>
+
+        <h2>
+            From One Piece to a <em>Complete Set</em>.
+        </h2>
+
+        <p>
+            What began as a simple modeling exercise became
+            a complete chess collection and an opportunity
+            to develop my skills in Blender.
+        </p>
+
+        <div class="chess-final-video">
+            <video
+                controls
+                preload="metadata"
+                playsinline
+                aria-label="3D Chess Set Showcase">
+
+                <source
+                    src="../../videos/chess-showcase.mp4"
+                    type="video/mp4">
+
+                Your browser does not support HTML5 video.
+            </video>
+        </div>
+
+        <div class="final-actions">
+            <a href="../../index.html#projects" class="case-btn">
+                ↗ Back to Portfolio
+            </a>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="portfolio-footer">
+    <p>© Pablo Juárez León | Game Development Portfolio</p>
+</footer>
+
+<!-- BACK TO TOP -->
+<button
+    id="backToTop"
+    class="back-to-top"
+    type="button"
+    aria-label="Back to top"
+    title="Back to top"
+    tabindex="-1">
+    ↑
+</button>
+
+</body>
+</html>
