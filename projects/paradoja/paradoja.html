@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="La Paradoja del Espejo, a cooperative puzzle-platformer developed during SevillaJam 6 and independently improved by Pablo Juárez León.">
+    <title>La Paradoja del Espejo | Pablo Juárez León</title>
+    <link rel="stylesheet" href="./paradoja.css">
+    <script src="./paradoja.js" defer></script>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<header class="navbar project-navbar">
+    <a class="logo project-logo" href="../../index.html">Pablo Juárez León</a>
+
+    <nav class="project-nav" aria-label="Project sections">
+        <a href="#overview" class="project-nav-link">Overview</a>
+        <a href="#story" class="project-nav-link">Story</a>
+        <a href="#jam" class="project-nav-link">Game Jam</a>
+        <a href="#levels" class="project-nav-link">Level Design</a>
+        <a href="#modeling" class="project-nav-link">3D Modeling</a>
+        <a href="#postjam" class="project-nav-link">Post-Jam</a>
+        <a href="#improvements" class="project-nav-link">Improvements</a>
+        <a href="#showcase" class="project-nav-link">Showcase</a>
+    </nav>
+
+    <a class="project-back-btn" href="../../index.html#projects">
+        <span aria-hidden="true">↗</span>
+        <span>Portfolio</span>
+    </a>
+
+    <button class="project-hamburger" id="projectHamburger"
+            type="button" aria-label="Open navigation menu"
+            aria-controls="projectMobileMenu" aria-expanded="false">
+        ☰
+    </button>
+</header>
+
+<!-- MOBILE NAVIGATION -->
+<nav class="project-mobile-menu" id="projectMobileMenu"
+     aria-label="Mobile project navigation" inert>
+
+    <span class="mobile-menu-heading">EXPLORE PROJECT</span>
+
+    <a href="#overview" class="mobile-nav-link">Overview</a>
+    <a href="#story" class="mobile-nav-link">Story</a>
+    <a href="#jam" class="mobile-nav-link">Game Jam</a>
+    <a href="#levels" class="mobile-nav-link">Level Design</a>
+    <a href="#modeling" class="mobile-nav-link">3D Modeling</a>
+    <a href="#postjam" class="mobile-nav-link">Post-Jam</a>
+    <a href="#improvements" class="mobile-nav-link">Improvements</a>
+    <a href="#showcase" class="mobile-nav-link">Showcase</a>
+
+    <a href="../../index.html#projects" class="mobile-portfolio-link">
+        ↗ Back to Portfolio
+    </a>
+</nav>
+
+<main class="case-study">
+
+<!-- HERO -->
+<section class="case-hero" id="top">
+    <div class="case-container">
+        <span class="case-eyebrow">GAME DEVELOPMENT / UNITY / GAME JAM</span>
+
+        <h1>La Paradoja del <em>Espejo</em><span class="accent">.</span></h1>
+
+        <p class="case-lead">
+            Two mirrored worlds. Two players who depend on each other.
+            One final choice that challenges everything they have learned.
+        </p>
+
+        <p class="case-intro">
+            A cooperative puzzle-platformer created by a five-person team
+            during SevillaJam 6. I contributed to the narrative concept,
+            modeled the 3D environments and designed the five levels.
+            After the jam, I continued developing the project independently,
+            rebuilding its movement systems, integrating 3D characters
+            and animations, and refining the gameplay.
+        </p>
+
+        <div class="case-meta">
+            <div>
+                <span>ENGINE</span>
+                <strong class="case-meta-value">
+                    <img src="../../img/icons/unity.svg" alt="" class="case-tool-icon">
+                    Unity
+                </strong>
+            </div>
+            <div>
+                <span>SOFTWARE</span>
+                <strong class="case-meta-value">
+                    <img src="../../img/icons/blender.svg" alt="" class="case-tool-icon">
+                    Blender
+                </strong>
+            </div>
+            <div>
+                <span>EVENT</span>
+                <strong>SevillaJam 6</strong>
+            </div>
+            <div>
+                <span>TEAM</span>
+                <strong>5 Members</strong>
+            </div>
+            <div>
+                <span>YEAR</span>
+                <strong>2026</strong>
+            </div>
+        </div>
+
+        <div class="case-hero-media">
+            <img src="../../img/paradoja-cover.png"
+                 alt="La Paradoja del Espejo game cover"
+                 fetchpriority="high">
+            <span class="media-caption">LA PARADOJA DEL ESPEJO / UNITY</span>
+        </div>
+
+        <div class="paradoja-hero-actions">
+            <a href="#jam" class="paradoja-btn paradoja-btn-primary">
+                Explore the Game Jam
+            </a>
+            <a href="#postjam" class="paradoja-btn paradoja-btn-secondary">
+                Explore My Improvements
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECT OVERVIEW -->
+<section id="overview" class="case-section">
+    <div class="case-container">
+        <div class="section-heading">
+            <span class="section-index">01 / PROJECT OVERVIEW</span>
+            <h2>Two Worlds. <em>One Connection.</em></h2>
+        </div>
+
+        <div class="paradoja-overview-grid">
+            <div class="paradoja-overview-copy">
+                <p class="large-copy">
+                    La Paradoja del Espejo is a local cooperative game
+                    built around mirrored movement, communication and
+                    challenges that require both players to work together.
+                </p>
+                <p>
+                    Two players control characters living on opposite
+                    sides of a mirrored world. What appears on the left
+                    for one character appears on the right for the other.
+                </p>
+                <p>
+                    One world is bright and peaceful in appearance,
+                    while the other is dark and dangerous. Despite
+                    their differences, both characters must cooperate
+                    to overcome obstacles and reach the end.
+                </p>
+            </div>
+
+            <div class="paradoja-overview-facts">
+                <div><span>01 / GENRE</span><strong>Cooperative Puzzle-Platformer</strong></div>
+                <div><span>02 / PLAYERS</span><strong>2 Local Players</strong></div>
+                <div><span>03 / CONTROLS</span><strong>Keyboard &amp; Controller</strong></div>
+                <div><span>04 / LEVELS</span><strong>5 Different Challenges</strong></div>
+                <div><span>05 / CORE MECHANIC</span><strong>Mirrored Cooperation</strong></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- STORY -->
+<section id="story" class="case-section tinted">
+    <div class="case-container">
+        <div class="section-heading">
+            <span class="section-index">02 / STORY &amp; CONCEPT</span>
+            <h2>Reflections of <em>Opposite Worlds.</em></h2>
+        </div>
+
+        <div class="paradoja-story-layout">
+            <div class="paradoja-story-world paradoja-world-light">
+                <span>THE LIGHT WORLD</span>
+                <h3>A Beautiful Illusion</h3>
+                <p>
+                    A bright world filled with peaceful landscapes,
+                    where danger can still hide beneath the surface.
+                    Even something as ordinary as water can become
+                    a deadly obstacle.
+                </p>
+                <img src="../../img/paradoja-world-light.png"
+                     alt="Bright world environment" loading="lazy">
+            </div>
+
+            <div class="paradoja-story-world paradoja-world-dark">
+                <span>THE DARK WORLD</span>
+                <h3>A Hostile Reflection</h3>
+                <p>
+                    On the opposite side lies a darker reality,
+                    where lava and dangerous environments replace
+                    the apparent tranquility of the other world.
+                </p>
+                <img src="../../img/paradoja-world-dark.png"
+                     alt="Dark world environment" loading="lazy">
+            </div>
+        </div>
+
+        <div class="paradoja-story-narrative">
+            <span class="paradoja-eyebrow">THE PARADOX</span>
+            <h3>They Need Each Other to Survive.</h3>
+            <p>
+                Although they inhabit opposite realities, the two
+                characters are connected. Each challenge forces them
+                to communicate, coordinate their actions and help
+                one another progress.
+            </p>
+            <p>
+                Their survival depends on this connection.
+                If one character falls, both must start again.
+            </p>
+            <p>
+                But after overcoming every challenge together,
+                they reach a mysterious portal that leads them
+                to one final confrontation.
+            </p>
+            <p class="paradoja-story-highlight">
+                Only one of them can leave alive.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- GAME JAM -->
+<section id="jam" class="case-section">
+    <div class="case-container">
+        <div class="section-heading">
+            <span class="section-index">03 / GAME JAM DEVELOPMENT</span>
+            <h2>Built in <em>48 Hours.</em></h2>
+            <p>
+                La Paradoja del Espejo began during SevillaJam 6,
+                held from June 26 to 28, 2026, at Universidad Loyola
+                in Seville.
+            </p>
+        </div>
+
+        <div class="paradoja-jam-grid">
+            <div class="paradoja-jam-description">
+                <span class="paradoja-eyebrow">THE ORIGINAL DEVELOPMENT</span>
+                <h3>Creating a Game Under Pressure</h3>
+                <p>
+                    Working in a team of five, we developed a playable
+                    cooperative game within the limited time available.
+                    The goal was to build five distinct challenges around
+                    the concept of two connected, mirrored worlds.
+                </p>
+                <p>
+                    I helped develop the game's narrative concept,
+                    created the 3D environment models, designed the
+                    levels and contributed to their implementation
+                    in Unity.
+                </p>
+                <p>
+                    My main responsibilities were 3D modeling and
+                    level design, while other team members focused
+                    primarily on programming and interface development.
+                </p>
+            </div>
+
+            <div class="paradoja-jam-facts">
+                <div><span>EVENT</span><strong>SevillaJam 6</strong></div>
+                <div><span>DATES</span><strong>June 26-28, 2026</strong></div>
+                <div><span>TEAM SIZE</span><strong>5 Developers</strong></div>
+                <div><span>MY ROLE</span><strong>3D Artist / Level Designer</strong></div>
+            </div>
+        </div>
+
+        <div class="paradoja-jam-links">
+            <a href="https://itch.io/jam/sevillajam-6"
+               target="_blank" rel="noopener noreferrer"
+               class="paradoja-btn paradoja-btn-secondary">
+                ↗ SevillaJam 6
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- GAMEPLAY MECHANICS -->
+<section id="mechanics" class="case-section tinted">
+    <div class="case-container">
+        <div class="section-heading">
+            <span class="section-index">04 / GAMEPLAY MECHANICS</span>
+            <h2>Cooperation Through <em>Reflection.</em></h2>
+        </div>
+
+        <div class="paradoja-feature-grid">
+            <article class="paradoja-feature-card">
+                <span>01 / MIRRORED WORLDS</span>
+                <h3>Opposite Perspectives</h3>
+                <p>
+                    Both characters inhabit mirrored environments,
+                    creating opposite perspectives and movement directions.
+                </p>
+            </article>
+
+            <article class="paradoja-feature-card">
+                <span>02 / LOCAL CO-OP</span>
+                <h3>Two Players, One Goal</h3>
+                <p>
+                    Designed for two local players using a keyboard
+                    and a controller, with challenges that require
+                    communication and coordination.
+                </p>
+            </article>
+
+            <article class="paradoja-feature-card">
+                <span>03 / SHARED CONSEQUENCES</span>
+                <h3>Survive Together</h3>
+                <p>
+                    During the cooperative challenges, when one player
+                    falls into a deadly area, both return to their
+                    respective starting positions.
+                </p>
+            </article>
+
+            <article class="paradoja-feature-card">
+                <span>04 / DIFFERENT CHALLENGES</span>
+                <h3>Five Gameplay Experiences</h3>
+                <p>
+                    Each level introduces a different way for the two
+                    players to interact, from turn-based movement
+                    to shared controls and cooperative mechanisms.
+                </p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- LEVEL DESIGN -->
+<section id="levels" class="case-section">
+    <div class="case-container">
+        <div class="section-heading">
+            <span class="section-index">05 / LEVEL DESIGN</span>
+            <h2>Five Levels. <em>Five Challenges.</em></h2>
+            <p>
+                I designed the environments and organized the obstacles,
+                interactive elements and progression of the five levels
+                during the Game Jam.
+            </p>
+        </div>
+
+        <div class="paradoja-level-list">
+
+            <article class="paradoja-level">
+                <div class="paradoja-level-image">
+                    <img src="../../img/paradoja-level1.png"
+                         alt="First level with falling tiles" loading="lazy">
+                </div>
+                <div class="paradoja-level-copy">
+                    <span>LEVEL 01 / TURN-BASED CHALLENGE</span>
+                    <h3>The Path of Trust</h3>
+                    <p>
+                        Players must cross a path of tiles, some of which
+                        are safe while others collapse. Movement is limited
+                        by a turn-based system, requiring both players
+                        to plan their steps.
+                    </p>
+                    <p>
+                        The first player begins with one step, after which
+                        turns alternate every two tiles. Both players
+                        must reach the end to progress.
+                    </p>
+                </div>
+            </article>
+
+            <article class="paradoja-level">
+                <div class="paradoja-level-image">
+                    <img src="../../img/paradoja-level2.png"
+                         alt="Second level maze" loading="lazy">
+                </div>
+                <div class="paradoja-level-copy">
+                    <span>LEVEL 02 / LIGHT &amp; EXPLORATION</span>
+                    <h3>Through the Darkness</h3>
+                    <p>
+                        Both players navigate mirrored mazes, but one
+                        initially has no light. Switches allow them
+                        to illuminate their partner's environment.
+                    </p>
+                    <p>
+                        Players can progress independently in some areas,
+                        but they must eventually activate the final
+                        switches to unlock the doors between them.
+                    </p>
+                </div>
+            </article>
+
+            <article class="paradoja-level">
+                <div class="paradoja-level-image">
+                    <img src="../../img/paradoja-level3.png"
+                         alt="Third level with moving platforms" loading="lazy">
+                </div>
+                <div class="paradoja-level-copy">
+                    <span>LEVEL 03 / COOPERATIVE PLATFORMS</span>
+                    <h3>Connected Paths</h3>
+                    <p>
+                        Both players encounter levers that control
+                        platforms in the other character's world.
+                    </p>
+                    <p>
+                        Progress depends on activating mechanisms
+                        for the other player, coordinating movement
+                        and helping each other cross the gaps.
+                    </p>
+                </div>
+            </article>
+
+            <article class="paradoja-level">
+                <div class="paradoja-level-image">
+                    <img src="../../img/paradoja-level4.png"
+                         alt="Fourth level obstacle course" loading="lazy">
+                </div>
+                <div class="paradoja-level-copy">
+                    <span>LEVEL 04 / SHARED MOVEMENT</span>
+                    <h3>Mirrored Movement</h3>
+                    <p>
+                        Both characters move forward automatically
+                        and must avoid obstacles along their paths.
+                    </p>
+                    <p>
+                        Their mirrored movement creates an unusual
+                        control challenge: the same directional input
+                        produces opposite movements for each character.
+                        Players must coordinate their actions and jumps
+                        to survive.
+                    </p>
+                </div>
+            </article>
+
+            <article class="paradoja-level">
+                <div class="paradoja-level-image">
+                    <img src="../../img/paradoja-level5.png"
+                         alt="Final confrontation arena" loading="lazy">
+                </div>
+                <div class="paradoja-level-copy">
+                    <span>LEVEL 05 / FINAL CONFRONTATION</span>
+                    <h3>The Final Paradox</h3>
+                    <p>
+                        After cooperating throughout the game,
+                        the two characters are forced to fight
+                        one another.
+                    </p>
+                    <p>
+                        Each player has three hearts and attacks
+                        deal half a heart of damage when close
+                        enough to hit the opponent. Only one
+                        character can survive the final challenge.
+                    </p>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- 3D MODELING -->
+<section id="modeling" class="case-section tinted">
+    <div class="case-container">
+        <div class="section-heading">
+            <span class="section-index">06 / 3D ENVIRONMENT ART</span>
+            <h2>Building the <em>Mirrored Worlds.</em></h2>
+            <p>
+                During the Game Jam, I created the 3D environment models
+                and designed the spaces that formed the five levels.
+            </p>
+        </div>
+
+        <div class="paradoja-modeling-layout">
+            <div class="paradoja-modeling-copy">
+                <span class="paradoja-eyebrow">MY GAME JAM CONTRIBUTION</span>
+                <h3>From Models to Playable Environments</h3>
+                <p>
+                    My work involved creating the environment assets
+                    and arranging them into levels that supported
+                    each gameplay mechanic.
+                </p>
+                <p>
+                    I focused on the visual differences between the
+                    bright and dark worlds, the placement of obstacles
+                    and the organization of interactive elements.
+                </p>
+                <p>
+                    The goal was to make each level recognizable
+                    while maintaining the mirrored structure
+                    that defines the game.
+                </p>
+            </div>
+
+            <div class="paradoja-modeling-image">
+                <img src="../../img/paradoja-modeling.png"
+                     alt="Environment models created for the game"
+                     loading="lazy">
+            </div>
+        </div>
+
+        <div class="paradoja-modeling-gallery">
+            <img src="../../img/paradoja-environment1.png"
+                 alt="Environment modeling example" loading="lazy">
+            <img src="../../img/paradoja-environment2.png"
+                 alt="Level environment example" loading="lazy">
+            <img src="../../img/paradoja-environment3.png"
+                 alt="3D environment assets" loading="lazy">
+        </div>
+    </div>
+</section>
+
+<!-- ORIGINAL VERSION -->
+<section id="original" class="case-section">
+    <div class="case-container">
+        <div class="section-heading">
+            <span class="section-index">07 / ORIGINAL GAME JAM VERSION</span>
+            <h2>Playable, but <em>Unpolished.</em></h2>
+            <p>
+                The version submitted during the Game Jam contained
+                all five playable levels, but the limited development
+                time left several gameplay systems in need of refinement.
+            </p>
+        </div>
+
+        <div class="paradoja-original-grid">
+            <div class="paradoja-original-copy">
+                <h3>Challenges of the First Version</h3>
+                <p>
+                    One of the clearest examples was the first level.
+                    Small movements could sometimes consume additional
+                    steps, while certain positions made movement
+                    unnecessarily difficult.
+                </p>
+                <p>
+                    Tile detection was also inconsistent. Dangerous
+                    tiles did not always count towards movement,
+                    and players could sometimes exploit the edges
+                    to avoid the intended step restrictions.
+                </p>
+                <p>
+                    These issues made the challenge less reliable
+                    than originally intended and became an important
+                    focus of my independent development.
+                </p>
+            </div>
+
+            <div class="paradoja-video-card">
+                <span>GAME JAM VERSION / ORIGINAL GAMEPLAY</span>
+                <video controls preload="metadata" playsinline>
+                    <source src="../../videos/paradoja-jam-gameplay.mp4"
+                            type="video/mp4">
+                    Your browser does not support HTML5 video.
+                </video>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- POST-JAM DEVELOPMENT -->
+<section id="postjam" class="case-section paradoja-postjam-intro">
+    <div class="case-container">
+        <span class="section-index">PART II / INDEPENDENT DEVELOPMENT</span>
+        <h2>Beyond the <em>Game Jam.</em></h2>
+
+        <p class="large-copy">
+            After SevillaJam 6, I decided to continue developing
+            La Paradoja del Espejo entirely on my own.
+        </p>
+
+        <p>
+            My goal was not to replace the original concept,
+            but to improve how the game felt and functioned.
+            This required rebuilding important systems,
+            adapting existing scripts and integrating
+            new visual elements.
+        </p>
+
+        <div class="paradoja-postjam-points">
+            <div><span>01</span><strong>Character Modeling</strong></div>
+            <div><span>02</span><strong>Animation Integration</strong></div>
+            <div><span>03</span><strong>Movement Reconstruction</strong></div>
+            <div><span>04</span><strong>Gameplay Refinement</strong></div>
+        </div>
+    </div>
+</section>
+
+<!-- CHARACTER MODELING -->
+<section id="characters" class="case-section">
+    <div class="case-container">
+        <div class="section-heading">
+            <span class="section-index">08 / CHARACTER MODELING</span>
+            <h2>Giving the Characters <em>Form.</em></h2>
+            <p>
+                One of my first improvements was creating and
+                integrating 3D character models to replace
+                the original visual representation.
+            </p>
+        </div>
+
+        <div class="paradoja-character-grid">
+            <div class="paradoja-character-card">
+                <img src="../../img/paradoja-character-light.png"
+                     alt="Light world character model" loading="lazy">
+                <span>CHARACTER 01</span>
+                <h3>The Light World</h3>
+            </div>
+
+            <div class="paradoja-character-card">
+                <img src="../../img/paradoja-character-dark.png"
+                     alt="Dark world character model" loading="lazy">
+                <span>CHARACTER 02</span>
+                <h3>The Dark World</h3>
+            </div>
+        </div>
+
+        <div class="paradoja-character-description">
+            <p>
+                I modeled both characters in Blender and integrated
+                them into Unity, adapting their hierarchy and
+                orientation to work with the movement controller.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ANIMATION INTEGRATION -->
+<section id="animations" class="case-section tinted">
+    <div class="case-container">
+        <div class="section-heading">
+            <span class="section-index">09 / ANIMATION INTEGRATION</span>
+            <h2>Bringing Movement <em>to Life.</em></h2>
+        </div>
+
+        <div class="paradoja-animation-layout">
+            <div class="paradoja-animation-copy">
+                <span class="paradoja-eyebrow">UNITY / MIXAMO</span>
+                <h3>Connecting Animations and Gameplay</h3>
+                <p>
+                    After modeling the characters, I used animations
+                    obtained from Mixamo and integrated them
+                    into Unity's Animator system.
+                </p>
+                <p>
+                    I adapted the character controller to coordinate
+                    movement and animation states, including running,
+                    jumping, falling and interactions.
+                </p>
+                <p>
+                    This required additional work to ensure that
+                    the character models rotated correctly
+                    and responded to gameplay actions.
+                </p>
+            </div>
+
+            <div class="paradoja-video-card">
+                <span>CHARACTER ANIMATION SHOWCASE</span>
+                <video controls preload="metadata" playsinline>
+                    <source src="../../videos/paradoja-animations.mp4"
+                            type="video/mp4">
+                    Your browser does not support HTML5 video.
+                </video>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TECHNICAL IMPROVEMENTS -->
+<section id="improvements" class="case-section">
+    <div class="case-container">
+        <div class="section-heading">
+            <span class="section-index">10 / TECHNICAL IMPROVEMENTS</span>
+            <h2>Rebuilding the <em>Gameplay.</em></h2>
+            <p>
+                Improving the game required more than adjusting
+                a few values. Several interconnected systems
+                needed to be adapted and refined.
+            </p>
+        </div>
+
+        <div class="paradoja-feature-grid">
+            <article class="paradoja-feature-card">
+                <span>01 / MOVEMENT</span>
+                <h3>Rigidbody to CharacterController</h3>
+                <p>
+                    I replaced the original Rigidbody-based movement
+                    with CharacterController, then adjusted movement
+                    speed, gravity and jumping to preserve the
+                    intended gameplay feel.
+                </p>
+            </article>
+
+            <article class="paradoja-feature-card">
+                <span>02 / LEVEL LOGIC</span>
+                <h3>More Reliable Tile Detection</h3>
+                <p>
+                    I revised the first level's tile and turn logic
+                    to reduce incorrect step counting and prevent
+                    players from bypassing the intended restrictions
+                    through the edges of the tiles.
+                </p>
+            </article>
+
+            <article class="paradoja-feature-card">
+                <span>03 / INTERACTIONS</span>
+                <h3>Adapting Existing Mechanics</h3>
+                <p>
+                    Changing the movement controller affected
+                    other gameplay systems. I adapted the existing
+                    scripts to preserve interactions and cooperative
+                    mechanics across the levels.
+                </p>
+            </article>
+
+            <article class="paradoja-feature-card">
+                <span>04 / RESPAWNING</span>
+                <h3>Shared Respawn System</h3>
+                <p>
+                    I reviewed the death zones and respawn logic
+                    so that both characters could return to their
+                    respective starting positions when one fell.
+                </p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- BEFORE AND AFTER -->
+<section id="comparison" class="case-section tinted">
+    <div class="case-container">
+        <div class="section-heading">
+            <span class="section-index">11 / BEFORE &amp; AFTER</span>
+            <h2>From Prototype to <em>Improved Gameplay.</em></h2>
+            <p>
+                The first level provides a clear example of how
+                the project evolved after the Game Jam.
+            </p>
+        </div>
+
+        <div class="paradoja-comparison-grid">
+            <div class="paradoja-video-card">
+                <span>BEFORE / GAME JAM VERSION</span>
+                <video controls preload="metadata" playsinline>
+                    <source src="../../videos/paradoja-level1-before.mp4"
+                            type="video/mp4">
+                    Your browser does not support HTML5 video.
+                </video>
+                <p>
+                    Inconsistent movement and step detection made
+                    the original challenge difficult to control.
+                </p>
+            </div>
+
+            <div class="paradoja-video-card">
+                <span>AFTER / INDEPENDENT DEVELOPMENT</span>
+                <video controls preload="metadata" playsinline>
+                    <source src="../../videos/paradoja-level1-after.mp4"
+                            type="video/mp4">
+                    Your browser does not support HTML5 video.
+                </video>
+                <p>
+                    Refined movement, tile detection and turn logic
+                    made the level more reliable while preserving
+                    its original mechanics.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FINAL SHOWCASE -->
+<section id="showcase" class="case-section final-section">
+    <div class="case-container">
+        <span class="section-index">12 / FINAL SHOWCASE</span>
+        <h2>A Project That <em>Kept Evolving.</em></h2>
+
+        <p>
+            La Paradoja del Espejo began as a collaborative Game Jam
+            project and became an opportunity to develop my skills
+            independently in 3D modeling, animation integration,
+            C# programming and gameplay systems.
+        </p>
+
+        <div class="paradoja-video-card paradoja-final-video">
+            <span>IMPROVED GAMEPLAY SHOWCASE</span>
+            <video controls preload="metadata" playsinline>
+                <source src="../../videos/paradoja-improved-gameplay.mp4"
+                        type="video/mp4">
+                Your browser does not support HTML5 video.
+            </video>
+        </div>
+
+        <div class="final-actions">
+            <a href="../../index.html#projects" class="case-btn">
+                ↗ Back to Portfolio
+            </a>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="portfolio-footer">
+    <p>© Pablo Juárez León | Game Development Portfolio</p>
+</footer>
+
+<!-- BACK TO TOP -->
+<button id="backToTop" class="back-to-top" type="button"
+        aria-label="Back to top" title="Back to top" tabindex="-1">
+    ↑
+</button>
+
+</body>
+</html>
