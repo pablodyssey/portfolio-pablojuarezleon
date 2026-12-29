@@ -1,30 +1,21 @@
 /* =========================================================
    LA PARADOJA DEL ESPEJO
    STANDALONE PROJECT CSS
-   Pablo Juárez León
    ========================================================= */
 
 :root {
     --accent: #8B0000;
     --accent-dark: #700000;
-
     --ink: #222222;
     --muted: #666666;
-
     --surface: #ffffff;
     --soft: #f5f5f5;
     --line: #e5e5e5;
-
     --light-world: #e7f3f7;
     --light-world-accent: #457b91;
-
     --dark-world: #2a171a;
     --dark-world-accent: #d76b6b;
 }
-
-/* =========================
-   RESET
-   ========================= */
 
 * {
     margin: 0;
@@ -71,10 +62,6 @@ a {
     color: var(--accent);
 }
 
-/* =========================
-   GENERAL LAYOUT
-   ========================= */
-
 .case-study {
     padding-top: 70px;
 }
@@ -111,29 +98,21 @@ a {
     color: var(--ink);
 }
 
-/* =========================
-   NAVIGATION
-   ========================= */
-
+/* NAVIGATION */
 .navbar.project-navbar {
     position: fixed;
     top: 0;
     left: 0;
-
     width: 100%;
     height: 70px;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 18px;
-
     padding: 0 25px;
-
     background: rgba(255, 255, 255, 0.96);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-
     border-bottom: 1px solid var(--line);
     z-index: 9999;
 }
@@ -150,11 +129,9 @@ a {
     display: flex;
     align-items: center;
     justify-content: center;
-
     gap: 0;
     margin-left: auto;
     padding: 5px;
-
     background: #f2f2f2;
     border: 1px solid #e8e8e8;
     border-radius: 12px;
@@ -162,27 +139,18 @@ a {
 
 .project-nav-link {
     position: relative;
-
     display: inline-flex;
     align-items: center;
     justify-content: center;
-
     min-height: 40px;
     padding: 9px 12px;
-
     border: 1px solid transparent;
     border-radius: 8px;
-
     color: #454545;
     font-size: 12px;
     font-weight: 700;
     white-space: nowrap;
-
-    transition:
-        background 0.2s ease,
-        color 0.2s ease,
-        box-shadow 0.2s ease,
-        border-color 0.2s ease;
+    transition: background 0.2s ease, color 0.2s ease;
 }
 
 .project-nav-link + .project-nav-link::before {
@@ -190,10 +158,8 @@ a {
     position: absolute;
     left: -1px;
     top: 50%;
-
     width: 1px;
     height: 18px;
-
     background: #d4d4d4;
     transform: translateY(-50%);
 }
@@ -213,37 +179,26 @@ a {
     background: #ffffff;
     color: var(--accent);
     border-color: #e5dada;
-
-    box-shadow:
-        0 2px 7px rgba(0, 0, 0, 0.07),
-        inset 0 -3px 0 var(--accent);
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.07),
+                inset 0 -3px 0 var(--accent);
 }
 
-/* =========================
-   PORTFOLIO BUTTON
-   ========================= */
-
+/* PORTFOLIO BUTTON */
 .project-back-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 7px;
-
     min-height: 44px;
     padding: 10px 15px;
-
     background: #292929;
     color: #ffffff;
-
     border: 1px solid #292929;
     border-radius: 9px;
-
     font-size: 13px;
     font-weight: 700;
     white-space: nowrap;
     flex-shrink: 0;
-
-    transition: background 0.2s ease;
 }
 
 .project-back-btn:hover {
@@ -255,63 +210,39 @@ a {
     line-height: 1;
 }
 
-/* =========================
-   HAMBURGER
-   ========================= */
-
+/* HAMBURGER */
 .project-hamburger {
     display: none;
     align-items: center;
     justify-content: center;
-
     width: 44px;
     height: 44px;
-
     border: 1px solid #dedede;
     border-radius: 9px;
-
     background: #f5f5f5;
     color: var(--accent);
-
     font-size: 23px;
     cursor: pointer;
     flex-shrink: 0;
 }
 
-.project-hamburger:hover {
-    background: #f1e5e5;
-}
-
-/* =========================
-   MOBILE MENU
-   ========================= */
-
+/* MOBILE MENU */
 .project-mobile-menu {
     position: fixed;
     top: 70px;
     right: 0;
-
     width: min(320px, 90vw);
     height: calc(100dvh - 70px);
-
     display: flex;
     flex-direction: column;
-
     padding: 22px;
-
     background: rgba(255, 255, 255, 0.98);
     box-shadow: -8px 0 25px rgba(0, 0, 0, 0.12);
-
     overflow-y: auto;
-
     transform: translateX(105%);
     visibility: hidden;
     pointer-events: none;
-
-    transition:
-        transform 0.3s ease,
-        visibility 0.3s ease;
-
+    transition: transform 0.3s ease, visibility 0.3s ease;
     z-index: 9998;
 }
 
@@ -332,55 +263,35 @@ a {
 .mobile-nav-link {
     display: flex;
     align-items: center;
-
     min-height: 50px;
     padding: 13px 15px;
-
-    border: 1px solid transparent;
     border-bottom: 1px solid #e9e9e9;
-
     color: #333333;
     font-size: 15px;
     font-weight: 700;
-
-    transition:
-        background 0.2s ease,
-        color 0.2s ease;
 }
 
-.mobile-nav-link:hover {
-    background: #f7eeee;
-    color: var(--accent);
-}
-
+.mobile-nav-link:hover,
 .mobile-nav-link.active {
     background: #f1e5e5;
     color: var(--accent);
-    border-radius: 8px;
-    box-shadow: inset 3px 0 0 var(--accent);
 }
 
 .mobile-portfolio-link {
     display: flex;
     align-items: center;
     justify-content: center;
-
     min-height: 46px;
     margin-top: 22px;
     padding: 12px 14px;
-
     background: #292929;
     color: #ffffff;
-
     border-radius: 9px;
     font-size: 14px;
     font-weight: 700;
 }
 
-/* =========================
-   HERO
-   ========================= */
-
+/* HERO */
 .case-hero {
     padding: 35px 0 45px;
     background: #ffffff;
@@ -414,18 +325,13 @@ a {
     color: var(--muted);
 }
 
-/* =========================
-   PROJECT META
-   ========================= */
-
+/* PROJECT META */
 .case-meta {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 15px;
-
     padding: 20px 0;
     margin: 24px 0 20px;
-
     border-top: 1px solid var(--line);
     border-bottom: 1px solid var(--line);
 }
@@ -462,7 +368,7 @@ a {
     flex-shrink: 0;
 }
 
-/* HERO IMAGE */
+/* HERO IMAGE: SQUARE COVER */
 .case-hero-media {
     position: relative;
     width: 100%;
@@ -484,22 +390,16 @@ a {
     position: absolute;
     bottom: 14px;
     left: 15px;
-
     padding: 8px 11px;
-
     background: rgba(0, 0, 0, 0.75);
     color: #ffffff;
-
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 1px;
     border-radius: 5px;
 }
 
-/* =========================
-   BUTTONS
-   ========================= */
-
+/* BUTTONS */
 .paradoja-hero-actions,
 .final-actions {
     display: flex;
@@ -513,26 +413,22 @@ a {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-
     min-height: 44px;
     padding: 11px 20px;
-
     border-radius: 8px;
-
     font-size: 14px;
     font-weight: 700;
-
-    transition:
-        background 0.2s ease,
-        border-color 0.2s ease;
+    transition: background 0.2s ease;
 }
 
-.paradoja-btn-primary {
+.paradoja-btn-primary,
+.case-btn {
     background: var(--accent);
     color: #ffffff;
 }
 
-.paradoja-btn-primary:hover {
+.paradoja-btn-primary:hover,
+.case-btn:hover {
     background: var(--accent-dark);
 }
 
@@ -546,19 +442,7 @@ a {
     background: #f9eeee;
 }
 
-.case-btn {
-    background: var(--accent);
-    color: #ffffff;
-}
-
-.case-btn:hover {
-    background: var(--accent-dark);
-}
-
-/* =========================
-   SECTION HEADINGS
-   ========================= */
-
+/* SECTION HEADINGS */
 .case-study .section-heading {
     max-width: 760px;
     margin: 0 0 24px;
@@ -585,18 +469,17 @@ a {
     color: var(--muted);
 }
 
-/* =========================
-   OVERVIEW
-   ========================= */
-
-.paradoja-overview-grid {
+/* OVERVIEW */
+.paradoja-overview-grid,
+.paradoja-jam-grid {
     display: grid;
     grid-template-columns: 1.2fr 1fr;
     gap: 35px;
     align-items: center;
 }
 
-.paradoja-overview-copy p {
+.paradoja-overview-copy p,
+.paradoja-jam-description p {
     color: var(--muted);
     font-size: 15.5px;
     line-height: 1.7;
@@ -609,19 +492,22 @@ a {
     font-weight: 600;
 }
 
-.paradoja-overview-facts {
+.paradoja-overview-facts,
+.paradoja-jam-facts {
     display: grid;
     gap: 10px;
 }
 
-.paradoja-overview-facts > div {
+.paradoja-overview-facts > div,
+.paradoja-jam-facts > div {
     padding: 15px 18px;
     background: #ffffff;
     border: 1px solid var(--line);
     border-radius: 10px;
 }
 
-.paradoja-overview-facts span {
+.paradoja-overview-facts span,
+.paradoja-jam-facts span {
     display: block;
     color: var(--accent);
     font-size: 12px;
@@ -629,14 +515,12 @@ a {
     margin-bottom: 7px;
 }
 
-.paradoja-overview-facts strong {
+.paradoja-overview-facts strong,
+.paradoja-jam-facts strong {
     font-size: 16px;
 }
 
-/* =========================
-   STORY
-   ========================= */
-
+/* STORY */
 .paradoja-story-layout {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -647,7 +531,6 @@ a {
     display: flex;
     flex-direction: column;
     padding: 22px;
-
     border-radius: 12px;
     overflow: hidden;
 }
@@ -669,16 +552,16 @@ a {
     margin-bottom: 18px;
 }
 
+/* STORY IMAGES: 4:5 */
 .paradoja-story-world img {
     display: block;
     width: 100%;
+    max-width: 360px;
     height: auto;
-    max-height: 320px;
-
-    margin-top: auto;
-    border-radius: 10px;
-
+    aspect-ratio: 4 / 5;
     object-fit: contain;
+    margin: auto auto 0;
+    border-radius: 10px;
 }
 
 .paradoja-world-light {
@@ -724,61 +607,21 @@ a {
     margin-top: 20px;
 }
 
-/* =========================
-   GAME JAM
-   ========================= */
-
-.paradoja-jam-grid {
-    display: grid;
-    grid-template-columns: 1.2fr 1fr;
-    gap: 35px;
-    align-items: center;
-}
-
+/* GAME JAM */
 .paradoja-jam-description h3 {
     font-size: 20px;
     margin-bottom: 12px;
 }
 
-.paradoja-jam-description p {
-    color: var(--muted);
-    font-size: 15.5px;
-    line-height: 1.7;
-    margin-bottom: 12px;
-}
-
-.paradoja-jam-facts {
-    display: grid;
-    gap: 10px;
-}
-
 .paradoja-jam-facts > div {
-    padding: 15px 18px;
     background: var(--soft);
-    border: 1px solid var(--line);
-    border-radius: 10px;
-}
-
-.paradoja-jam-facts span {
-    display: block;
-    color: var(--accent);
-    font-size: 12px;
-    font-weight: 800;
-    margin-bottom: 7px;
-}
-
-.paradoja-jam-facts strong {
-    font-size: 16px;
 }
 
 .paradoja-jam-links {
     margin-top: 20px;
 }
 
-/* =========================
-   FEATURE CARDS
-   ========================= */
-
+/* FEATURE CARDS */
 .paradoja-feature-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -788,13 +631,9 @@ a {
 .paradoja-feature-card {
     padding: 20px;
     background: #ffffff;
-
     border: 1px solid var(--line);
     border-radius: 12px;
-
-    transition:
-        box-shadow 0.2s ease,
-        border-color 0.2s ease;
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 .paradoja-feature-card:hover {
@@ -805,10 +644,8 @@ a {
 .paradoja-feature-card span {
     display: block;
     color: var(--accent);
-
     font-size: 12px;
     font-weight: 800;
-
     margin-bottom: 10px;
 }
 
@@ -823,10 +660,7 @@ a {
     line-height: 1.65;
 }
 
-/* =========================
-   LEVEL DESIGN
-   ========================= */
-
+/* LEVEL DESIGN */
 .paradoja-level-list {
     display: flex;
     flex-direction: column;
@@ -838,7 +672,6 @@ a {
     grid-template-columns: 1fr 1fr;
     gap: 25px;
     align-items: center;
-
     padding-bottom: 25px;
     border-bottom: 1px solid var(--line);
 }
@@ -869,11 +702,9 @@ a {
 .paradoja-level-copy > span {
     display: block;
     color: var(--accent);
-
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 0.5px;
-
     margin-bottom: 12px;
 }
 
@@ -889,23 +720,26 @@ a {
     margin-bottom: 10px;
 }
 
-/* =========================
-   3D MODELING
-   ========================= */
-
-.paradoja-modeling-layout {
+/* 3D MODELING */
+.paradoja-modeling-layout,
+.paradoja-original-grid,
+.paradoja-animation-layout {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 25px;
     align-items: center;
 }
 
-.paradoja-modeling-copy h3 {
+.paradoja-modeling-copy h3,
+.paradoja-original-copy h3,
+.paradoja-animation-copy h3 {
     font-size: 20px;
     margin: 12px 0;
 }
 
-.paradoja-modeling-copy p {
+.paradoja-modeling-copy p,
+.paradoja-original-copy p,
+.paradoja-animation-copy p {
     color: var(--muted);
     font-size: 15px;
     line-height: 1.65;
@@ -942,37 +776,10 @@ a {
     background: #dddddd;
 }
 
-/* =========================
-   ORIGINAL VERSION
-   ========================= */
-
-.paradoja-original-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 25px;
-    align-items: center;
-}
-
-.paradoja-original-copy h3 {
-    font-size: 20px;
-    margin-bottom: 12px;
-}
-
-.paradoja-original-copy p {
-    color: var(--muted);
-    font-size: 15px;
-    line-height: 1.65;
-    margin-bottom: 12px;
-}
-
-/* =========================
-   VIDEOS
-   ========================= */
-
+/* VIDEOS */
 .paradoja-video-card {
     padding: 15px;
     background: #ffffff;
-
     border: 1px solid var(--line);
     border-radius: 12px;
 }
@@ -980,11 +787,9 @@ a {
 .paradoja-video-card > span {
     display: block;
     color: var(--accent);
-
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 0.5px;
-
     margin-bottom: 12px;
 }
 
@@ -992,7 +797,6 @@ a {
     display: block;
     width: 100%;
     aspect-ratio: 16 / 9;
-
     background: #111111;
     border-radius: 10px;
     object-fit: contain;
@@ -1005,10 +809,7 @@ a {
     line-height: 1.65;
 }
 
-/* =========================
-   POST-JAM INTRO
-   ========================= */
-
+/* POST-JAM */
 .paradoja-postjam-intro {
     background: #272727;
     color: #ffffff;
@@ -1055,9 +856,7 @@ a {
     display: flex;
     align-items: center;
     gap: 12px;
-
     padding: 15px;
-
     background: #333333;
     border: 1px solid #444444;
     border-radius: 10px;
@@ -1072,10 +871,7 @@ a {
     font-size: 15px;
 }
 
-/* =========================
-   CHARACTERS
-   ========================= */
-
+/* CHARACTERS */
 .paradoja-character-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1084,9 +880,7 @@ a {
 
 .paradoja-character-card {
     overflow: hidden;
-
     padding-bottom: 20px;
-
     background: #ffffff;
     border: 1px solid var(--line);
     border-radius: 12px;
@@ -1097,10 +891,8 @@ a {
     width: 100%;
     height: auto;
     max-height: 400px;
-
     object-fit: contain;
     background: #eeeeee;
-
     margin-bottom: 18px;
 }
 
@@ -1122,10 +914,6 @@ a {
     margin-top: 8px;
 }
 
-/* =========================
-   CHARACTER DESCRIPTION
-   ========================= */
-
 .paradoja-character-description {
     max-width: 800px;
     margin: 20px auto 0;
@@ -1138,43 +926,14 @@ a {
     line-height: 1.7;
 }
 
-/* =========================
-   ANIMATIONS
-   ========================= */
-
-.paradoja-animation-layout {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 25px;
-    align-items: center;
-}
-
-.paradoja-animation-copy h3 {
-    font-size: 20px;
-    margin: 12px 0;
-}
-
-.paradoja-animation-copy p {
-    color: var(--muted);
-    font-size: 15px;
-    line-height: 1.65;
-    margin-bottom: 12px;
-}
-
-/* =========================
-   BEFORE / AFTER
-   ========================= */
-
+/* BEFORE / AFTER */
 .paradoja-comparison-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 15px;
 }
 
-/* =========================
-   FINAL SHOWCASE
-   ========================= */
-
+/* FINAL SHOWCASE */
 .final-section {
     text-align: center;
     background: #272727;
@@ -1200,7 +959,6 @@ a {
 .final-section > .case-container > p {
     max-width: 650px;
     margin: 0 auto;
-
     color: #dddddd;
     font-size: 15px;
     line-height: 1.7;
@@ -1216,10 +974,7 @@ a {
     margin-top: 20px;
 }
 
-/* =========================
-   FOOTER
-   ========================= */
-
+/* FOOTER */
 .portfolio-footer {
     padding: 22px 20px;
     background: #eeeeee;
@@ -1232,43 +987,28 @@ a {
     font-size: 13px;
 }
 
-/* =========================
-   BACK TO TOP
-   ========================= */
-
+/* BACK TO TOP */
 .back-to-top {
     position: fixed;
     bottom: 28px;
     right: 28px;
-
     width: 48px;
     height: 48px;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     background: var(--accent);
     color: #ffffff;
-
     border: none;
     border-radius: 12px;
-
     font-size: 25px;
     font-weight: 700;
     cursor: pointer;
-
     box-shadow: 0 5px 18px rgba(0, 0, 0, 0.18);
-
     opacity: 0;
     visibility: hidden;
     transform: translateY(12px);
-
-    transition:
-        opacity 0.25s ease,
-        visibility 0.25s ease,
-        transform 0.25s ease;
-
+    transition: opacity 0.25s ease, visibility 0.25s ease, transform 0.25s ease;
     z-index: 9000;
 }
 
@@ -1283,10 +1023,7 @@ a {
     transform: translateY(-3px);
 }
 
-/* =========================
-   RESPONSIVE
-   ========================= */
-
+/* RESPONSIVE */
 @media (max-width: 1250px) {
     .project-navbar {
         padding: 0 16px;
@@ -1449,10 +1186,7 @@ a {
     }
 }
 
-/* =========================
-   ACCESSIBILITY
-   ========================= */
-
+/* ACCESSIBILITY */
 :focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 3px;
