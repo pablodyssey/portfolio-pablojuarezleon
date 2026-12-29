@@ -462,18 +462,13 @@ a {
     flex-shrink: 0;
 }
 
-/* =========================
-   HERO IMAGE
-   ========================= */
-
+/* HERO IMAGE */
 .case-hero-media {
     position: relative;
     width: 100%;
-    max-width: 850px;
-
+    max-width: 480px;
     margin: 0 auto;
     overflow: hidden;
-
     border-radius: 14px;
     background: #dddddd;
 }
