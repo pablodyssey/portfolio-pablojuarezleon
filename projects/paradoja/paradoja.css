@@ -17,6 +17,7 @@
     --dark-world-accent: #d76b6b;
 }
 
+/* RESET */
 * {
     margin: 0;
     padding: 0;
@@ -62,6 +63,7 @@ a {
     color: var(--accent);
 }
 
+/* GENERAL LAYOUT */
 .case-study {
     padding-top: 70px;
 }
@@ -368,7 +370,7 @@ a {
     flex-shrink: 0;
 }
 
-/* HERO IMAGE: SQUARE COVER */
+/* HERO IMAGE */
 .case-hero-media {
     position: relative;
     width: 100%;
@@ -552,7 +554,7 @@ a {
     margin-bottom: 18px;
 }
 
-/* STORY IMAGES: 4:5 */
+/* STORY IMAGES */
 .paradoja-story-world img {
     display: block;
     width: 100%;
@@ -746,34 +748,74 @@ a {
     margin-bottom: 12px;
 }
 
+/* MAIN MODELING IMAGE */
 .paradoja-modeling-image {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: 0;
     overflow: hidden;
     border-radius: 12px;
-    background: #dddddd;
+    background: transparent;
 }
 
 .paradoja-modeling-image img {
     display: block;
-    width: 100%;
+    width: auto;
+    max-width: 100%;
     height: auto;
     max-height: 350px;
     object-fit: contain;
 }
+
+/* =========================================================
+   MODELING GALLERY - THREE EQUAL COLUMNS
+   ========================================================= */
 
 .paradoja-modeling-gallery {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 12px;
     margin-top: 20px;
+    align-items: start;
 }
 
-.paradoja-modeling-gallery img {
+/* ALL THREE COMPOSITIONS HAVE THE SAME SIZE */
+.paradoja-modeling-gallery > img,
+.paradoja-environment-collage {
+    display: block;
     width: 100%;
-    height: auto;
-    max-height: 260px;
-    object-fit: contain;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
     border-radius: 10px;
-    background: #dddddd;
+    background: transparent;
+}
+
+/* FOUR IMAGES FORM ONE COMPOSITION */
+.paradoja-environment-collage {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    gap: 0;
+}
+
+/* FOUR INDIVIDUAL IMAGES */
+.paradoja-environment-collage img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+    object-fit: cover;
+    border-radius: 0;
+    background: transparent;
+}
+
+/* OTHER TWO IMAGES */
+.paradoja-modeling-gallery > img {
+    height: auto;
+    object-fit: cover;
 }
 
 /* VIDEOS */
@@ -1094,6 +1136,12 @@ a {
 
     .paradoja-modeling-gallery {
         grid-template-columns: 1fr;
+    }
+
+    .paradoja-modeling-gallery > img,
+    .paradoja-environment-collage {
+        max-width: 500px;
+        margin: 0 auto;
     }
 
     .paradoja-postjam-points {
