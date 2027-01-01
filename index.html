@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Game development portfolio of Pablo Juárez León. Gameplay programming, game design, level design, 3D modeling and animation.">
+    <meta name="description" content="Game development portfolio of Pablo Juárez León. Gameplay programming, game design, augmented reality, level design and 3D art.">
     <title>Pablo Juárez León | Game Development Portfolio</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
@@ -25,6 +25,7 @@
 <!-- NAVIGATION -->
 <header class="navbar">
     <a href="#home" class="logo">Pablo Juárez León</a>
+
     <nav class="desktop-nav" aria-label="Main navigation">
         <a href="#projects">Projects</a>
         <a href="#about">About Me</a>
@@ -32,6 +33,7 @@
         <a href="#software">Tools</a>
         <a href="#contact">Contact</a>
     </nav>
+
     <button class="hamburger" id="hamburger" type="button"
             aria-label="Open navigation menu" aria-controls="sideMenu"
             aria-expanded="false">☰</button>
@@ -78,11 +80,13 @@
                     <span>LinkedIn</span>
                     <svg class="external-icon" aria-hidden="true"><use href="#icon-external"></use></svg>
                 </a>
+
                 <a href="https://github.com/pablodyssey" target="_blank" rel="noopener noreferrer">
                     <img src="img/icons/github.svg" alt="" class="social-icon">
                     <span>GitHub</span>
                     <svg class="external-icon" aria-hidden="true"><use href="#icon-external"></use></svg>
                 </a>
+
                 <a href="https://pablodyssey.itch.io" target="_blank" rel="noopener noreferrer">
                     <img src="img/icons/itchio.svg" alt="" class="social-icon">
                     <span>itch.io</span>
@@ -104,19 +108,22 @@
     <div class="section-heading">
         <span class="section-label">SELECTED WORK</span>
         <h2>My <em>Projects</em>.</h2>
-        <p>A selection of projects exploring gameplay programming, game design, level design and 3D art.</p>
+        <p>A selection of projects exploring gameplay programming, game design, augmented reality, level design and 3D art.</p>
     </div>
 
+    <!-- PROJECT FILTERS -->
     <div class="project-filters" role="group" aria-label="Filter projects">
         <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
         <button type="button" class="filter-btn" data-filter="modelado" aria-pressed="false">3D Modeling</button>
-        <button type="button" class="filter-btn" data-filter="uxui" aria-pressed="false">UX / UI</button>
-        <button type="button" class="filter-btn" data-filter="programacion" aria-pressed="false">Programming</button>
-        <button type="button" class="filter-btn" data-filter="sonido" aria-pressed="false">Sound</button>
-        <button type="button" class="filter-btn" data-filter="animacion" aria-pressed="false">3D Animation</button>
+        <button type="button" class="filter-btn" data-filter="programacion" aria-pressed="false">Gameplay Programming</button>
+        <button type="button" class="filter-btn" data-filter="realidadaumentada" aria-pressed="false">Augmented Reality</button>
         <button type="button" class="filter-btn" data-filter="gamedesign" aria-pressed="false">Game Design</button>
         <button type="button" class="filter-btn" data-filter="leveldesign" aria-pressed="false">Level Design</button>
+        <button type="button" class="filter-btn" data-filter="animacion" aria-pressed="false">3D Animation</button>
+        <button type="button" class="filter-btn" data-filter="uxui" aria-pressed="false">UX/UI Design</button>
         <button type="button" class="filter-btn" data-filter="prototipado" aria-pressed="false">Prototyping</button>
+        <button type="button" class="filter-btn" data-filter="sonido" aria-pressed="false">Sound Design</button>
+        <button type="button" class="filter-btn" data-filter="solodeveloper" aria-pressed="false">Solo Developer</button>
     </div>
 
     <p id="filterStatus" class="filter-status" aria-live="polite"></p>
@@ -124,7 +131,7 @@
     <div class="projects-grid">
 
         <!-- PROJECT 01: PARKOUR GAME -->
-        <article class="project-card grid-card gamedesign leveldesign programacion prototipado"
+        <article class="project-card grid-card gamedesign leveldesign programacion prototipado animacion solodeveloper"
                  style="background-image: url('img/parkourgame.jpg');">
 
             <button class="project-header" type="button" aria-expanded="false" aria-controls="parkourContent">
@@ -140,21 +147,26 @@
             <div id="parkourContent" class="project-content project-preview">
                 <div class="preview-layout">
                     <div class="preview-intro">
-                        <span class="preview-category">GAMEPLAY PROGRAMMING / GAME DESIGN / LEVEL DESIGN</span>
+                        <span class="preview-category">GAMEPLAY PROGRAMMING / GAME DESIGN / LEVEL DESIGN / ANIMATION INTEGRATION</span>
                         <h2>Parkour Game</h2>
                         <p class="preview-subtitle">First-Person Parkour &amp; Gameplay Prototype</p>
                         <p class="preview-description">
-                            A first-person parkour game developed in Unity, focused on fluid movement,
-                            momentum and player freedom. Chain advanced parkour mechanics, explore
-                            alternative routes and overcome environmental challenges using specialized tools.
+                            A first-person parkour game developed independently in Unity, focused on fluid movement,
+                            momentum and player freedom. I programmed interconnected parkour mechanics,
+                            designed traversal challenges and integrated Mixamo animations into the
+                            gameplay systems to support responsive character movement.
                         </p>
+
                         <div class="preview-tags">
                             <span><img src="img/icons/unity.svg" alt="" class="tag-icon">Unity</span>
                             <span><img src="img/icons/csharp.svg" alt="" class="tag-icon">C#</span>
                             <span>Solo Developer</span>
                             <span>Level Design</span>
+                            <span>Mixamo Animation Integration</span>
+                            <span>Animation Programming</span>
                         </div>
                     </div>
+
                     <div class="preview-image">
                         <img src="img/parkourgame.jpg" alt="Parkour gameplay" loading="lazy" decoding="async">
                     </div>
@@ -167,23 +179,29 @@
                         <p>Interconnected parkour mechanics designed to maintain momentum and fluid transitions.</p>
                         <span class="feature-detail">Wall Running · Wall Jumping · Climbing · Kong Vault &amp; More</span>
                     </article>
+
                     <article class="preview-feature">
                         <span class="feature-number">02 / GAMEPLAY</span>
                         <h3>Weapons &amp; Interactions</h3>
                         <p>Specialized tools and interactive environments introduce traversal puzzles and combat encounters.</p>
                         <span class="feature-detail">Grappling Hook · Block Gun · Timed Puzzles</span>
                     </article>
+
                     <article class="preview-feature">
                         <span class="feature-number">03 / DESIGN</span>
                         <h3>Level Design &amp; Progression</h3>
                         <p>A progressive tutorial introduces mechanics through challenges and experimentation.</p>
                         <span class="feature-detail">Progressive Learning · Alternative Routes · Player Freedom</span>
                     </article>
+
                     <article class="preview-feature">
                         <span class="feature-number">04 / DEVELOPMENT</span>
-                        <h3>Core Game Systems</h3>
-                        <p>Supporting systems for persistence, progression, performance tracking and game management.</p>
-                        <span class="feature-detail">Save System · Statistics · Timer · UI</span>
+                        <h3>Core Game Systems &amp; Animation</h3>
+                        <p>
+                            I developed supporting gameplay systems and integrated Mixamo animations,
+                            programming their behavior to work with the character's movement mechanics.
+                        </p>
+                        <span class="feature-detail">Save System · Statistics · Timer · UI · Animation Integration</span>
                     </article>
                 </div>
 
@@ -195,11 +213,13 @@
                         </div>
                         <p>Advanced movement and environmental challenges.</p>
                     </div>
+
                     <div class="preview-gallery">
                         <div class="preview-gallery-item">
                             <img src="img/parkour-wallrun.jpg" alt="Wall running" loading="lazy" decoding="async">
                             <span>Advanced Movement</span>
                         </div>
+
                         <div class="preview-gallery-item">
                             <img src="img/parkour-leveldesign.jpg" alt="Parkour level design" loading="lazy" decoding="async">
                             <span>Level Design &amp; Environmental Challenges</span>
@@ -212,6 +232,7 @@
                         <span>Explore Full Project</span>
                         <svg class="action-icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
                     </a>
+
                     <a href="https://pablodyssey.itch.io/parkour-game" target="_blank"
                        rel="noopener noreferrer" class="preview-secondary-btn">
                         <span>Play in Browser / Download</span>
@@ -238,24 +259,30 @@
             <div id="paradojaContent" class="project-content project-preview">
                 <div class="preview-layout">
                     <div class="preview-intro">
-                        <span class="preview-category">GAME DESIGN / LEVEL DESIGN / 3D MODELING / GAMEPLAY PROGRAMMING</span>
+                        <span class="preview-category">GAME DESIGN / LEVEL DESIGN / 3D MODELING / GAMEPLAY PROGRAMMING / ANIMATION INTEGRATION</span>
                         <h2>La Paradoja del Espejo</h2>
                         <p class="preview-subtitle">From a 48-Hour Game Jam to Independent Development</p>
                         <p class="preview-description">
                             A two-player cooperative puzzle-platformer created during SevillaJam 6.
                             I designed five levels, modeled the environments and contributed to the story.
-                            After the jam, I continued development independently, improving movement,
-                            animations and gameplay systems.
+                            After the jam, I continued development independently, modeling both characters,
+                            rebuilding movement systems and integrating Mixamo animations through Unity's
+                            Animator and Blend Trees.
                         </p>
+
                         <div class="preview-tags">
                             <span><img src="img/icons/unity.svg" alt="" class="tag-icon">Unity</span>
                             <span><img src="img/icons/csharp.svg" alt="" class="tag-icon">C#</span>
                             <span><img src="img/icons/blender.svg" alt="" class="tag-icon">Blender</span>
                             <span><img src="img/icons/mixamo.svg" alt="" class="tag-icon">Mixamo</span>
                             <span>SevillaJam 6</span>
-                            <span>Level Design</span>
+                            <span>Environment Modeling</span>
+                            <span>Character Modeling</span>
+                            <span>Animation Integration</span>
+                            <span>Animator &amp; Blend Trees</span>
                         </div>
                     </div>
+
                     <div class="preview-image">
                         <img src="img/paradoja-cover.png" alt="Paradoja cover" loading="lazy" decoding="async">
                     </div>
@@ -268,18 +295,25 @@
                         <p>I contributed to the concept and designed five cooperative levels built around mirrored worlds.</p>
                         <span class="feature-detail">SevillaJam 6 · Five Levels · Cooperative Mechanics</span>
                     </article>
+
                     <article class="preview-feature">
                         <span class="feature-number">02 / 3D ART</span>
                         <h3>Environment Modeling</h3>
                         <p>I modeled the environments and arranged obstacles and interactive elements for each level.</p>
                         <span class="feature-detail">Blender · Environment Art · Level Construction</span>
                     </article>
+
                     <article class="preview-feature">
                         <span class="feature-number">03 / POST-JAM ART</span>
-                        <h3>Characters &amp; Animation</h3>
-                        <p>I modeled both characters and integrated Mixamo animations, Blend Trees and character-specific movements.</p>
-                        <span class="feature-detail">Character Modeling · Mixamo · Animator · Blend Trees</span>
+                        <h3>Character Modeling &amp; Animation Integration</h3>
+                        <p>
+                            I modeled both characters in Blender and integrated existing Mixamo animations
+                            into Unity, configuring Animator controllers, Blend Trees and character-specific
+                            animation behavior.
+                        </p>
+                        <span class="feature-detail">Character Modeling · Mixamo Integration · Animator · Blend Trees · Animation Programming</span>
                     </article>
+
                     <article class="preview-feature">
                         <span class="feature-number">04 / INDEPENDENT DEVELOPMENT</span>
                         <h3>Gameplay Reconstruction</h3>
@@ -302,14 +336,17 @@
                             <img src="img/paradoja-level1.png" alt="Level one" loading="lazy" decoding="async">
                             <span>Level Design / Tile Challenge</span>
                         </div>
+
                         <div class="preview-gallery-item">
                             <img src="img/paradoja-level3.png" alt="Level three" loading="lazy" decoding="async">
                             <span>Cooperative Level Design</span>
                         </div>
+
                         <div class="preview-gallery-item">
                             <img src="img/paradoja-modeling.png" alt="Environment models" loading="lazy" decoding="async">
                             <span>3D Environment Modeling</span>
                         </div>
+
                         <div class="preview-gallery-item">
                             <div class="paradoja-character-pair">
                                 <img src="img/paradoja-character-dark.png" alt="Dark character" loading="lazy" decoding="async">
@@ -325,6 +362,7 @@
                         <span>Explore Full Project</span>
                         <svg class="action-icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
                     </a>
+
                     <a href="https://pablodyssey.itch.io/la-paradoja-del-espejo" target="_blank"
                        rel="noopener noreferrer" class="preview-secondary-btn">
                         <span>Play in Browser / Download</span>
@@ -334,13 +372,134 @@
             </div>
         </article>
 
-        <!-- PROJECT 03: 3D CHESS SET -->
-        <article class="project-card grid-card modelado"
+        <!-- PROJECT 03: AR TOWER DEFENSE -->
+        <article class="project-card grid-card programacion gamedesign leveldesign modelado prototipado uxui realidadaumentada solodeveloper"
+                 style="background-image: url('img/ar-td-cover.png');">
+
+            <button class="project-header" type="button" aria-expanded="false" aria-controls="arTowerDefenseContent">
+                <span class="project-header-info">
+                    <span class="project-card-category">03 / AUGMENTED REALITY GAME</span>
+                    <span class="project-card-title">AR Tower Defense</span>
+                </span>
+                <span class="arrow" aria-hidden="true">
+                    <svg class="arrow-icon"><use href="#icon-arrow-down"></use></svg>
+                </span>
+            </button>
+
+            <div id="arTowerDefenseContent" class="project-content project-preview">
+                <div class="preview-layout">
+                    <div class="preview-intro">
+                        <span class="preview-category">AUGMENTED REALITY / GAMEPLAY PROGRAMMING / GAME DESIGN / LEVEL DESIGN / 3D MODELING</span>
+                        <h2>AR Tower Defense</h2>
+                        <p class="preview-subtitle">Mobile Strategy &amp; Augmented Reality</p>
+
+                        <p class="preview-description">
+                            A solo-developed Android strategy game built with Unity, C# and AR Foundation.
+                            I developed the augmented reality placement system, designed the battlefield
+                            and its strategic layout, modeled the game's 3D assets and programmed the
+                            tower combat, enemy waves, upgrades and mobile interfaces.
+                        </p>
+
+                        <div class="preview-tags">
+                            <span><img src="img/icons/unity.svg" alt="" class="tag-icon">Unity</span>
+                            <span><img src="img/icons/csharp.svg" alt="" class="tag-icon">C#</span>
+                            <span><img src="img/icons/blender.svg" alt="" class="tag-icon">Blender</span>
+                            <span>AR Foundation</span>
+                            <span>Android</span>
+                            <span>Solo Developer</span>
+                            <span>Battlefield Level Design</span>
+                            <span>3D Asset Modeling</span>
+                            <span>Gameplay Systems</span>
+                        </div>
+                    </div>
+
+                    <div class="preview-image">
+                        <img src="img/ar-td-cover.png" alt="AR Tower Defense" loading="lazy" decoding="async">
+                    </div>
+                </div>
+
+                <div class="preview-features">
+                    <article class="preview-feature">
+                        <span class="feature-number">01 / AUGMENTED REALITY</span>
+                        <h3>AR Board Placement</h3>
+                        <p>I implemented surface detection, board scaling, rotation and spatial anchoring.</p>
+                        <span class="feature-detail">AR Foundation · Plane Detection · AR Anchors</span>
+                    </article>
+
+                    <article class="preview-feature">
+                        <span class="feature-number">02 / GAMEPLAY</span>
+                        <h3>Towers &amp; Combat</h3>
+                        <p>Seven tower types with different abilities, attacks and targeting priorities.</p>
+                        <span class="feature-detail">Targeting · Projectiles · Special Abilities</span>
+                    </article>
+
+                    <article class="preview-feature">
+                        <span class="feature-number">03 / GAME SYSTEMS</span>
+                        <h3>Enemies &amp; Progression</h3>
+                        <p>Six enemy types, strategic upgrades, resource management and an infinite mode.</p>
+                        <span class="feature-detail">Wave System · Economy · Upgrades</span>
+                    </article>
+
+                    <article class="preview-feature">
+                        <span class="feature-number">04 / TECHNICAL DEVELOPMENT</span>
+                        <h3>Level Design &amp; AR Interfaces</h3>
+                        <p>
+                            I designed the virtual battlefield and its strategic tower placement areas,
+                            while developing world-space interfaces, gameplay state management
+                            and mobile interactions.
+                        </p>
+                        <span class="feature-detail">Battlefield Layout · Tower Placement · Unity UI · C# · Android</span>
+                    </article>
+                </div>
+
+                <div class="preview-gallery-section">
+                    <div class="preview-gallery-heading">
+                        <div>
+                            <span class="preview-gallery-label">AR GAMEPLAY &amp; DEVELOPMENT</span>
+                            <h3>Strategy in the real world</h3>
+                        </div>
+                        <p>Augmented reality, tower abilities and gameplay systems.</p>
+                    </div>
+
+                    <div class="preview-gallery">
+                        <div class="preview-gallery-item">
+                            <img src="img/ar-td-board.png" alt="AR battlefield" loading="lazy" decoding="async">
+                            <span>Augmented Reality Battlefield</span>
+                        </div>
+
+                        <div class="preview-gallery-item">
+                            <img src="img/ar-td-placement.png" alt="AR placement" loading="lazy" decoding="async">
+                            <span>Interactive AR Placement</span>
+                        </div>
+
+                        <div class="preview-gallery-item">
+                            <img src="img/ar-td-upgrades.png" alt="Tower upgrades" loading="lazy" decoding="async">
+                            <span>Tower Upgrades &amp; Economy</span>
+                        </div>
+
+                        <div class="preview-gallery-item">
+                            <img src="img/ar-td-infinite.png" alt="Infinite mode" loading="lazy" decoding="async">
+                            <span>Infinite Mode &amp; Enemy Waves</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="preview-actions">
+                    <a href="projects/ar-tower-defense/ar-tower-defense.html" class="preview-main-btn">
+                        <span>Explore Full Project</span>
+                        <svg class="action-icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <!-- PROJECT 04: 3D CHESS SET -->
+        <article class="project-card grid-card modelado solodeveloper"
                  style="background-image: url('img/ajedrez.png');">
 
             <button class="project-header" type="button" aria-expanded="false" aria-controls="chessContent">
                 <span class="project-header-info">
-                    <span class="project-card-category">03 / 3D MODELING</span>
+                    <span class="project-card-category">04 / 3D MODELING</span>
                     <span class="project-card-title">3D Chess Set</span>
                 </span>
                 <span class="arrow" aria-hidden="true">
@@ -351,22 +510,26 @@
             <div id="chessContent" class="project-content project-preview">
                 <div class="preview-layout">
                     <div class="preview-intro">
-                        <span class="preview-category">3D MODELING / BLENDER / HARD-SURFACE ART</span>
+                        <span class="preview-category">3D MODELING / HARD-SURFACE MODELING / MATERIALS</span>
                         <h2>3D Chess Set</h2>
                         <p class="preview-subtitle">From One Knight to a Complete Chess Set</p>
                         <p class="preview-description">
                             Starting as a classroom assignment to model a chess knight,
-                            this project grew into a complete set. I modeled every piece
-                            and the board from scratch in Blender.
+                            this project grew into a complete set. I independently modeled
+                            every chess piece and the board in Blender, working on hard-surface
+                            modeling, sculpting, topology optimization and material creation.
                         </p>
+
                         <div class="preview-tags">
                             <span><img src="img/icons/blender.svg" alt="" class="tag-icon">Blender</span>
-                            <span>3D Modeling</span>
+                            <span>Hard-Surface Modeling</span>
+                            <span>Sculpting</span>
                             <span>Topology</span>
-                            <span>Materials</span>
+                            <span>Materials &amp; Texturing</span>
                             <span>Solo Artist</span>
                         </div>
                     </div>
+
                     <div class="preview-image">
                         <img src="img/ajedrez.png" alt="Chess set" loading="lazy" decoding="async">
                     </div>
@@ -379,18 +542,21 @@
                         <p>I modeled all six chess piece types and the board from scratch.</p>
                         <span class="feature-detail">King · Queen · Bishop · Knight · Rook · Pawn</span>
                     </article>
+
                     <article class="preview-feature">
                         <span class="feature-number">02 / WORKFLOW</span>
                         <h3>Modifiers &amp; Geometry</h3>
                         <p>I used Mirror and Subdivision Surface to refine shapes and maintain symmetry.</p>
                         <span class="feature-detail">Mirror · Subdivision Surface · Mesh Optimization</span>
                     </article>
+
                     <article class="preview-feature">
                         <span class="feature-number">03 / KNIGHT STUDY</span>
                         <h3>Complex Character Modeling</h3>
                         <p>I sculpted the knight's complex shape before simplifying its geometry.</p>
                         <span class="feature-detail">Sculpting · Topology · Geometry Refinement</span>
                     </article>
+
                     <article class="preview-feature">
                         <span class="feature-number">04 / MATERIALS</span>
                         <h3>Materials &amp; Texturing</h3>
@@ -407,19 +573,23 @@
                         </div>
                         <p>From individual pieces to the complete chessboard.</p>
                     </div>
+
                     <div class="preview-gallery">
                         <div class="preview-gallery-item">
                             <img src="img/ajedrez1.png" alt="Chess render" loading="lazy" decoding="async">
                             <span>Complete Chess Set</span>
                         </div>
+
                         <div class="preview-gallery-item">
                             <img src="img/ajedrez2.png" alt="Knight render" loading="lazy" decoding="async">
                             <span>Knight Modeling</span>
                         </div>
+
                         <div class="preview-gallery-item">
                             <img src="img/ajedrez3.png" alt="Chess pieces" loading="lazy" decoding="async">
                             <span>Piece Collection</span>
                         </div>
+
                         <div class="preview-gallery-item">
                             <img src="img/ajedrez4.png" alt="Chess game scene" loading="lazy" decoding="async">
                             <span>Materials &amp; Scene Presentation</span>
@@ -436,27 +606,38 @@
             </div>
         </article>
 
-        <!-- PROJECT 04: MICKEY MOUSE -->
+        <!-- PROJECT 05: MICKEY MOUSE -->
         <article class="project-card grid-card modelado animacion"
                  style="background-image: url('img/mickey.png');">
+
             <button class="project-header" type="button" aria-expanded="false" aria-controls="mickeyContent">
                 <span class="project-header-info">
-                    <span class="project-card-category">04 / CHARACTER ART</span>
+                    <span class="project-card-category">05 / CHARACTER ART</span>
                     <span class="project-card-title">3D Model of Mickey Mouse</span>
                 </span>
                 <span class="arrow" aria-hidden="true">
                     <svg class="arrow-icon"><use href="#icon-arrow-down"></use></svg>
                 </span>
             </button>
+
             <div id="mickeyContent" class="project-content">
-                <span class="content-category">CHARACTER MODELING / ANIMATION</span>
+                <span class="content-category">3D CHARACTER MODELING / ANIMATION WORKFLOW</span>
                 <h2>Mickey Mouse Character Recreation</h2>
-                <p>A low-poly 3D recreation made in Blender, focused on stylized proportions and topology.</p>
+                <p>
+                    A low-poly 3D character recreation made in Blender, focused on stylized
+                    proportions, mesh topology, texturing, UV mapping and character animation workflows.
+                </p>
+
                 <div class="content-tags">
                     <span><img src="img/icons/blender.svg" alt="" class="tag-icon">Blender</span>
-                    <span>Character Modeling</span><span>Topology</span><span>Texturing</span>
-                    <span>Animation</span><span>Weight Painting</span><span>UV Mapping</span>
+                    <span>Stylized Character Modeling</span>
+                    <span>Topology</span>
+                    <span>Texturing</span>
+                    <span>Animation Workflow</span>
+                    <span>Weight Painting</span>
+                    <span>UV Mapping</span>
                 </div>
+
                 <h3 class="gallery-title">Project Gallery</h3>
                 <div class="project-gallery">
                     <img src="img/mickey1.png" alt="Mickey render 1" loading="lazy" decoding="async">
@@ -467,27 +648,38 @@
             </div>
         </article>
 
-        <!-- PROJECT 05: LUIGI -->
+        <!-- PROJECT 06: LUIGI -->
         <article class="project-card grid-card modelado animacion"
                  style="background-image: url('img/luigi.png');">
+
             <button class="project-header" type="button" aria-expanded="false" aria-controls="luigiContent">
                 <span class="project-header-info">
-                    <span class="project-card-category">05 / CHARACTER ART</span>
+                    <span class="project-card-category">06 / CHARACTER ART</span>
                     <span class="project-card-title">3D Model of Luigi</span>
                 </span>
                 <span class="arrow" aria-hidden="true">
                     <svg class="arrow-icon"><use href="#icon-arrow-down"></use></svg>
                 </span>
             </button>
+
             <div id="luigiContent" class="project-content">
-                <span class="content-category">CHARACTER MODELING / ANIMATION</span>
+                <span class="content-category">3D CHARACTER MODELING / ANIMATION WORKFLOW</span>
                 <h2>Luigi Character Recreation</h2>
-                <p>A low-poly Blender recreation focused on stylized proportions and clean topology.</p>
+                <p>
+                    A low-poly character recreation developed in Blender, focused on stylized
+                    character modeling, clean topology, texturing, UV mapping and animation workflows.
+                </p>
+
                 <div class="content-tags">
                     <span><img src="img/icons/blender.svg" alt="" class="tag-icon">Blender</span>
-                    <span>Character Modeling</span><span>Topology</span><span>Texturing</span>
-                    <span>Animation</span><span>Weight Painting</span><span>UV Mapping</span>
+                    <span>Stylized Character Modeling</span>
+                    <span>Topology</span>
+                    <span>Texturing</span>
+                    <span>Animation Workflow</span>
+                    <span>Weight Painting</span>
+                    <span>UV Mapping</span>
                 </div>
+
                 <h3 class="gallery-title">Project Gallery</h3>
                 <div class="project-gallery">
                     <img src="img/luigi1.png" alt="Luigi render 1" loading="lazy" decoding="async">
@@ -498,27 +690,38 @@
             </div>
         </article>
 
-        <!-- PROJECT 06: BATMAN -->
+        <!-- PROJECT 07: BATMAN -->
         <article class="project-card grid-card modelado animacion"
                  style="background-image: url('img/batman.png');">
+
             <button class="project-header" type="button" aria-expanded="false" aria-controls="batmanContent">
                 <span class="project-header-info">
-                    <span class="project-card-category">06 / CHARACTER ART</span>
+                    <span class="project-card-category">07 / CHARACTER ART</span>
                     <span class="project-card-title">3D Model of Batman</span>
                 </span>
                 <span class="arrow" aria-hidden="true">
                     <svg class="arrow-icon"><use href="#icon-arrow-down"></use></svg>
                 </span>
             </button>
+
             <div id="batmanContent" class="project-content">
-                <span class="content-category">CHARACTER MODELING / ANIMATION</span>
+                <span class="content-category">3D CHARACTER MODELING / ANIMATION WORKFLOW</span>
                 <h2>Batman Character Recreation</h2>
-                <p>A low-poly 3D recreation made in Blender, focused on stylized modeling and topology.</p>
+                <p>
+                    A low-poly 3D character recreation made in Blender, focused on stylized
+                    modeling, topology, texturing, UV mapping and character animation workflows.
+                </p>
+
                 <div class="content-tags">
                     <span><img src="img/icons/blender.svg" alt="" class="tag-icon">Blender</span>
-                    <span>Character Modeling</span><span>Topology</span><span>Texturing</span>
-                    <span>Animation</span><span>Weight Painting</span><span>UV Mapping</span>
+                    <span>Stylized Character Modeling</span>
+                    <span>Topology</span>
+                    <span>Texturing</span>
+                    <span>Animation Workflow</span>
+                    <span>Weight Painting</span>
+                    <span>UV Mapping</span>
                 </div>
+
                 <h3 class="gallery-title">Project Gallery</h3>
                 <div class="project-gallery">
                     <img src="img/batman1.png" alt="Batman render 1" loading="lazy" decoding="async">
@@ -528,6 +731,7 @@
                 </div>
             </div>
         </article>
+
     </div>
 </section>
 
@@ -537,6 +741,7 @@
         <span class="section-label">THE PERSON BEHIND THE PROJECTS</span>
         <h2>About <em>Me</em>.</h2>
     </div>
+
     <div class="about-layout">
         <div class="about-main">
             <span class="about-eyebrow">DESIGN + DEVELOPMENT</span>
@@ -552,17 +757,20 @@
                 how systems interact and solving development challenges.
             </p>
         </div>
+
         <div class="about-highlights">
             <div class="about-highlight">
                 <span>01 / DESIGN</span>
                 <h4>Gameplay &amp; Level Design</h4>
                 <p>Mechanics, player progression and interactive challenges.</p>
             </div>
+
             <div class="about-highlight">
                 <span>02 / DEVELOPMENT</span>
                 <h4>Gameplay Programming</h4>
                 <p>Prototyping and implementing interconnected game systems.</p>
             </div>
+
             <div class="about-highlight">
                 <span>03 / ART</span>
                 <h4>3D Art &amp; Animation</h4>
@@ -579,42 +787,50 @@
         <h2>My <em>Skills</em>.</h2>
         <p>A combination of creative and technical disciplines applied throughout my projects.</p>
     </div>
+
     <div class="skills-grid">
         <div class="skill-card">
             <span class="skill-number">01 / DESIGN</span>
             <h3>Game Design</h3>
             <p>Gameplay concepts, mechanics and player experience.</p>
         </div>
+
         <div class="skill-card">
             <span class="skill-number">02 / LEVELS</span>
             <h3>Level Design</h3>
             <p>Player progression, environments and gameplay challenges.</p>
         </div>
+
         <div class="skill-card">
             <span class="skill-number">03 / PROGRAMMING</span>
             <h3>Gameplay Programming</h3>
             <p>Implementing mechanics and interactive systems.</p>
         </div>
+
         <div class="skill-card">
             <span class="skill-number">04 / DEVELOPMENT</span>
             <h3>Prototyping</h3>
             <p>Testing gameplay ideas through functional prototypes.</p>
         </div>
+
         <div class="skill-card">
             <span class="skill-number">05 / INTERFACE</span>
             <h3>UX / UI Design</h3>
             <p>Designing interfaces and improving user interaction.</p>
         </div>
+
         <div class="skill-card">
             <span class="skill-number">06 / 3D ART</span>
             <h3>3D Modeling</h3>
             <p>Hard-surface and stylized character modeling.</p>
         </div>
+
         <div class="skill-card">
             <span class="skill-number">07 / ANIMATION</span>
             <h3>3D Animation</h3>
-            <p>Character animation and related production workflows.</p>
+            <p>Character animation, Mixamo integration, Animator controllers, Blend Trees and animation programming.</p>
         </div>
+
         <div class="skill-card">
             <span class="skill-number">08 / AUDIO</span>
             <h3>Audio Integration</h3>
@@ -629,51 +845,63 @@
         <span class="section-label">DEVELOPMENT WORKFLOW</span>
         <h2>Software &amp; <em>Tools</em>.</h2>
     </div>
+
     <div class="software-grid">
         <div class="software-card">
             <img src="img/icons/unity.svg" alt="" class="software-icon">
             <div><span>GAME ENGINE</span><strong>Unity</strong></div>
         </div>
+
         <div class="software-card">
             <img src="img/icons/csharp.svg" alt="" class="software-icon">
             <div><span>PROGRAMMING LANGUAGE</span><strong>C#</strong></div>
         </div>
+
         <div class="software-card">
             <img src="img/icons/html5.svg" alt="" class="software-icon">
             <div><span>WEB DEVELOPMENT</span><strong>HTML5</strong></div>
         </div>
+
         <div class="software-card">
             <img src="img/icons/blender.svg" alt="" class="software-icon">
             <div><span>3D CREATION</span><strong>Blender</strong></div>
         </div>
+
         <div class="software-card">
             <img src="img/icons/mixamo.svg" alt="" class="software-icon">
             <div><span>CHARACTER ANIMATION</span><strong>Mixamo</strong></div>
         </div>
+
         <div class="software-card">
             <img src="img/icons/pyxeledit.png" alt="" class="software-icon">
             <div><span>PIXEL ART</span><strong>Pyxel Edit</strong></div>
         </div>
+
         <div class="software-card">
             <img src="img/icons/photoshop.svg" alt="" class="software-icon">
             <div><span>IMAGE EDITING</span><strong>Photoshop</strong></div>
         </div>
+
         <div class="software-card">
             <img src="img/icons/premiere.svg" alt="" class="software-icon">
             <div><span>VIDEO EDITING</span><strong>Premiere Pro</strong></div>
         </div>
+
         <div class="software-card">
             <img src="img/icons/visualstudio.svg" alt="" class="software-icon">
             <div><span>IDE / PROGRAMMING</span><strong>Visual Studio</strong></div>
         </div>
+
         <div class="software-card">
             <img src="img/icons/vscode.svg" alt="" class="software-icon">
             <div><span>CODE EDITOR</span><strong>Visual Studio Code</strong></div>
         </div>
+
         <div class="software-card">
             <img src="img/icons/github.svg" alt="" class="software-icon">
             <div><span>VERSION CONTROL</span><strong>GitHub</strong></div>
         </div>
+
         <div class="software-card">
             <img src="img/icons/obs.svg" alt="" class="software-icon">
             <div><span>RECORDING &amp; STREAMING</span><strong>OBS Studio</strong></div>
@@ -688,26 +916,42 @@
         <h2>Let's <em>Connect</em>.</h2>
         <p>Interested in my work or want to get in touch? You can reach me through the following channels.</p>
     </div>
+
     <div class="contact-box">
         <a href="mailto:pjuarezleon@gmail.com" class="contact-item">
             <span class="contact-icon"><img src="img/icons/email.svg" alt=""></span>
-            <span class="contact-info"><small>EMAIL</small><strong>pjuarezleon@gmail.com</strong></span>
+            <span class="contact-info">
+                <small>EMAIL</small>
+                <strong>pjuarezleon@gmail.com</strong>
+            </span>
             <svg class="contact-arrow" aria-hidden="true"><use href="#icon-external"></use></svg>
         </a>
+
         <a href="https://www.linkedin.com/in/pablo-ju%C3%A1rez-le%C3%B3n-8456653ba/"
            target="_blank" rel="noopener noreferrer" class="contact-item">
             <span class="contact-icon"><img src="img/icons/linkedin.svg" alt=""></span>
-            <span class="contact-info"><small>PROFESSIONAL NETWORK</small><strong>LinkedIn</strong></span>
+            <span class="contact-info">
+                <small>PROFESSIONAL NETWORK</small>
+                <strong>LinkedIn</strong>
+            </span>
             <svg class="contact-arrow" aria-hidden="true"><use href="#icon-external"></use></svg>
         </a>
+
         <a href="https://github.com/pablodyssey" target="_blank" rel="noopener noreferrer" class="contact-item">
             <span class="contact-icon"><img src="img/icons/github.svg" alt=""></span>
-            <span class="contact-info"><small>CODE &amp; PROJECTS</small><strong>GitHub</strong></span>
+            <span class="contact-info">
+                <small>CODE &amp; PROJECTS</small>
+                <strong>GitHub</strong>
+            </span>
             <svg class="contact-arrow" aria-hidden="true"><use href="#icon-external"></use></svg>
         </a>
+
         <a href="https://pablodyssey.itch.io" target="_blank" rel="noopener noreferrer" class="contact-item">
             <span class="contact-icon"><img src="img/icons/itchio.svg" alt=""></span>
-            <span class="contact-info"><small>PLAY MY GAMES</small><strong>itch.io</strong></span>
+            <span class="contact-info">
+                <small>PLAY MY GAMES</small>
+                <strong>itch.io</strong>
+            </span>
             <svg class="contact-arrow" aria-hidden="true"><use href="#icon-external"></use></svg>
         </a>
     </div>

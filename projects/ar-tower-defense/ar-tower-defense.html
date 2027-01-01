@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AR Tower Defense, an augmented reality strategy game developed by Pablo Juárez León using Unity, C# and AR Foundation.">
+    <title>AR Tower Defense | Pablo Juárez León</title>
+    <link rel="stylesheet" href="./ar-tower-defense.css">
+    <script src="./ar-tower-defense.js" defer></script>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<header class="navbar project-navbar">
+    <a class="logo project-logo" href="../../index.html">Pablo Juárez León</a>
+
+    <nav class="project-nav" aria-label="Project sections">
+        <a href="#overview" class="project-nav-link">Overview</a>
+        <a href="#gameplay" class="project-nav-link">Gameplay</a>
+        <a href="#ar-placement" class="project-nav-link">AR Placement</a>
+        <a href="#towers" class="project-nav-link">Towers</a>
+        <a href="#enemies" class="project-nav-link">Enemies</a>
+        <a href="#progression" class="project-nav-link">Progression</a>
+        <a href="#technical" class="project-nav-link">Technical</a>
+        <a href="#challenges" class="project-nav-link">Challenges</a>
+        <a href="#showcase" class="project-nav-link">Showcase</a>
+    </nav>
+
+    <a class="project-back-btn" href="../../index.html#projects">
+        <span aria-hidden="true">↗</span><span>Portfolio</span>
+    </a>
+
+    <button class="project-hamburger" id="projectHamburger" type="button"
+            aria-label="Open navigation menu" aria-controls="projectMobileMenu"
+            aria-expanded="false">☰</button>
+</header>
+
+<nav class="project-mobile-menu" id="projectMobileMenu"
+     aria-label="Mobile project navigation" inert>
+    <span class="mobile-menu-heading">EXPLORE PROJECT</span>
+    <a href="#overview" class="mobile-nav-link">Overview</a>
+    <a href="#gameplay" class="mobile-nav-link">Gameplay</a>
+    <a href="#ar-placement" class="mobile-nav-link">AR Placement</a>
+    <a href="#towers" class="mobile-nav-link">Towers</a>
+    <a href="#enemies" class="mobile-nav-link">Enemies</a>
+    <a href="#progression" class="mobile-nav-link">Progression</a>
+    <a href="#technical" class="mobile-nav-link">Technical</a>
+    <a href="#challenges" class="mobile-nav-link">Challenges</a>
+    <a href="#showcase" class="mobile-nav-link">Showcase</a>
+    <a href="../../index.html#projects" class="mobile-portfolio-link">↗ Back to Portfolio</a>
+</nav>
+
+<main class="case-study">
+
+<!-- HERO -->
+<section class="case-hero" id="top">
+    <div class="case-container">
+        <span class="case-eyebrow">GAMEPLAY PROGRAMMING / AUGMENTED REALITY / 3D ART</span>
+        <h1>AR Tower <em>Defense</em><span class="accent">.</span></h1>
+        <p class="case-lead">
+            Turn any real surface into a battlefield. Build your defenses,
+            manage resources and survive increasingly challenging enemy waves.
+        </p>
+        <p class="case-intro">
+            A solo-developed mobile strategy game built with Unity, C# and AR Foundation.
+            I designed and programmed the gameplay systems, created the 3D models
+            and implemented augmented reality interactions for Android.
+        </p>
+
+        <div class="case-meta">
+            <div><span>ENGINE</span><strong>Unity 6</strong></div>
+            <div><span>LANGUAGE</span><strong>C#</strong></div>
+            <div><span>AR</span><strong>AR Foundation 6.3</strong></div>
+            <div><span>PLATFORM</span><strong>Android</strong></div>
+            <div><span>ROLE</span><strong>Solo Developer</strong></div>
+        </div>
+
+        <div class="case-hero-media">
+            <img src="../../img/ar-td-cover.png" alt="AR Tower Defense gameplay" fetchpriority="high">
+            <span class="media-caption">AR TOWER DEFENSE / UNITY</span>
+        </div>
+    </div>
+</section>
+
+<!-- OVERVIEW -->
+<section id="overview" class="case-section">
+    <div class="case-container">
+        <div class="section-heading">
+            <span class="section-index">01 / PROJECT OVERVIEW</span>
+            <h2>Strategy Meets <em>Augmented Reality.</em></h2>
+        </div>
+
+        <div class="ar-overview-grid">
+            <div>
+                <p class="large-copy">
+                    AR Tower Defense brings traditional tower defense mechanics
+                    into the player's real environment.
+                </p>
+                <p>
+                    Players detect a horizontal surface, place a virtual battlefield
+                    and physically move around it while building and upgrading towers.
+                </p>
+                <p>
+                    The game combines strategic placement, resource management,
+                    different tower abilities and increasingly difficult enemy waves.
+                </p>
+            </div>
+
+            <div class="ar-facts">
+                <div><span>01 / DEVELOPMENT</span><strong>Solo Project</strong></div>
+                <div><span>02 / TOWERS</span><strong>7 Unique Types</strong></div>
+                <div><span>03 / ENEMIES</span><strong>6 Enemy Types</strong></div>
+                <div><span>04 / GAME MODES</span><strong>Normal &amp; Infinite</strong></div>
+                <div><span>05 / INTERACTION</span><strong>Touch &amp; Augmented Reality</strong></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- GAMEPLAY -->
+<section id="gameplay" class="case-section tinted">
+    <div class="case-container">
+        <div class="section-heading">
+            <span class="section-index">02 / GAMEPLAY SHOWCASE</span>
+            <h2>A Battlefield <em>in Your World.</em></h2>
+            <p>A demonstration of AR placement, tower construction, combat and gameplay progression.</p>
+        </div>
+
+        <div class="ar-video-card">
+            <span>MAIN GAMEPLAY SHOWCASE</span>
+            <video controls preload="metadata" playsinline>
+                <source src="../../videos/ar-td-gameplay.mp4" type="video/mp4">
+                Your browser does not support HTML5 video.
+            </video>
+        </div>
+    </div>
+</section>
+
+<!-- AR PLACEMENT -->
+<section id="ar-placement" class="case-section">
+    <div class="case-container">
+        <div class="section-heading">
+            <span class="section-index">03 / AUGMENTED REALITY</span>
+            <h2>Bringing the Battlefield <em>into Reality.</em></h2>
+            <p>I developed an interactive AR placement system using AR Foundation.</p>
+        </div>
+
+        <div class="ar-split-layout">
+            <div class="ar-copy">
+                <h3>Surface Detection &amp; Placement</h3>
+                <p>
+                    The game detects horizontal surfaces and displays a preview
+                    of the battlefield before placement.
+                </p>
+                <p>
+                    Players can adjust its scale and rotate it in 15-degree increments
+                    before confirming its position.
+                </p>
+                <p>
+                    AR anchors help maintain the battlefield's position while
+                    the player moves around it.
+                </p>
+            </div>
+            <div class="ar-media">
+                <img src="../../img/ar-td-placement.png" alt="AR board placement" loading="lazy">
+            </div>
+        </div>
+
+        <div class="ar-video-card">
+            <span>AR PLACEMENT DEMONSTRATION</span>
+            <video controls preload="metadata" playsinline>
+                <source src="../../videos/ar-td-placement.mp4" type="video/mp4">
+                Your browser does not support HTML5 video.
+            </video>
+        </div>
+
+        <div class="ar-feature-grid">
+            <article><span>01 / DETECTION</span><h3>Plane Detection</h3><p>Horizontal surface detection using AR Foundation and raycasts.</p></article>
+            <article><span>02 / CUSTOMIZATION</span><h3>Scale &amp; Rotation</h3><p>Adapt the battlefield to the available physical space.</p></article>
+            <article><span>03 / STABILITY</span><h3>AR Anchoring</h3><p>Spatial anchors help keep the board aligned with the environment.</p></article>
+            <article><span>04 / INTERACTION</span><h3>Touch Controls</h3><p>Mobile interactions for placement, construction and upgrades.</p></article>
+        </div>
+    </div>
+</section>
+
+<!-- TOWERS -->
+<section id="towers" class="case-section tinted">
+    <div class="case-container">
+        <div class="section-heading">
+            <span class="section-index">04 / TOWER &amp; COMBAT SYSTEMS</span>
+            <h2>Seven Towers. <em>Different Strategies.</em></h2>
+            <p>I designed, modeled and programmed seven towers with distinct combat and support abilities.</p>
+        </div>
+
+        <div class="ar-model-grid">
+            <article class="ar-model-card">
+                <img src="../../img/ar-td-tower-archer.png" alt="Archer tower" loading="lazy">
+                <span>01 / PROJECTILE</span><h3>Archer</h3>
+                <p>Basic ranged attacks using arrows.</p>
+            </article>
+            <article class="ar-model-card">
+                <img src="../../img/ar-td-tower-turret.png" alt="Turret tower" loading="lazy">
+                <span>02 / RAPID FIRE</span><h3>Turret</h3>
+                <p>Fast attacks against incoming enemies.</p>
+            </article>
+            <article class="ar-model-card">
+                <img src="../../img/ar-td-tower-sniper.png" alt="Sniper tower" loading="lazy">
+                <span>03 / PRECISION</span><h3>Sniper</h3>
+                <p>High-damage instant attacks.</p>
+            </article>
+            <article class="ar-model-card">
+                <img src="../../img/ar-td-tower-frost.png" alt="Frost tower" loading="lazy">
+                <span>04 / CROWD CONTROL</span><h3>Frost</h3>
+                <p>Slows enemies to delay their advance.</p>
+            </article>
+            <article class="ar-model-card">
+                <img src="../../img/ar-td-tower-bomber.png" alt="Bomber tower" loading="lazy">
+                <span>05 / AREA DAMAGE</span><h3>Bomber</h3>
+                <p>Explosive projectiles damage multiple targets.</p>
+            </article>
+            <article class="ar-model-card">
+                <img src="../../img/ar-td-tower-tesla.png" alt="Tesla tower" loading="lazy">
+                <span>06 / CHAIN DAMAGE</span><h3>Tesla</h3>
+                <p>Electric attacks jump between nearby enemies.</p>
+            </article>
+            <article class="ar-model-card">
+                <img src="../../img/ar-td-tower-healer.png" alt="Healer tower" loading="lazy">
+                <span>07 / SUPPORT</span><h3>Healer</h3>
+                <p>Restores the base's health during combat.</p>
+            </article>
+        </div>
+
+        <div class="ar-video-card">
+            <span>TOWER ABILITIES &amp; COMBAT</span>
+            <video controls preload="metadata" playsinline>
+                <source src="../../videos/ar-td-combat.mp4" type="video/mp4">
+                Your browser does not support HTML5 video.
+            </video>
+        </div>
+
+        <div class="ar-callout">
+            <span>GAMEPLAY PROGRAMMING</span>
+            <p>
+                Towers support seven targeting priorities, including closest,
+                strongest, fastest and most dangerous, allowing players
+                to customize their defensive strategy.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ENEMIES -->
+<section id="enemies" class="case-section">
+    <div class="case-container">
+        <div class="section-heading">
+            <span class="section-index">05 / ENEMY &amp; WAVE SYSTEMS</span>
+            <h2>Increasing <em>the Challenge.</em></h2>
+            <p>Six enemy types introduce different threats, speeds and abilities.</p>
+        </div>
+
+        <div class="ar-model-grid">
+            <article class="ar-model-card">
+                <img src="../../img/ar-td-enemy-goblin.png" alt="Goblin enemy" loading="lazy">
+                <span>01 / BASIC</span><h3>Goblin</h3><p>A balanced early-game enemy.</p>
+            </article>
+            <article class="ar-model-card">
+                <img src="../../img/ar-td-enemy-runner.png" alt="Runner enemy" loading="lazy">
+                <span>02 / SPEED</span><h3>Runner</h3><p>Fast movement with low health.</p>
+            </article>
+            <article class="ar-model-card">
+                <img src="../../img/ar-td-enemy-orc.png" alt="Orc enemy" loading="lazy">
+                <span>03 / RESISTANCE</span><h3>Orc</h3><p>A tougher enemy with increased health.</p>
+            </article>
+            <article class="ar-model-card">
+                <img src="../../img/ar-td-enemy-shaman.png" alt="Shaman enemy" loading="lazy">
+                <span>04 / SUPPORT</span><h3>Shaman</h3><p>Heals nearby enemies during combat.</p>
+            </article>
+            <article class="ar-model-card">
+                <img src="../../img/ar-td-enemy-tank.png" alt="Tank enemy" loading="lazy">
+                <span>05 / HEAVY</span><h3>Tank</h3><p>High durability and significant base damage.</p>
+            </article>
+            <article class="ar-model-card">
+                <img src="../../img/ar-td-enemy-boss.png" alt="Boss enemy" loading="lazy">
+                <span>06 / BOSS</span><h3>Boss</h3><p>A powerful enemy for advanced waves.</p>
+            </article>
+        </div>
+
+        <div class="ar-feature-grid">
+            <article><span>01 / NORMAL MODE</span><h3>Five Waves</h3><p>Five predefined waves with a clear victory condition.</p></article>
+            <article><span>02 / HARD MODE</span><h3>Infinite Waves</h3><p>Randomized enemies with increasing difficulty.</p></article>
+            <article><span>03 / DATA</span><h3>ScriptableObjects</h3><p>Configurable enemy statistics without changing gameplay code.</p></article>
+            <article><span>04 / MOVEMENT</span><h3>Waypoints</h3><p>Predictable enemy movement along predefined paths.</p></article>
+        </div>
+    </div>
+</section>
+
+<!-- ECONOMY & PROGRESSION -->
+<section id="progression" class="case-section tinted">
+    <div class="case-container">
+        <div class="section-heading">
+            <span class="section-index">06 / ECONOMY &amp; PROGRESSION</span>
+            <h2>Build. Upgrade. <em>Adapt.</em></h2>
+            <p>Resource management and upgrades create strategic decisions throughout each match.</p>
+        </div>
+
+        <div class="ar-split-layout">
+            <div class="ar-copy">
+                <h3>Strategic Resource Management</h3>
+                <p>
+                    Players earn coins by defeating enemies and spend them
+                    on building towers, upgrading defenses or improving the base.
+                </p>
+                <p>
+                    Towers can be sold to recover part of their investment.
+                    Upgrade costs and available actions update dynamically.
+                </p>
+                <p>
+                    Hard Mode introduces unlimited upgrades, with limits
+                    on selected statistics to maintain gameplay balance.
+                </p>
+            </div>
+            <div class="ar-media">
+                <img src="../../img/ar-td-upgrades.png" alt="Tower upgrade interface" loading="lazy">
+            </div>
+        </div>
+
+        <div class="ar-feature-grid">
+            <article><span>01 / CONSTRUCTION</span><h3>Build Towers</h3><p>Place defenses in valid areas of the battlefield.</p></article>
+            <article><span>02 / UPGRADES</span><h3>Improve Statistics</h3><p>Increase damage, range, fire rate and special abilities.</p></article>
+            <article><span>03 / ECONOMY</span><h3>Sell &amp; Reinvest</h3><p>Recover part of the investment to change strategy.</p></article>
+            <article><span>04 / PROGRESSION</span><h3>Hard Mode</h3><p>Unlock infinite waves after completing Normal Mode.</p></article>
+        </div>
+
+        <div class="ar-media ar-wide-image">
+            <img src="../../img/ar-td-infinite.png" alt="Infinite mode gameplay" loading="lazy">
+        </div>
+    </div>
+</section>
+
+<!-- TECHNICAL DEVELOPMENT -->
+<section id="technical" class="case-section">
+    <div class="case-container">
+        <div class="section-heading">
+            <span class="section-index">07 / TECHNICAL DEVELOPMENT</span>
+            <h2>Systems Working <em>Together.</em></h2>
+            <p>I developed interconnected gameplay systems with a component-based architecture in Unity.</p>
+        </div>
+
+        <div class="ar-feature-grid">
+            <article>
+                <span>01 / DATA ARCHITECTURE</span>
+                <h3>ScriptableObjects</h3>
+                <p>Separate tower and enemy statistics from behaviour, making balancing easier.</p>
+            </article>
+            <article>
+                <span>02 / GAME STATE</span>
+                <h3>Game Management</h3>
+                <p>Control waves, victory, defeat and restarts without replacing the AR board.</p>
+            </article>
+            <article>
+                <span>03 / ADAPTIVE UI</span>
+                <h3>World-Space Interfaces</h3>
+                <p>Interactive panels adapt to camera distance and remain oriented toward the player.</p>
+            </article>
+            <article>
+                <span>04 / AUDIO</span>
+                <h3>Centralized Audio</h3>
+                <p>Reusable audio sources provide feedback for attacks, upgrades and gameplay events.</p>
+            </article>
+        </div>
+
+        <div class="ar-split-layout">
+            <div class="ar-copy">
+                <h3>Adaptive Interfaces in AR</h3>
+                <p>
+                    Tower and base panels display statistics, upgrades
+                    and targeting options directly above selected objects.
+                </p>
+                <p>
+                    I implemented distance-based scaling, camera-facing behaviour
+                    and adjustments for differences between XR Simulation and Android.
+                </p>
+            </div>
+            <div class="ar-media">
+                <img src="../../img/ar-td-ui.png" alt="World-space tower interface" loading="lazy">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- DEVELOPMENT CHALLENGES -->
+<section id="challenges" class="case-section tinted">
+    <div class="case-container">
+        <div class="section-heading">
+            <span class="section-index">08 / PROBLEM SOLVING</span>
+            <h2>Development <em>Challenges.</em></h2>
+            <p>Technical challenges that required testing, debugging and adapting interconnected systems.</p>
+        </div>
+
+        <div class="ar-challenge-list">
+            <details>
+                <summary>01 / AR Placement Stability</summary>
+                <p>
+                    The board preview could move unexpectedly when tracking fluctuated.
+                    I implemented position smoothing, stabilization and tolerance
+                    for brief tracking interruptions.
+                </p>
+            </details>
+            <details>
+                <summary>02 / Board Scale &amp; Tower Alignment</summary>
+                <p>
+                    Changing board scale affected movement, ranges and object placement.
+                    I introduced a shared scale reference and adjusted tower orientation
+                    to match the AR battlefield.
+                </p>
+            </details>
+            <details>
+                <summary>03 / XR Simulation vs Android</summary>
+                <p>
+                    World-space interfaces appeared at different sizes between the editor
+                    and mobile devices. I introduced camera-based adjustments
+                    and distance-dependent scaling.
+                </p>
+            </details>
+            <details>
+                <summary>04 / Restarting Without Replacing the Board</summary>
+                <p>
+                    Restarting required clearing enemies, towers and projectiles
+                    while restoring game statistics. I implemented a reset system
+                    that preserves the AR board's placement.
+                </p>
+            </details>
+        </div>
+    </div>
+</section>
+
+<!-- FINAL SHOWCASE -->
+<section id="showcase" class="case-section final-section">
+    <div class="case-container">
+        <span class="section-index">09 / FINAL SHOWCASE</span>
+        <h2>Defend <em>Your World.</em></h2>
+        <p>
+            AR Tower Defense combines augmented reality, strategy and gameplay programming
+            in a solo-developed Android project.
+        </p>
+
+        <div class="ar-video-card">
+            <span>INFINITE MODE GAMEPLAY</span>
+            <video controls preload="metadata" playsinline>
+                <source src="../../videos/ar-td-infinite.mp4" type="video/mp4">
+                Your browser does not support HTML5 video.
+            </video>
+        </div>
+
+        <div class="final-actions">
+            <a href="../../index.html#projects" class="case-btn">↗ Back to Portfolio</a>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer class="portfolio-footer">
+    <p>© Pablo Juárez León | Game Development Portfolio</p>
+</footer>
+
+<button id="backToTop" class="back-to-top" type="button"
+        aria-label="Back to top" title="Back to top" tabindex="-1">↑</button>
+
+</body>
+</html>
